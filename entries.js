@@ -59,6 +59,11 @@ window.GUIDE = {
     { id:"ticket", cat:"Rules", title:"Your Ticket In",
       text:[
         "Your ticket is a <b>book</b> that has impacted you or made you grow. Fiction or non-fiction, it doesn't matter. It's donated to the Mind Garden library for others to take home and read. <b>You don't get it back.</b> It's your ticket in.",
+        "<div class=\"sec\">Sign It</div>",
+        "<b>Sign your book and write a message on the front cover,</b> so the next reader knows who donated it. Put your name, and say whatever you want to say to whoever picks it up.",
+        "<b>If a book is read and re-donated,</b> the next reader writes their name and message in it too, under the last one. Over the years a book collects a list of the people who read it.",
+        "<div class=\"sec\">Mark It Up</div>",
+        "Do whatever you want to your book. <b>Write notes. Highlight. Underline. Scribble in the margins.</b> A clean book is a book nobody has read. Leave trails to other books and other knowledge: \"if this hit you, read X next\", a page number, a name, an idea to chase. Somebody will follow it.",
         "You also bring <b>something you've made</b> to share with another Mind Garden participant: handmade sliced bread, anything that might help a fellow traveller find Mind Garden. <b>It must be made by you, not bought.</b>"
       ],
       see:["must","day"] },
