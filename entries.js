@@ -3755,6 +3755,10 @@ window.GUIDE = {
 </ul>`,
         `<div class="sec">The Fare</div>`,
         `There is exactly one way into the bus, and that is to <b>pay the fare: 99c.</b> The fare funds <b>the artist's day off.</b> Nobody gets in any other way.`,
+        `<div class="sec">The Fare Gate: the QR Code at the Door</div>`,
+        `Right at the door there is a <b>QR code.</b> Anyone can point a phone at it, and it opens the <b>GoFundMe for the artist's day off.</b> It is how people give more than the fare, and how the money reaches the artists.`,
+        `<ul><li><b>The GoFundMe is not set up yet.</b> When it is, its link goes into the code. Until then the plaque stays blank.</li><li><b>Make the plaque once, and never reprint it.</b> The code should point at a short redirect link that Mind Garden controls, and the redirect points at the GoFundMe. If the fundraiser ever moves, only the redirect changes.</li><li><b>Rigid and weatherproof.</b> Print it on aluminium or rigid UV-stable plastic, matt so it does not glare, and fix it where rain and sun cannot reach it.</li><li><b>Big and plain.</b> At least 10 cm square, black on white, with a clear blank border all the way round it. Use the highest error correction setting, so a scratch or a bit of dust does not stop it scanning.</li><li><b>At hand height by the door,</b> about chest height, with a small light on the battery system so it can be scanned at night.</li><li><b>Print the short link in plain words under the code,</b> for the phone that will not scan.</li><li><b>Test it with several different phones,</b> in sun and in shade, before the plaque goes up.</li><li><b>The sign says what it is for:</b> "Scan to fund the artist's day off."</li></ul>`,
+        `<b>A note on the numbers:</b> GoFundMe takes a minimum donation of $5 in Australian dollars, so the 99c fare cannot be paid through it. The code is for giving more. The 99c fare is collected at the door another way, which still has to be decided.`,
         `<div class="sec">The Rules</div>`,
         `<ol>
 <li><b>The bus cannot be driven anywhere on the block without both MG and Brodie.</b> It takes the two of them, every time.</li>
@@ -3774,6 +3778,7 @@ window.GUIDE = {
         `<ul>
 <li><b>Hammock points are built into the bus,</b> for every hammock it carries. They are part of the fit-out and not an afterthought.</li>
 <li><b>Forgot yours? Buy one.</b> Mind Garden has a <b>purpose-built bus hammock for $299.99,</b> and <b>all proceeds go to finding the artist's day off.</b></li>
+<li><b>Didn't read the Guide before you came?</b> Then you turned up without a hammock, and that is on you. The same Mind Garden hammock fixes it, at the same price and for the same cause.</li>
 </ul>`,
         `<div class="sec">Hammock Points</div>`,
         `The mechanical side is covered, so this is only a short list of what matters for a hammock hanging from a bus.`,
