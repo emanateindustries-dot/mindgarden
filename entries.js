@@ -1007,6 +1007,18 @@ window.GUIDE = {
         `<div class="short">The most valuable thing in the collection is that Neil can tell you which shells were worth keeping, and which were worth leaving where he found them.</div>`
       ],
       see:["neil","likeneil","neilfans","rock"] },
+    { id:"neilpainting", cat:"Things", title:"Neil's Most Treasured Painting",
+      quote:["It hasn't been hung yet. That is not the same as not being loved."],
+      text:[
+        `Of everything Neil owns, there is one painting he treasures above the rest. The Guide has been told this by people who would know, and has no reason to doubt it.`,
+        `<div class="sec">Where Is It?</div>`,
+        `Not on a wall. <b>It has not been hung yet.</b> It is somewhere safe, waiting for the right wall, and the right wall is not a decision to rush. A painting that matters this much does not go up with the first nail that comes to hand.`,
+        `<div class="sec">What the Guide Knows</div>`,
+        `<ul><li><b>It is Neil's most treasured painting.</b></li><li><b>It is not hung.</b></li><li><b>Everything else is still to be filled in:</b> the artist, the subject, the story, and where it will finally hang.</li></ul>`,
+        `The Guide does not make up the rest. When there is a photo, and the story as Neil tells it, this page will have both. Ask him. He will tell it better than the Guide could anyway.`,
+        `<div class="short">Some things are worth waiting to hang properly.</div>`
+      ],
+      see:["neil","neilshells","neilbigcoin"] },
     { id:"neilbigcoin", cat:"Things", title:"Neil's Bigcoin",
       quote:["Backed by something you can actually hold."],
       text:[
