@@ -405,6 +405,7 @@ window.GUIDE = {
         `The old girl has now been <b>dated to the 1890s.</b> Brodie checked the serial number with a better photo than the one the Guide had, which had the last digit or digits cut off. That puts her in the same years as the 22,000-uprights milestone the firm had reached by 1893. The Guide has not seen the new photo, so a technician can narrow it down further once they have a look at the serial number and the cast-iron frame above the tuning pins.`,
         `<div class="sec">What She's Worth</div>`,
         `<b>Made:</b> the 1890s, in Berlin.`,
+        `<b>Cost new:</b> unknown. The Guide searched and could not find a recorded price for a Schwechten upright from the 1890s, and it will not make one up. She came from a court-appointed Berlin maker with a good name, so she was unlikely to have been a cheap piano. If you find a receipt or a price in the paperwork, this is where it goes.`,
         `<b>Worth now:</b> the Guide's rough guess is <b>A$500 to A$2,500 as she sits,</b> and perhaps <b>A$4,000 to A$9,000</b> once she has been properly restored. A full rebuild would likely cost more than that. It is an estimate from comparable antique German uprights, not a valuation, and a piano technician could give a real figure after one visit.`,
         `<b>The number is not the figure. The friendship is.</b> She was free, and she is worth more than anything a price list can say, because of who found her and who she brought back together.`,
         `<div class="sec">The Rebuild Guide</div>`,
