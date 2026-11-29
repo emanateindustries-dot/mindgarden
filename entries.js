@@ -1022,6 +1022,10 @@ window.GUIDE = {
         `<div class="sec">Ahead of the Deal</div>`,
         `A growing number of people believe the internet is dying, that most of what is posted is now written by machines and read by other machines, and that the people have mostly left. It is a theory with a name, and the Guide takes it seriously, but not as seriously as it takes Neil.`,
         `Neil never joined. He did not wait for the internet to die and then leave. He left <b>before it started</b>. While everybody else was building a digital life and slowly realising it was empty, he was on a beach picking up something real. He was ahead of the deal on the death of the internet by roughly thirty years, and the Guide cannot find a single moment in which he was wrong.`,
+        `<div class="sec">Spending It at the Block</div>`,
+        `On the property, <b>Bigcoin is the only currency.</b> If you want to buy anything from anyone at Mind Garden, this is how it is done. Cards, cash and phone payments are no use out here, and there is no signal to run them on anyway.`,
+        `So <b>bring some shells.</b> If you want a drink of water from a fella, or a friend, or you are in need of something else, you pay in shells. Someone with a spare bottle will not turn away a good shell, and nobody out here will think it is strange to ask.`,
+        `<ul><li><b>Water, a hand, a bit of kit:</b> shells.</li><li><b>Something you need:</b> ask, and offer a shell. People will often work something out with you anyway.</li><li><b>The slice is not for sale.</b> It sits outside the economy completely. No amount of Bigcoin buys it.</li></ul>`,
         `<div class="sec">How to Buy</div>`,
         `Find Neil, in person, and ask. Payment is accepted in conversation, in a good yarn, or in a shell of equal or greater interest. There is no exchange, no app and no chart. If the price moves, he will tell you about it over a cup of tea.`,
         `<div class="short">Bigcoin is a joke. It is not a real token, it cannot be bought anywhere, and nothing here is financial advice. The shells, however, are real, and so is Neil.</div>`
