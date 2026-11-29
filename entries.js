@@ -463,6 +463,7 @@ window.GUIDE = {
         `<div class="sec">A Dedication</div>`,
         `G. Schwechten Ridge is dedicated to Matthew Guillot.`,
         `Two ancient Australian pine trees stand on this ridge. On the original journey that became Mind Garden, when Brodie was following the fence line, he stopped here and had one of the best solo dance parties of his life, under those trees, with nobody watching. The ridge was already special before the piano was ever a thought.`,
+        `There are also <b>two ancient cherry trees</b> on the ridge. One belongs to MG and one belongs to Brodie. The Guide is not saying which is which. See if you can guess.`,
         `But the story of the ridge is really a story about a friend. Matt was willing to find the piano, locate it, buy it, and get ready to fly it into the section, all to prove a point. It turns out the point was never the piano. The point was that you can have a friend who will listen to your crazy plan, humour it, and take action once they see the passion in your eyes, even when it is, at the time, completely unhinged.`,
         `The Guide considers that a rare thing, and rarer than any grand piano. If you have a friend like that, stand under the trees for a minute and think of them. If you don't have one yet, be one.`,
         `This one's for you, MG. Love, your lifelong friend.`,
