@@ -467,6 +467,193 @@ window.GUIDE = {
       ],
       see:["neil","gully","leave"] },
 
+    { id:"listeningroom", cat:"Places", title:"Please Don't Drive the Bus Into My Asshole", pins:[[41.4,81.2]],
+      quote:["It takes two people to drive it. Please keep it away from the neighbours."],
+      text:[
+        `<div class="short">This is the Guide's private plan for the listening room: an <b>old bus</b> built for <b>two to five people</b> to hear music at the best sound quality it can give. The bus, the budget and the mechanical side are all handled. This page covers the <b>sound</b> and the <b>batteries</b>.</div>`,
+        `<div class="sec">How It Became a Bus</div>`,
+        `The listening room was always going to be a bus. It was <b>Matt's dream,</b> and Brodie was once again wrong about it. That is exactly why <b>killing your ego is fucking good:</b> the best idea in the room was not the one Brodie was holding. Every other plan has been deleted.`,
+        `<div class="sec">Who Does What</div>`,
+        `<ul>
+<li><b>MG picks the bus,</b> and has found it.</li>
+<li><b>Brodie is in charge of the sound.</b> The speakers, the acoustics and the power for them are his.</li>
+</ul>`,
+        `<div class="sec">The Fare</div>`,
+        `There is exactly one way into the bus, and that is to <b>pay the fare: 99c.</b> The fare funds <b>the artist's day off.</b> Nobody gets in any other way.`,
+        `<div class="sec">The Fare Gate: the QR Code at the Door</div>`,
+        `Right at the door there is a <b>QR code.</b> Anyone can point a phone at it, and it opens the <b>GoFundMe for the artist's day off.</b> It is how people give more than the fare, and how the money reaches the artists.`,
+        `<ul><li><b>The GoFundMe is not set up yet.</b> When it is, its link goes into the code. Until then the plaque stays blank.</li><li><b>Make the plaque once, and never reprint it.</b> The code should point at a short redirect link that Mind Garden controls, and the redirect points at the GoFundMe. If the fundraiser ever moves, only the redirect changes.</li><li><b>Rigid and weatherproof.</b> Print it on aluminium or rigid UV-stable plastic, matt so it does not glare, and fix it where rain and sun cannot reach it.</li><li><b>Big and plain.</b> At least 10 cm square, black on white, with a clear blank border all the way round it. Use the highest error correction setting, so a scratch or a bit of dust does not stop it scanning.</li><li><b>At hand height by the door,</b> about chest height, with a small light on the battery system so it can be scanned at night.</li><li><b>Print the short link in plain words under the code,</b> for the phone that will not scan.</li><li><b>Test it with several different phones,</b> in sun and in shade, before the plaque goes up.</li><li><b>The sign says what it is for:</b> "Scan to fund the artist's day off."</li></ul>`,
+        `<b>A note on the numbers:</b> GoFundMe takes a minimum donation of $5 in Australian dollars, so the 99c fare cannot be paid through it. The code is for giving more. The 99c fare is collected at the door another way, which still has to be decided.`,
+        `<div class="sec">The Rules</div>`,
+        `<ol>
+<li><b>The bus cannot be driven anywhere on the block without both MG and Brodie.</b> It takes the two of them, every time.</li>
+<li>It stays <b>unregistered,</b> and it stays <b>working at all times.</b></li>
+<li><b>Fully off grid:</b> solar and batteries, with no generator. It is silent, with no vibration, while it is being listened to.</li>
+</ol>`,
+        `<div class="sec">The Brief</div>`,
+        `<ul>
+<li><b>Two to five people</b> listening together, <b>lying in hammocks.</b> There are no seats in this bus.</li>
+<li><b>Maximum sound quality.</b> Every decision is judged by whether it makes the music sound better.</li>
+<li><b>No screen.</b> Everyone looks out of the windows.</li>
+<li><b>Driven from a laptop</b> that Brodie carries in and plugs in each time.</li>
+<li><b>The front section is the Mind Garden Library.</b> The listening section is behind it.</li>
+</ul>`,
+        `<div class="sec">The Hammocks</div>`,
+        `The whole bus is set up for <b>hammocks and nothing else.</b> You lie back, you look out of the window, and you listen. There are no seats to take up the room.`,
+        `<ul>
+<li><b>Hammock points are built into the bus,</b> for every hammock it carries. They are part of the fit-out and not an afterthought.</li>
+<li><b>Forgot yours? Buy one.</b> Mind Garden has a <b>purpose-built bus hammock for $299.99,</b> and <b>all proceeds go to finding the artist's day off.</b></li>
+<li><b>Didn't read the Guide before you came?</b> Then you turned up without a hammock, and that is on you. The same Mind Garden hammock fixes it, at the same price and for the same cause.</li>
+</ul>`,
+        `<div class="sec">Hammock Points</div>`,
+        `The mechanical side is covered, so this is only a short list of what matters for a hammock hanging from a bus.`,
+        `<ul>
+<li><b>Fix every point to the bus structure,</b> to the frame, ribs or pillars. Never to a window frame, a trim panel or a roof skin.</li>
+<li><b>Design each point for far more than a body's weight.</b> A hammock loads its ends with more than the weight of the person, and a swing or a person climbing in adds more again. Use a generous margin, and use load-rated hardware, not decorative rings or hooks.</li>
+<li><b>Fit each point so the hammock hangs where the sound is best</b> (see the layout below), because moving a hammock point later means drilling the shell again.</li>
+<li><b>Check every point on the same schedule as the rest of the bus,</b> and log it.</li>
+<li><b>Keep the hammocks off the speakers and the cables.</b> Plan a clear drop zone under each one.</li>
+</ul>`,
+        `<div class="sec">The Batteries and Power</div>`,
+        `Everything the listening room needs comes from the battery bank, so this is where the size of the system gets decided. The Guide used Genelec's own published power figures for the speakers and subs it recommends further down.`,
+        `<div class="sec">What the Gear Draws</div>`,
+        `<div class="maths"><div class="tw"><table><thead><tr><th>Item</th><th>Asleep</th><th>Idle</th><th>Full output</th><th>Qty</th></tr></thead><tbody>
+<tr><td>Genelec 8341A speaker</td><td>0.5 W or less</td><td>16 W or less</td><td>250 W</td><td>2</td></tr>
+<tr><td>Genelec 7350A subwoofer</td><td>0.5 W or less</td><td>8.5 W or less</td><td>150 W</td><td>4</td></tr>
+<tr><td><b>All six together</b></td><td>about 3 W</td><td>about 66 W</td><td>about 1,100 W</td><td></td></tr>
+</tbody></table></div></div>`,
+        `The "full output" figure is the most the amplifiers could ever pull, which you will not reach while listening to music. It is the number that sizes the inverter. The number that sizes the battery is the <b>average</b> draw over a session, and that depends on how loud you play and what you play. Measure it with a plug-in power meter on the first day and replace the guesses below with real numbers.`,
+        `On top of the audio gear, add the <b>laptop, the lights, the fans and the inverter's own idle draw.</b> A good rule of thumb is to add about 100 W for all of that until you have measured it.`,
+        `<div class="sec">Sizing the Battery</div>`,
+        `<div class="maths"><div class="fm">Battery (kWh) = average watts x hours listening<br>&nbsp;&nbsp;&divide; 0.9 (inverter efficiency)<br>&nbsp;&nbsp;&divide; 0.8 (the usable part of a lithium bank)<br>&nbsp;&nbsp;x days you want to run with no sun</div></div>`,
+        `<b>A worked example,</b> using guessed numbers: 300 W average (audio plus the extras) for an 8-hour listening day.`,
+        `<div class="maths"><div class="fm">300 W x 8 h = 2.4 kWh used<br>2.4 &divide; 0.9 = 2.67 kWh from the battery<br>2.67 &divide; 0.8 = 3.3 kWh of bank<br>x 2 days with no sun = about 6.7 kWh</div></div>`,
+        `At 48 V, 6.7 kWh is about <b>140 Ah.</b> At 24 V it is about 280 Ah. Change the average watts and the hours, and the answer scales with them. A lighter day at 150 W for 4 hours needs only about 0.8 kWh of bank per day without sun.`,
+        `<ul>
+<li><b>Lithium iron phosphate (LiFePO4) is the usual choice.</b> It handles deep daily cycling, it is light, and it does not mind a partly full state.</li>
+<li><b>A higher system voltage (48 V) means thinner cable and smaller currents,</b> which is easier to keep quiet and cool. You two will make the call.</li>
+<li><b>A battery management system with a proper main isolator and fusing</b> at the bank, sized for the fault current of a bank this size.</li>
+</ul>`,
+        `<div class="sec">Sizing the Solar</div>`,
+        `<div class="maths"><div class="fm">Panels (watts) = daily kWh used &divide; (peak sun hours x 0.75)</div></div>`,
+        `Peak sun hours change a lot between summer and winter in East Gippsland, so size for the <b>worst month you intend to listen in,</b> and look up the real figures for the block. As a rough guide, if winter gives about 2.5 peak sun hours, then the 2.67 kWh a day from the example needs about 1.4 kW of panels. A full-length bus roof can often take 3 kW or more, which leaves room to spare, and gives the system a good chance of recovering from a run of grey days.`,
+        `Use an <b>MPPT charge controller</b> sized for the array and the bank voltage.`,
+        `<div class="sec">The Inverter</div>`,
+        `<ul>
+<li><b>Pure sine only.</b> Genelec's manual for the 8341A recommends filtering harmonics out of the supply when it runs from an inverter or a generator. A clean sine wave does that job in the first place.</li>
+<li><b>Size it for the worst case,</b> which is about 1,100 W for the six audio units, plus the laptop and the extras. A 2 kW unit leaves a comfortable margin.</li>
+<li><b>Choose a low idle draw.</b> The inverter is on for the whole session, so its own consumption is part of the average.</li>
+<li><b>Turn on the speakers' sleep mode.</b> Genelec's Intelligent Signal Sensing (ISS) drops each unit to under a watt when there is no signal. It is switched on through the GLM software, and it is off by default on at least some models.</li>
+</ul>`,
+        `<div class="sec">Keeping the Power Silent</div>`,
+        `The point of running on batteries is silence, so the power system must not make noise or add it to the music.`,
+        `<ul>
+<li><b>Put the inverter, charge controller and battery bank away from the listening end,</b> in a compartment with vibration mounts. Inverters and chargers have fans and coils that whine or buzz.</li>
+<li><b>Let the sun charge the bank when nobody is listening,</b> so the charge controller is idle during a session, and nothing is switching on the same wiring as the music.</li>
+<li><b>Run the audio on its own circuit,</b> and keep the audio cables away from the DC cables and the inverter.</li>
+<li><b>Balanced XLR cables for the speakers and subs,</b> which are the standard answer to hum.</li>
+<li><b>Ground everything at one point.</b> Ground loops cause most of the hum in a mobile system.</li>
+<li><b>Power the laptop from its own battery,</b> or put it on a clean, isolated supply. A noisy laptop charger can leak hum into the signal.</li>
+<li><b>No engine and no generator while anyone is listening.</b></li>
+</ul>`,
+        `<div class="sec">The Room the Sound Gets</div>`,
+        `The Guide does not have the bus's real measurements, so it has assumed, for a large bus, a <b>listening section about 8.0 m long, 2.4 m wide and 2.1 m high inside,</b> roughly 40 cubic metres, with the library in the front part. Change the numbers to match the real bus. The method stays the same.`,
+        `A large bus is long, narrow and low, which is a hard shape for sound. It also has a thin metal shell that rings, a lot of glass that reflects, and a floor that carries vibration straight into everything. All of that is fixable, and the fixes are the biggest part of the work. A curved roof helps, because it does not bounce sound straight back the way a flat ceiling does.`,
+        `<div class="sec">The Big Idea: Five People, One Room</div>`,
+        `Stereo has one perfect spot. Five people cannot all lie in it, so the plan is to make every hammock close to good. Four things do almost all of the work:`,
+        `<ol>
+<li><b>Speakers with a wide, even spread</b> (a coaxial or waveguide design), so the sound is still good a little off to the side, and the hammock swings do not matter as much.</li>
+<li><b>Hammocks hung close to the centre line,</b> side by side, with the ears of the front hammocks at the 38 per cent line.</li>
+<li><b>Several subwoofers and room correction.</b> This is the biggest single lever for bass that is even across every hammock, and it matters more than anything else in a small room.</li>
+<li><b>Absorbers in the right places,</b> so the room stops fighting the speakers.</li>
+</ol>`,
+        `The honest trade: the more people there are, the less perfect it is for any one of them. The goal is a good spot for everyone, not a perfect spot for one.`,
+        `<div class="sec">The Layout</div>`,
+        `<div class="maths"><div class="fm">SPEAKER END (closed)                                   DOOR END<br>[sub]  [L spk]  [R spk]  [sub]   feet ........ ears           LIBRARY<br>        0.3-0.5 m from wall         front hammocks: ears at about 3.0 m<br>back hammocks: ears at about 6 m<br>hammocks: feet toward the speakers, heads back<br>windows: along the long side walls, beside the hammocks</div></div>`,
+        `<ul>
+<li><b>Speakers</b> on the closed end, about 1.3 m apart, 0.3 to 0.5 m off the wall, and slightly angled in.</li>
+<li><b>Lie with your feet toward the speakers,</b> face up. That keeps left and right the right way round, and it is the natural way to lie back and listen.</li>
+<li><b>Put the ears of the front hammocks at about 3.0 m</b> from the speaker wall. That is 38 per cent of the 8 m room length, the standard best compromise between bass peaks and dips.</li>
+<li><b>Two bays of hammocks,</b> each two abreast and hung lengthwise. A front bay with ears at about 3.0 m, and a back bay further down the bus with ears at about 6 m. That is <b>four hammocks</b> comfortably. A fifth means a third hammock across one bay, which is tight, or one hung at a second height. With the real bus measured, the Guide can lay out the exact spots.</li>
+<li><b>Hang the back bay a little higher than the front bay,</b> so the people in it hear over the people in front. Within each bay, keep the ears at about the same height. Measure it lying down, not standing.</li>
+<li><b>The library at the front of the bus</b> works as the rear wall treatment. A wall of books and records breaks up the sound the way a diffuser does.</li>
+<li><b>The windows</b> are the view, and they are also the problem. Glass reflects, so each window needs a heavy curtain, a sliding shutter or a removable panel that can close for critical listening. Lying back, the view sits above the line of the speakers.</li>
+<li><b>Hammocks swing,</b> and a swinging head changes the sound. Keep the points close to still, and hang the hammocks so they settle quickly.</li>
+</ul>`,
+        `<div class="sec">What the Shell Needs Before the Sound Goes In</div>`,
+        `<ul>
+<li><b>A dead shell.</b> Bare metal rings like a bell. Sound-deadening mat on the walls, floor and roof, with a layer of dense mass on top, turns a drum into a room.</li>
+<li><b>A decoupled floor.</b> The speakers and subs sit on isolation feet, so the bus structure does not carry their vibration into everything else. A bus floor is the worst possible stand.</li>
+<li><b>A closed speaker wall.</b> A solid end with no holes behind or beside the speakers.</li>
+<li><b>Sealed doors and windows,</b> so wind, rain and birds stay outside the music.</li>
+<li><b>No rattles.</b> Every panel, handle, frame and window latch that can buzz will buzz at some bass note. Find them and fix them.</li>
+<li><b>A quiet air path,</b> so the air handling does not hiss under the music.</li>
+</ul>`,
+        `<div class="sec">The Acoustics</div>`,
+        `The lowest room resonances (the axial modes) for 8.0 x 2.4 x 2.1 m land here:`,
+        `<div class="maths"><div class="fm">Length:  21 Hz, 43 Hz, 64 Hz, 86 Hz<br>Width:   71 Hz, 143 Hz<br>Height:  82 Hz, 163 Hz<br>Above about 200 Hz the room stops resonating<br>and starts to behave like a space you can treat.</div></div>`,
+        `<b>The target</b> is a reverb time of about <b>0.25 to 0.35 seconds,</b> inside the 0.2 to 0.4 range usually recommended for a good listening room. A bare bus interior of metal, glass and vinyl absorbs almost nothing, so the treatment has to provide nearly all of it. That works out to roughly <b>14 to 16 square metres of thick broadband absorber</b> in a space this big. Measure to confirm.`,
+        `<div class="maths"><div class="tw"><table><thead><tr><th>Where</th><th>What</th><th>Roughly</th></tr></thead><tbody>
+<tr><td>Corners at the speaker end, and at the library end</td><td>Floor-to-ceiling bass traps, 200 to 400 mm deep, with an air gap behind</td><td>4 traps</td></tr>
+<tr><td>Speaker wall</td><td>100 to 150 mm broadband panels behind and between the speakers</td><td>about 3 m&sup2;</td></tr>
+<tr><td>Side walls, first reflections</td><td>100 mm panels between the windows, at the mirror-trick points, down the length of both bays</td><td>about 5 m&sup2;</td></tr>
+<tr><td>Roof</td><td>A 100 mm cloud above the hammocks, with an air gap</td><td>about 4 m&sup2;</td></tr>
+<tr><td>Library end</td><td>Books and records as diffusion</td><td>the shelving</td></tr>
+<tr><td>Floor</td><td>A thick rug between the speakers and the hammocks</td><td>about 2 x 1.5 m</td></tr>
+<tr><td>Windows</td><td>Heavy curtains or sliding shutters on every window</td><td>all of them</td></tr>
+</tbody></table></div></div>`,
+        `<b>The mirror trick:</b> lie in the hammock while a helper slides a mirror along the side wall. Wherever you can see a speaker in the mirror, that is a first-reflection point, and a panel goes there.`,
+        `<b>The honest limit:</b> an absorber needs a depth of about a quarter of the wavelength it is working on, and a 100 Hz wave is about 3.4 m long. Porous traps cannot reach down to the 21 Hz length mode in a space this size. For that bass the tools are <b>the subwoofers, where they sit and the room-correction EQ.</b> No room is perfect, but this one can get remarkably close.`,
+        `<div class="sec">The Bass Plan</div>`,
+        `<ul>
+<li><b>Start with two subs,</b> one at the centre of the speaker wall and one at the centre of the library end. Together they smooth out the length modes across the whole row.</li>
+<li><b>Four subs is the target.</b> Add one on each long wall at mid-length, low down. Four subs, set up by measurement, give the most even bass from hammock to hammock that a room this shape can get. In a bus this long, you may find that six subs, with a pair added further down the bus, flatten the back bay too. Measure it before you decide.</li>
+<li><b>Isolate every sub from the floor.</b> In a bus this matters more than in a house.</li>
+<li><b>Set them up with measurements, not by ear.</b> The room-correction system gets the levels and delays right so the subs work together instead of fighting.</li>
+</ul>`,
+        `<div class="sec">The Sound Gear</div>`,
+        `<b>The pick:</b>`,
+        `<ul>
+<li><b>Two Genelec 8341A speakers.</b> It is a point-source monitor, which means its drivers sit in one spot and the sound stays consistent as you move around. That suits a row of five better than most speakers. It is active, so the amplifiers are built in.</li>
+<li><b>Four Genelec 7350A subwoofers,</b> placed as in the bass plan.</li>
+<li><b>The Genelec GLM kit</b> (the adapter and measuring mic). The speakers and subs are set up together by the GLM software, which does the room correction for you.</li>
+<li><b>A good USB audio interface or DAC with balanced outputs,</b> so the laptop feeds the speakers over balanced XLR.</li>
+<li><b>Balanced XLR cables</b> throughout.</li>
+</ul>`,
+        `<b>The distance problem:</b> in a large bus the back bay is about 6 m from the speakers. The 8341A is sold as a short to medium distance monitor, so for the back bay the bigger <b>Genelec 8351B</b> is the safer choice. The Guide has not checked its power draw, so measure it. The extra speaker size also means a bigger load for the battery.`,
+        `<b>If you would rather go passive:</b> KEF LS50 Meta speakers, a good integrated amp with a DAC, SVS SB-1000 Pro subs, and a miniDSP SHD running Dirac Live for the room correction. The passive amp then becomes part of the power load, so measure it.`,
+        `<div class="sec">The Order of Work</div>`,
+        `<ol>
+<li><b>Deaden the shell</b>, fit the roof panels and batteries, and <b>fix the hammock points.</b></li>
+<li><b>Measure the empty room</b> before any treatment goes in.</li>
+<li>Fit the <b>corner traps</b> first. They give the biggest change for the least effort.</li>
+<li>Add the <b>speaker wall panels</b>, the <b>side panels</b> and the <b>roof cloud</b>, and measure again.</li>
+<li>Place the <b>speakers and subs</b> on isolation feet, and hang the hammocks with their ears at the 38 per cent line.</li>
+<li>Run the <b>room correction</b>, one change at a time.</li>
+<li>Put a <b>power meter</b> on the audio circuit and log a full session. Update the battery numbers from the real figures.</li>
+<li>Hang the <b>curtains</b>, lay the rug and fill the library shelves.</li>
+<li>Finish by listening to music you know very well, lying in the hammocks, with as many people as the bus holds. Trust that over any graph.</li>
+</ol>`,
+        `<div class="sec">What Not to Do</div>`,
+        `<ul>
+<li>Do not cover the walls in thin foam wedges or egg cartons. They only affect the highs and leave the bass alone.</li>
+<li>Do not run the engine or a generator while anyone is listening.</li>
+<li>Do not run the speakers from a modified-sine or cheap inverter.</li>
+<li>Do not buy speakers that only sound good in one spot.</li>
+<li>Do not set up room correction standing up. Measure with the mic at lying ear height, at each hammock.</li>
+<li>Do not skip the measuring mic. It is the one thing that tells you the truth about the room.</li>
+</ul>`,
+        `<div class="sec">Where the Guide Looked</div>`,
+        `<ul>
+<li>8341A power figures: <a href="https://genelec.com/8341A" target="_blank" rel="noopener">Genelec</a>, and the idle and full-output numbers on the <a href="https://www.adorama.com/genelec-8341a-6-7-inch-550w-3-way-active-studio-monitor/p/gegnc8341am" target="_blank" rel="noopener">Adorama spec sheet</a></li>
+<li>7350A power figures: <a href="https://www.genelec.com/7350A" target="_blank" rel="noopener">Genelec</a></li>
+<li>Inverter and sleep-mode notes: the <a href="https://www.manualslib.com/manual/1385120/Genelec-8341a.html?page=2" target="_blank" rel="noopener">8341A operating manual</a></li>
+<li>Listening-room targets: <a href="https://www.audioholics.com/room-acoustics/listening-room-acoustics" target="_blank" rel="noopener">Audioholics</a></li>
+<li>The 38 per cent rule: <a href="https://realtraps.com/art_room-setup.htm" target="_blank" rel="noopener">RealTraps</a></li>
+</ul>`,
+        `<div class="short">The battery and solar numbers use guessed averages. Measure a real session with a power meter and plug the results into the formulas.</div>`
+      ],
+      see:[] },
     { id:"trench", cat:"Places", title:"The Trench", pins:[[53.9,7.2]],
       text:[
         `Where the day finishes, metres from the Bend.`,
@@ -3762,193 +3949,6 @@ window.GUIDE = {
         `<div class="short">Thank you. You know who you are.</div>`
       ],
       see:["savealife","brodie","outofthewoods","matt"] },
-    { id:"listeningroom", cat:"Things", title:"Please Don't Drive the Bus Into My Asshole",
-      quote:["It takes two people to drive it. Please keep it away from the neighbours."],
-      text:[
-        `<div class="short">This is the Guide's private plan for the listening room: an <b>old bus</b> built for <b>two to five people</b> to hear music at the best sound quality it can give. The bus, the budget and the mechanical side are all handled. This page covers the <b>sound</b> and the <b>batteries</b>.</div>`,
-        `<div class="sec">How It Became a Bus</div>`,
-        `The listening room was always going to be a bus. It was <b>Matt's dream,</b> and Brodie was once again wrong about it. That is exactly why <b>killing your ego is fucking good:</b> the best idea in the room was not the one Brodie was holding. Every other plan has been deleted.`,
-        `<div class="sec">Who Does What</div>`,
-        `<ul>
-<li><b>MG picks the bus,</b> and has found it.</li>
-<li><b>Brodie is in charge of the sound.</b> The speakers, the acoustics and the power for them are his.</li>
-</ul>`,
-        `<div class="sec">The Fare</div>`,
-        `There is exactly one way into the bus, and that is to <b>pay the fare: 99c.</b> The fare funds <b>the artist's day off.</b> Nobody gets in any other way.`,
-        `<div class="sec">The Fare Gate: the QR Code at the Door</div>`,
-        `Right at the door there is a <b>QR code.</b> Anyone can point a phone at it, and it opens the <b>GoFundMe for the artist's day off.</b> It is how people give more than the fare, and how the money reaches the artists.`,
-        `<ul><li><b>The GoFundMe is not set up yet.</b> When it is, its link goes into the code. Until then the plaque stays blank.</li><li><b>Make the plaque once, and never reprint it.</b> The code should point at a short redirect link that Mind Garden controls, and the redirect points at the GoFundMe. If the fundraiser ever moves, only the redirect changes.</li><li><b>Rigid and weatherproof.</b> Print it on aluminium or rigid UV-stable plastic, matt so it does not glare, and fix it where rain and sun cannot reach it.</li><li><b>Big and plain.</b> At least 10 cm square, black on white, with a clear blank border all the way round it. Use the highest error correction setting, so a scratch or a bit of dust does not stop it scanning.</li><li><b>At hand height by the door,</b> about chest height, with a small light on the battery system so it can be scanned at night.</li><li><b>Print the short link in plain words under the code,</b> for the phone that will not scan.</li><li><b>Test it with several different phones,</b> in sun and in shade, before the plaque goes up.</li><li><b>The sign says what it is for:</b> "Scan to fund the artist's day off."</li></ul>`,
-        `<b>A note on the numbers:</b> GoFundMe takes a minimum donation of $5 in Australian dollars, so the 99c fare cannot be paid through it. The code is for giving more. The 99c fare is collected at the door another way, which still has to be decided.`,
-        `<div class="sec">The Rules</div>`,
-        `<ol>
-<li><b>The bus cannot be driven anywhere on the block without both MG and Brodie.</b> It takes the two of them, every time.</li>
-<li>It stays <b>unregistered,</b> and it stays <b>working at all times.</b></li>
-<li><b>Fully off grid:</b> solar and batteries, with no generator. It is silent, with no vibration, while it is being listened to.</li>
-</ol>`,
-        `<div class="sec">The Brief</div>`,
-        `<ul>
-<li><b>Two to five people</b> listening together, <b>lying in hammocks.</b> There are no seats in this bus.</li>
-<li><b>Maximum sound quality.</b> Every decision is judged by whether it makes the music sound better.</li>
-<li><b>No screen.</b> Everyone looks out of the windows.</li>
-<li><b>Driven from a laptop</b> that Brodie carries in and plugs in each time.</li>
-<li><b>The front section is the Mind Garden Library.</b> The listening section is behind it.</li>
-</ul>`,
-        `<div class="sec">The Hammocks</div>`,
-        `The whole bus is set up for <b>hammocks and nothing else.</b> You lie back, you look out of the window, and you listen. There are no seats to take up the room.`,
-        `<ul>
-<li><b>Hammock points are built into the bus,</b> for every hammock it carries. They are part of the fit-out and not an afterthought.</li>
-<li><b>Forgot yours? Buy one.</b> Mind Garden has a <b>purpose-built bus hammock for $299.99,</b> and <b>all proceeds go to finding the artist's day off.</b></li>
-<li><b>Didn't read the Guide before you came?</b> Then you turned up without a hammock, and that is on you. The same Mind Garden hammock fixes it, at the same price and for the same cause.</li>
-</ul>`,
-        `<div class="sec">Hammock Points</div>`,
-        `The mechanical side is covered, so this is only a short list of what matters for a hammock hanging from a bus.`,
-        `<ul>
-<li><b>Fix every point to the bus structure,</b> to the frame, ribs or pillars. Never to a window frame, a trim panel or a roof skin.</li>
-<li><b>Design each point for far more than a body's weight.</b> A hammock loads its ends with more than the weight of the person, and a swing or a person climbing in adds more again. Use a generous margin, and use load-rated hardware, not decorative rings or hooks.</li>
-<li><b>Fit each point so the hammock hangs where the sound is best</b> (see the layout below), because moving a hammock point later means drilling the shell again.</li>
-<li><b>Check every point on the same schedule as the rest of the bus,</b> and log it.</li>
-<li><b>Keep the hammocks off the speakers and the cables.</b> Plan a clear drop zone under each one.</li>
-</ul>`,
-        `<div class="sec">The Batteries and Power</div>`,
-        `Everything the listening room needs comes from the battery bank, so this is where the size of the system gets decided. The Guide used Genelec's own published power figures for the speakers and subs it recommends further down.`,
-        `<div class="sec">What the Gear Draws</div>`,
-        `<div class="maths"><div class="tw"><table><thead><tr><th>Item</th><th>Asleep</th><th>Idle</th><th>Full output</th><th>Qty</th></tr></thead><tbody>
-<tr><td>Genelec 8341A speaker</td><td>0.5 W or less</td><td>16 W or less</td><td>250 W</td><td>2</td></tr>
-<tr><td>Genelec 7350A subwoofer</td><td>0.5 W or less</td><td>8.5 W or less</td><td>150 W</td><td>4</td></tr>
-<tr><td><b>All six together</b></td><td>about 3 W</td><td>about 66 W</td><td>about 1,100 W</td><td></td></tr>
-</tbody></table></div></div>`,
-        `The "full output" figure is the most the amplifiers could ever pull, which you will not reach while listening to music. It is the number that sizes the inverter. The number that sizes the battery is the <b>average</b> draw over a session, and that depends on how loud you play and what you play. Measure it with a plug-in power meter on the first day and replace the guesses below with real numbers.`,
-        `On top of the audio gear, add the <b>laptop, the lights, the fans and the inverter's own idle draw.</b> A good rule of thumb is to add about 100 W for all of that until you have measured it.`,
-        `<div class="sec">Sizing the Battery</div>`,
-        `<div class="maths"><div class="fm">Battery (kWh) = average watts x hours listening<br>&nbsp;&nbsp;&divide; 0.9 (inverter efficiency)<br>&nbsp;&nbsp;&divide; 0.8 (the usable part of a lithium bank)<br>&nbsp;&nbsp;x days you want to run with no sun</div></div>`,
-        `<b>A worked example,</b> using guessed numbers: 300 W average (audio plus the extras) for an 8-hour listening day.`,
-        `<div class="maths"><div class="fm">300 W x 8 h = 2.4 kWh used<br>2.4 &divide; 0.9 = 2.67 kWh from the battery<br>2.67 &divide; 0.8 = 3.3 kWh of bank<br>x 2 days with no sun = about 6.7 kWh</div></div>`,
-        `At 48 V, 6.7 kWh is about <b>140 Ah.</b> At 24 V it is about 280 Ah. Change the average watts and the hours, and the answer scales with them. A lighter day at 150 W for 4 hours needs only about 0.8 kWh of bank per day without sun.`,
-        `<ul>
-<li><b>Lithium iron phosphate (LiFePO4) is the usual choice.</b> It handles deep daily cycling, it is light, and it does not mind a partly full state.</li>
-<li><b>A higher system voltage (48 V) means thinner cable and smaller currents,</b> which is easier to keep quiet and cool. You two will make the call.</li>
-<li><b>A battery management system with a proper main isolator and fusing</b> at the bank, sized for the fault current of a bank this size.</li>
-</ul>`,
-        `<div class="sec">Sizing the Solar</div>`,
-        `<div class="maths"><div class="fm">Panels (watts) = daily kWh used &divide; (peak sun hours x 0.75)</div></div>`,
-        `Peak sun hours change a lot between summer and winter in East Gippsland, so size for the <b>worst month you intend to listen in,</b> and look up the real figures for the block. As a rough guide, if winter gives about 2.5 peak sun hours, then the 2.67 kWh a day from the example needs about 1.4 kW of panels. A full-length bus roof can often take 3 kW or more, which leaves room to spare, and gives the system a good chance of recovering from a run of grey days.`,
-        `Use an <b>MPPT charge controller</b> sized for the array and the bank voltage.`,
-        `<div class="sec">The Inverter</div>`,
-        `<ul>
-<li><b>Pure sine only.</b> Genelec's manual for the 8341A recommends filtering harmonics out of the supply when it runs from an inverter or a generator. A clean sine wave does that job in the first place.</li>
-<li><b>Size it for the worst case,</b> which is about 1,100 W for the six audio units, plus the laptop and the extras. A 2 kW unit leaves a comfortable margin.</li>
-<li><b>Choose a low idle draw.</b> The inverter is on for the whole session, so its own consumption is part of the average.</li>
-<li><b>Turn on the speakers' sleep mode.</b> Genelec's Intelligent Signal Sensing (ISS) drops each unit to under a watt when there is no signal. It is switched on through the GLM software, and it is off by default on at least some models.</li>
-</ul>`,
-        `<div class="sec">Keeping the Power Silent</div>`,
-        `The point of running on batteries is silence, so the power system must not make noise or add it to the music.`,
-        `<ul>
-<li><b>Put the inverter, charge controller and battery bank away from the listening end,</b> in a compartment with vibration mounts. Inverters and chargers have fans and coils that whine or buzz.</li>
-<li><b>Let the sun charge the bank when nobody is listening,</b> so the charge controller is idle during a session, and nothing is switching on the same wiring as the music.</li>
-<li><b>Run the audio on its own circuit,</b> and keep the audio cables away from the DC cables and the inverter.</li>
-<li><b>Balanced XLR cables for the speakers and subs,</b> which are the standard answer to hum.</li>
-<li><b>Ground everything at one point.</b> Ground loops cause most of the hum in a mobile system.</li>
-<li><b>Power the laptop from its own battery,</b> or put it on a clean, isolated supply. A noisy laptop charger can leak hum into the signal.</li>
-<li><b>No engine and no generator while anyone is listening.</b></li>
-</ul>`,
-        `<div class="sec">The Room the Sound Gets</div>`,
-        `The Guide does not have the bus's real measurements, so it has assumed, for a large bus, a <b>listening section about 8.0 m long, 2.4 m wide and 2.1 m high inside,</b> roughly 40 cubic metres, with the library in the front part. Change the numbers to match the real bus. The method stays the same.`,
-        `A large bus is long, narrow and low, which is a hard shape for sound. It also has a thin metal shell that rings, a lot of glass that reflects, and a floor that carries vibration straight into everything. All of that is fixable, and the fixes are the biggest part of the work. A curved roof helps, because it does not bounce sound straight back the way a flat ceiling does.`,
-        `<div class="sec">The Big Idea: Five People, One Room</div>`,
-        `Stereo has one perfect spot. Five people cannot all lie in it, so the plan is to make every hammock close to good. Four things do almost all of the work:`,
-        `<ol>
-<li><b>Speakers with a wide, even spread</b> (a coaxial or waveguide design), so the sound is still good a little off to the side, and the hammock swings do not matter as much.</li>
-<li><b>Hammocks hung close to the centre line,</b> side by side, with the ears of the front hammocks at the 38 per cent line.</li>
-<li><b>Several subwoofers and room correction.</b> This is the biggest single lever for bass that is even across every hammock, and it matters more than anything else in a small room.</li>
-<li><b>Absorbers in the right places,</b> so the room stops fighting the speakers.</li>
-</ol>`,
-        `The honest trade: the more people there are, the less perfect it is for any one of them. The goal is a good spot for everyone, not a perfect spot for one.`,
-        `<div class="sec">The Layout</div>`,
-        `<div class="maths"><div class="fm">SPEAKER END (closed)                                   DOOR END<br>[sub]  [L spk]  [R spk]  [sub]   feet ........ ears           LIBRARY<br>        0.3-0.5 m from wall         front hammocks: ears at about 3.0 m<br>back hammocks: ears at about 6 m<br>hammocks: feet toward the speakers, heads back<br>windows: along the long side walls, beside the hammocks</div></div>`,
-        `<ul>
-<li><b>Speakers</b> on the closed end, about 1.3 m apart, 0.3 to 0.5 m off the wall, and slightly angled in.</li>
-<li><b>Lie with your feet toward the speakers,</b> face up. That keeps left and right the right way round, and it is the natural way to lie back and listen.</li>
-<li><b>Put the ears of the front hammocks at about 3.0 m</b> from the speaker wall. That is 38 per cent of the 8 m room length, the standard best compromise between bass peaks and dips.</li>
-<li><b>Two bays of hammocks,</b> each two abreast and hung lengthwise. A front bay with ears at about 3.0 m, and a back bay further down the bus with ears at about 6 m. That is <b>four hammocks</b> comfortably. A fifth means a third hammock across one bay, which is tight, or one hung at a second height. With the real bus measured, the Guide can lay out the exact spots.</li>
-<li><b>Hang the back bay a little higher than the front bay,</b> so the people in it hear over the people in front. Within each bay, keep the ears at about the same height. Measure it lying down, not standing.</li>
-<li><b>The library at the front of the bus</b> works as the rear wall treatment. A wall of books and records breaks up the sound the way a diffuser does.</li>
-<li><b>The windows</b> are the view, and they are also the problem. Glass reflects, so each window needs a heavy curtain, a sliding shutter or a removable panel that can close for critical listening. Lying back, the view sits above the line of the speakers.</li>
-<li><b>Hammocks swing,</b> and a swinging head changes the sound. Keep the points close to still, and hang the hammocks so they settle quickly.</li>
-</ul>`,
-        `<div class="sec">What the Shell Needs Before the Sound Goes In</div>`,
-        `<ul>
-<li><b>A dead shell.</b> Bare metal rings like a bell. Sound-deadening mat on the walls, floor and roof, with a layer of dense mass on top, turns a drum into a room.</li>
-<li><b>A decoupled floor.</b> The speakers and subs sit on isolation feet, so the bus structure does not carry their vibration into everything else. A bus floor is the worst possible stand.</li>
-<li><b>A closed speaker wall.</b> A solid end with no holes behind or beside the speakers.</li>
-<li><b>Sealed doors and windows,</b> so wind, rain and birds stay outside the music.</li>
-<li><b>No rattles.</b> Every panel, handle, frame and window latch that can buzz will buzz at some bass note. Find them and fix them.</li>
-<li><b>A quiet air path,</b> so the air handling does not hiss under the music.</li>
-</ul>`,
-        `<div class="sec">The Acoustics</div>`,
-        `The lowest room resonances (the axial modes) for 8.0 x 2.4 x 2.1 m land here:`,
-        `<div class="maths"><div class="fm">Length:  21 Hz, 43 Hz, 64 Hz, 86 Hz<br>Width:   71 Hz, 143 Hz<br>Height:  82 Hz, 163 Hz<br>Above about 200 Hz the room stops resonating<br>and starts to behave like a space you can treat.</div></div>`,
-        `<b>The target</b> is a reverb time of about <b>0.25 to 0.35 seconds,</b> inside the 0.2 to 0.4 range usually recommended for a good listening room. A bare bus interior of metal, glass and vinyl absorbs almost nothing, so the treatment has to provide nearly all of it. That works out to roughly <b>14 to 16 square metres of thick broadband absorber</b> in a space this big. Measure to confirm.`,
-        `<div class="maths"><div class="tw"><table><thead><tr><th>Where</th><th>What</th><th>Roughly</th></tr></thead><tbody>
-<tr><td>Corners at the speaker end, and at the library end</td><td>Floor-to-ceiling bass traps, 200 to 400 mm deep, with an air gap behind</td><td>4 traps</td></tr>
-<tr><td>Speaker wall</td><td>100 to 150 mm broadband panels behind and between the speakers</td><td>about 3 m&sup2;</td></tr>
-<tr><td>Side walls, first reflections</td><td>100 mm panels between the windows, at the mirror-trick points, down the length of both bays</td><td>about 5 m&sup2;</td></tr>
-<tr><td>Roof</td><td>A 100 mm cloud above the hammocks, with an air gap</td><td>about 4 m&sup2;</td></tr>
-<tr><td>Library end</td><td>Books and records as diffusion</td><td>the shelving</td></tr>
-<tr><td>Floor</td><td>A thick rug between the speakers and the hammocks</td><td>about 2 x 1.5 m</td></tr>
-<tr><td>Windows</td><td>Heavy curtains or sliding shutters on every window</td><td>all of them</td></tr>
-</tbody></table></div></div>`,
-        `<b>The mirror trick:</b> lie in the hammock while a helper slides a mirror along the side wall. Wherever you can see a speaker in the mirror, that is a first-reflection point, and a panel goes there.`,
-        `<b>The honest limit:</b> an absorber needs a depth of about a quarter of the wavelength it is working on, and a 100 Hz wave is about 3.4 m long. Porous traps cannot reach down to the 21 Hz length mode in a space this size. For that bass the tools are <b>the subwoofers, where they sit and the room-correction EQ.</b> No room is perfect, but this one can get remarkably close.`,
-        `<div class="sec">The Bass Plan</div>`,
-        `<ul>
-<li><b>Start with two subs,</b> one at the centre of the speaker wall and one at the centre of the library end. Together they smooth out the length modes across the whole row.</li>
-<li><b>Four subs is the target.</b> Add one on each long wall at mid-length, low down. Four subs, set up by measurement, give the most even bass from hammock to hammock that a room this shape can get. In a bus this long, you may find that six subs, with a pair added further down the bus, flatten the back bay too. Measure it before you decide.</li>
-<li><b>Isolate every sub from the floor.</b> In a bus this matters more than in a house.</li>
-<li><b>Set them up with measurements, not by ear.</b> The room-correction system gets the levels and delays right so the subs work together instead of fighting.</li>
-</ul>`,
-        `<div class="sec">The Sound Gear</div>`,
-        `<b>The pick:</b>`,
-        `<ul>
-<li><b>Two Genelec 8341A speakers.</b> It is a point-source monitor, which means its drivers sit in one spot and the sound stays consistent as you move around. That suits a row of five better than most speakers. It is active, so the amplifiers are built in.</li>
-<li><b>Four Genelec 7350A subwoofers,</b> placed as in the bass plan.</li>
-<li><b>The Genelec GLM kit</b> (the adapter and measuring mic). The speakers and subs are set up together by the GLM software, which does the room correction for you.</li>
-<li><b>A good USB audio interface or DAC with balanced outputs,</b> so the laptop feeds the speakers over balanced XLR.</li>
-<li><b>Balanced XLR cables</b> throughout.</li>
-</ul>`,
-        `<b>The distance problem:</b> in a large bus the back bay is about 6 m from the speakers. The 8341A is sold as a short to medium distance monitor, so for the back bay the bigger <b>Genelec 8351B</b> is the safer choice. The Guide has not checked its power draw, so measure it. The extra speaker size also means a bigger load for the battery.`,
-        `<b>If you would rather go passive:</b> KEF LS50 Meta speakers, a good integrated amp with a DAC, SVS SB-1000 Pro subs, and a miniDSP SHD running Dirac Live for the room correction. The passive amp then becomes part of the power load, so measure it.`,
-        `<div class="sec">The Order of Work</div>`,
-        `<ol>
-<li><b>Deaden the shell</b>, fit the roof panels and batteries, and <b>fix the hammock points.</b></li>
-<li><b>Measure the empty room</b> before any treatment goes in.</li>
-<li>Fit the <b>corner traps</b> first. They give the biggest change for the least effort.</li>
-<li>Add the <b>speaker wall panels</b>, the <b>side panels</b> and the <b>roof cloud</b>, and measure again.</li>
-<li>Place the <b>speakers and subs</b> on isolation feet, and hang the hammocks with their ears at the 38 per cent line.</li>
-<li>Run the <b>room correction</b>, one change at a time.</li>
-<li>Put a <b>power meter</b> on the audio circuit and log a full session. Update the battery numbers from the real figures.</li>
-<li>Hang the <b>curtains</b>, lay the rug and fill the library shelves.</li>
-<li>Finish by listening to music you know very well, lying in the hammocks, with as many people as the bus holds. Trust that over any graph.</li>
-</ol>`,
-        `<div class="sec">What Not to Do</div>`,
-        `<ul>
-<li>Do not cover the walls in thin foam wedges or egg cartons. They only affect the highs and leave the bass alone.</li>
-<li>Do not run the engine or a generator while anyone is listening.</li>
-<li>Do not run the speakers from a modified-sine or cheap inverter.</li>
-<li>Do not buy speakers that only sound good in one spot.</li>
-<li>Do not set up room correction standing up. Measure with the mic at lying ear height, at each hammock.</li>
-<li>Do not skip the measuring mic. It is the one thing that tells you the truth about the room.</li>
-</ul>`,
-        `<div class="sec">Where the Guide Looked</div>`,
-        `<ul>
-<li>8341A power figures: <a href="https://genelec.com/8341A" target="_blank" rel="noopener">Genelec</a>, and the idle and full-output numbers on the <a href="https://www.adorama.com/genelec-8341a-6-7-inch-550w-3-way-active-studio-monitor/p/gegnc8341am" target="_blank" rel="noopener">Adorama spec sheet</a></li>
-<li>7350A power figures: <a href="https://www.genelec.com/7350A" target="_blank" rel="noopener">Genelec</a></li>
-<li>Inverter and sleep-mode notes: the <a href="https://www.manualslib.com/manual/1385120/Genelec-8341a.html?page=2" target="_blank" rel="noopener">8341A operating manual</a></li>
-<li>Listening-room targets: <a href="https://www.audioholics.com/room-acoustics/listening-room-acoustics" target="_blank" rel="noopener">Audioholics</a></li>
-<li>The 38 per cent rule: <a href="https://realtraps.com/art_room-setup.htm" target="_blank" rel="noopener">RealTraps</a></li>
-</ul>`,
-        `<div class="short">The battery and solar numbers use guessed averages. Measure a real session with a power meter and plug the results into the formulas.</div>`
-      ],
-      see:[] },
     { id:"lostproperty", cat:"Things", title:"Lost Property",
       text:[
         `<ul><li><b>Guitar pick</b></li><li><b>Sunglasses</b></li><li><b>Clippers</b></li><li><b>Time</b></li></ul>`,
