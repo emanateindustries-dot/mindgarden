@@ -354,97 +354,6 @@ window.GUIDE = {
       ],
       see:["find","day","door","trench"] },
 
-    { id:"trench", cat:"Places", title:"The Trench", pins:[[53.9,7.2]],
-      text:[
-        `Where the day finishes, metres from the Bend.`,
-        `<div class="sec">A Dance Floor, Built by a River</div>`,
-        `The Trench is a purpose-built dance floor. Nobody built it, exactly. It was foraged over years, as the river moved and changed with the landscape and left behind a long, benched stretch of soft sand, cut deep into the old riverbed. It sits in exactly the right place to dance in bare feet.`,
-        `<div class="sec">Why It Works</div>`,
-        `The soft sand is kind to your feet. The deep old riverbed gives shelter from the wind, and also, as it happens, amazing acoustics. The Guide has stood in a great many places and has rarely found one that sounds this good with no assistance. It is the sort of dance floor a lot of venues would like to have, and which none of them can buy.`,
-        `<div class="sec">A Deeply Spiritual Place</div>`,
-        `For all the dancing, the Trench is not only a dance floor. It is a deeply spiritual place, much like Mind Garden itself: ancient, untouched, and old enough to make most human concerns look brief. Some of Brodie's friends have had their first psychedelic experiences here, and the Guide understands why. The place does a lot of the work.`,
-        `So please respect it. If you come across someone lying on the sand with their eyes shut, let them be. Don't wake them, don't ask if they're alright (unless you genuinely think there is an issue), and don't dance on them. They are almost certainly fine. They are doing exactly what the Trench is for. Step around, keep your voice down, and carry on. The party will go on without them, and they would not want it any other way.`,
-        `<div class="sec">Who It Is For</div>`,
-        `A fellow traveller. A family member. A child. The Trench is built for dancing barefoot with all of them, and the Guide recommends bringing the family along and having a boogie.`,
-        `<div class="sec">If You Bring Children</div>`,
-        `<b>If you bring family into the Trench, you need a sober person looking after them, and they are your responsibility.</b> Yours, and nobody else's. The carer stays sober at all times while the children are under their supervision. There are three river swimming spots along the Trench, and children must be supervised at all times, in and out of the water. The Guide is very fond of the dancing and the family. It is far fonder of everyone going home. Full details are in <a href="#" data-open="children">Bringing Children</a>.`,
-        `<div class="sec">There Is Much to See</div>`,
-        `The Trench runs for hundreds of metres, and there is a lot in it. Take your time. Walk it. Look up at the walls the river made. You will not see it all in one afternoon, and the Guide considers that a feature.`,
-        `<div class="sec">Where It Leads</div>`,
-        `The Trench feeds into <a href="#" data-open="wwa">WWA</a>, <a href="#" data-open="bend">the Bend</a> and <a href="#" data-open="jonahs">Jonah's Pool</a>. If you want to see them, follow the Trench. It is, in effect, the main road, and the river was its engineer.`,
-        `<div class="sec">The Afternoon</div>`,
-        `Once the proper Mind Gardeners have made it through, avoiding <a href="#" data-open="kevin">Kevin</a> on the way, they descend into the Trench for the rest of the afternoon. This is what the day was building towards. Come down, kick your shoes off, and join them.`,
-        `You still have to walk back.`
-      ],
-      see:["bend","jonahs","leave","wwa","recovery","children"] },
-
-    { id:"bend", cat:"Places", title:"The Bend", pins:[[53.6,5.0]],
-      text:[
-        `The big turn right at the bottom of the property, as far from the Door as you can get, and a swim spot, metres from the party in the Trench. Bring bathers.`,
-        `<div class="sec">The Deepest, Sandiest Spot</div>`,
-        `The Bend is the deepest swimming spot near the Trench, and one of the sandiest. The river swings round in a long, slow turn and leaves the deep water on the outside and the soft sand on the inside, which is exactly where you want them both.`,
-        `<div class="sec">Built for Basking</div>`,
-        `The Bend was made for lying on warm sand. That is its job. You swim, you get out, and you lie in the sun on the sand while it dries you off. The Guide has watched many people arrive at the Bend with a plan for the afternoon and abandon it in under four minutes.`,
-        `<div class="sec">An Escape From the Noise</div>`,
-        `The Trench is loud, in the best way. It has the dancing, the acoustics, the sound of a great many people having the time of their lives. The Bend is only metres away, and the Guide does not know how, but it is a different world. If you have had enough of the noise, walk a few steps, get in the water, and the party gradually turns into something you can hear from a comfortable distance. Then, when you are ready, you walk back and rejoin it.`,
-        `<div class="sec">If You Have Children</div>`,
-        `The Bend is deep, and it is a river. If you bring children, a sober carer must supervise them at all times, in and out of the water. See <a href="#" data-open="children">Bringing Children</a>.`
-      ],
-      see:["trench","jonahs","children"] },
-
-    { id:"jonahs", cat:"Places", title:"Jonah's Pool", pins:[],
-      text:[
-        `A swim spot. Bring bathers.`,
-        `The Guide has been told the full story of Jonah's Pool, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
-      ],
-      see:["bend","trench","must"] },
-
-    { id:"wwa", cat:"Places", title:"WWA", pins:[[50.7,7.2]],
-      quote:["“WWA” or weight of the world above me"],
-      text:[
-        `Up near the Trench.`,
-        `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
-      ],
-      see:["trench"] },
-
-    { id:"recovery", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
-      quote:["If you knock anything over here, not to worry just stack them back up again."],
-      text:[
-        `Recovery Lane is a short stretch of track that looks, at first glance, like somebody has been very busy and then gone away. This is accurate. It is a living, breathing art installation, and it has been built entirely by hand, one small contribution at a time, by people who happened to be walking past.`,
-        `Recovery Lane was essential to Brodie's recovery from his injury. The Guide does not know exactly how a pile of arranged objects in the bush repairs a person, but it has stopped asking. It works. Brodie says so, and the Lane is still there.`,
-        `<div class="sec">It Is Collaborative</div>`,
-        `Nobody owns Recovery Lane, nobody curates it, and nobody has ever been asked to sign off on a change. It is the only piece of art on the block with no artist, which is to say it has every artist. What you see when you walk through is the sum of everyone who stopped, looked around, and felt like doing something about it.`,
-        `<div class="sec">The Custom</div>`,
-        `It is customary to add something to Recovery Lane when you pass through, if you feel the need. You may feel nothing, and that is fine. You may feel a sudden and unexplained urge to move a stick six inches to the left. Trust that. It is probably load-bearing.`,
-        `<div class="sec">What You May Add</div>`,
-        `Anything you like, provided it meets two conditions. <b>It must be found nearby</b>: a stick, a stone, a strip of bark, a particularly judgmental seed pod. Nothing carried in, nothing bought, nothing that was not already living within sight of the Lane. And <b>it must be constructive, not destructive</b>. Add. Arrange. Balance. Stack. Do not snap a living branch off a tree to make your point, and do not take the Lane apart to make a better one. The Lane forgives a great deal, but not that.`,
-        `<div class="sec">If You Knock Something Over</div>`,
-        `You will. The Lane is made of things balanced on other things, and you will be walking past in a state of mild enlightenment or severe fatigue. If you knock anything over here, not to worry. Just stack it back up again. That's the whole lane. It was always going to fall over a bit, and the Lane is, in a real sense, the act of putting it back.`
-      ],
-      see:["trench","leave"] },
-
-    { id:"easy", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
-      quote:[
-        "All roads and made walking trails with machine are called easy street.",
-        "Easy way off easy street, also the #9 best termite mound is here.",
-        "Even easier way off easy street."
-      ],
-      text:[
-        `It is a truth universally acknowledged, in every corner of the galaxy that has ever had a corner, that nothing good is ever easy. The Guide has checked this against every known civilisation, three or four unknown ones, and a surprisingly well-travelled dog, and found no exceptions. Easy Street is the exception that proves the rule, and, as we shall see, it is only an exception in the sense that it is very nearly one.`,
-        `<div class="sec">What Easy Street Is</div>`,
-        `Easy Street is every road, and every walking trail made with a machine, on the whole property. On the map they are the blue lines. They are wide, they are sensible, they go somewhere, and they have been put there by somebody who wanted you to arrive. This makes them, by definition, the opposite of everything Mind Garden stands for.`,
-        `<div class="sec">On the Enjoyment of Easy Street</div>`,
-        `The Guide wishes to be perfectly clear that <b>you can have a great time on Easy Street.</b> You will enjoy yourself. The walking is pleasant. The views are agreeable. The people around you will be happy, well-rested, and in no particular hurry. Entire afternoons have been spent on Easy Street, and none of them have been wasted. It is a thoroughly decent place to be, and nobody will think any less of you for being on it.`,
-        `You will also, and this is the part the Guide feels obliged to mention gently, <b>never find Mind Garden there.</b> Not once. Not on a good day, not on a great day, not on the sort of day when the whole property seems to lean in and whisper. Mind Garden is not on Easy Street. Mind Garden is not near Easy Street. Mind Garden is, in the strictest geographical sense, wherever Easy Street isn't.`,
-        `<div class="sec">On Leaving</div>`,
-        `There is, you will notice on the map, an <i>easy way off Easy Street</i>, and an <i>even easier way off Easy Street</i>. The Guide admires the optimism of this. It is true that leaving Easy Street is as easy as stepping sideways. It is also true that stepping sideways is the only part of the whole day that anyone has ever found hard. This is not a contradiction. It is, if anything, the entire point.`,
-        `Beyond the edge of the blue, the ground gets steeper, the scrub gets closer, the map gets more of an opinion, and the whole thing starts to feel like exactly the sort of idea that sounded better at 06:00. That is where Mind Garden begins. The Guide has no further advice, except that nothing you came here for was ever going to be handed to you on a paved path.`,
-        `<div class="sec">A Note on the Way Home</div>`,
-        `For the record, Easy Street is also the way back. This is not a loophole, it is a safety net. If you are tired, if it is getting late, or if the day has gone sideways in a way that no longer feels like adventure, the blue lines will get you to the Door. Take them without shame. Just be through it before 18:00.`,
-        `On the dose: Easy Street may, at certain hours, appear to be moving. It is a road. It is not. Stay on it or step off it, but make the decision on purpose.`,
-      ],
-      see:["termites","safety"] },
-
     { id:"schwechten", cat:"Places", title:"G. Schwechten Ridge", pins:[[45.8,50.5]],
       quote:["Worth a visit."],
       text:[
@@ -549,6 +458,97 @@ window.GUIDE = {
         `<div class="short">Gentle, in order, and nothing forced. She has been through a lot of thinking, and she has crossed an ocean. She can wait for it to be done right.</div>`
       ],
       see:["neil","gully","leave"] },
+
+    { id:"trench", cat:"Places", title:"The Trench", pins:[[53.9,7.2]],
+      text:[
+        `Where the day finishes, metres from the Bend.`,
+        `<div class="sec">A Dance Floor, Built by a River</div>`,
+        `The Trench is a purpose-built dance floor. Nobody built it, exactly. It was foraged over years, as the river moved and changed with the landscape and left behind a long, benched stretch of soft sand, cut deep into the old riverbed. It sits in exactly the right place to dance in bare feet.`,
+        `<div class="sec">Why It Works</div>`,
+        `The soft sand is kind to your feet. The deep old riverbed gives shelter from the wind, and also, as it happens, amazing acoustics. The Guide has stood in a great many places and has rarely found one that sounds this good with no assistance. It is the sort of dance floor a lot of venues would like to have, and which none of them can buy.`,
+        `<div class="sec">A Deeply Spiritual Place</div>`,
+        `For all the dancing, the Trench is not only a dance floor. It is a deeply spiritual place, much like Mind Garden itself: ancient, untouched, and old enough to make most human concerns look brief. Some of Brodie's friends have had their first psychedelic experiences here, and the Guide understands why. The place does a lot of the work.`,
+        `So please respect it. If you come across someone lying on the sand with their eyes shut, let them be. Don't wake them, don't ask if they're alright (unless you genuinely think there is an issue), and don't dance on them. They are almost certainly fine. They are doing exactly what the Trench is for. Step around, keep your voice down, and carry on. The party will go on without them, and they would not want it any other way.`,
+        `<div class="sec">Who It Is For</div>`,
+        `A fellow traveller. A family member. A child. The Trench is built for dancing barefoot with all of them, and the Guide recommends bringing the family along and having a boogie.`,
+        `<div class="sec">If You Bring Children</div>`,
+        `<b>If you bring family into the Trench, you need a sober person looking after them, and they are your responsibility.</b> Yours, and nobody else's. The carer stays sober at all times while the children are under their supervision. There are three river swimming spots along the Trench, and children must be supervised at all times, in and out of the water. The Guide is very fond of the dancing and the family. It is far fonder of everyone going home. Full details are in <a href="#" data-open="children">Bringing Children</a>.`,
+        `<div class="sec">There Is Much to See</div>`,
+        `The Trench runs for hundreds of metres, and there is a lot in it. Take your time. Walk it. Look up at the walls the river made. You will not see it all in one afternoon, and the Guide considers that a feature.`,
+        `<div class="sec">Where It Leads</div>`,
+        `The Trench feeds into <a href="#" data-open="wwa">WWA</a>, <a href="#" data-open="bend">the Bend</a> and <a href="#" data-open="jonahs">Jonah's Pool</a>. If you want to see them, follow the Trench. It is, in effect, the main road, and the river was its engineer.`,
+        `<div class="sec">The Afternoon</div>`,
+        `Once the proper Mind Gardeners have made it through, avoiding <a href="#" data-open="kevin">Kevin</a> on the way, they descend into the Trench for the rest of the afternoon. This is what the day was building towards. Come down, kick your shoes off, and join them.`,
+        `You still have to walk back.`
+      ],
+      see:["bend","jonahs","leave","wwa","recovery","children"] },
+
+    { id:"bend", cat:"Places", title:"The Bend", pins:[[53.6,5.0]],
+      text:[
+        `The big turn right at the bottom of the property, as far from the Door as you can get, and a swim spot, metres from the party in the Trench. Bring bathers.`,
+        `<div class="sec">The Deepest, Sandiest Spot</div>`,
+        `The Bend is the deepest swimming spot near the Trench, and one of the sandiest. The river swings round in a long, slow turn and leaves the deep water on the outside and the soft sand on the inside, which is exactly where you want them both.`,
+        `<div class="sec">Built for Basking</div>`,
+        `The Bend was made for lying on warm sand. That is its job. You swim, you get out, and you lie in the sun on the sand while it dries you off. The Guide has watched many people arrive at the Bend with a plan for the afternoon and abandon it in under four minutes.`,
+        `<div class="sec">An Escape From the Noise</div>`,
+        `The Trench is loud, in the best way. It has the dancing, the acoustics, the sound of a great many people having the time of their lives. The Bend is only metres away, and the Guide does not know how, but it is a different world. If you have had enough of the noise, walk a few steps, get in the water, and the party gradually turns into something you can hear from a comfortable distance. Then, when you are ready, you walk back and rejoin it.`,
+        `<div class="sec">If You Have Children</div>`,
+        `The Bend is deep, and it is a river. If you bring children, a sober carer must supervise them at all times, in and out of the water. See <a href="#" data-open="children">Bringing Children</a>.`
+      ],
+      see:["trench","jonahs","children"] },
+
+    { id:"jonahs", cat:"Places", title:"Jonah's Pool", pins:[],
+      text:[
+        `A swim spot. Bring bathers.`,
+        `The Guide has been told the full story of Jonah's Pool, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
+      ],
+      see:["bend","trench","must"] },
+
+    { id:"wwa", cat:"Places", title:"WWA", pins:[[50.7,7.2]],
+      quote:["“WWA” or weight of the world above me"],
+      text:[
+        `Up near the Trench.`,
+        `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
+      ],
+      see:["trench"] },
+
+    { id:"recovery", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
+      quote:["If you knock anything over here, not to worry just stack them back up again."],
+      text:[
+        `Recovery Lane is a short stretch of track that looks, at first glance, like somebody has been very busy and then gone away. This is accurate. It is a living, breathing art installation, and it has been built entirely by hand, one small contribution at a time, by people who happened to be walking past.`,
+        `Recovery Lane was essential to Brodie's recovery from his injury. The Guide does not know exactly how a pile of arranged objects in the bush repairs a person, but it has stopped asking. It works. Brodie says so, and the Lane is still there.`,
+        `<div class="sec">It Is Collaborative</div>`,
+        `Nobody owns Recovery Lane, nobody curates it, and nobody has ever been asked to sign off on a change. It is the only piece of art on the block with no artist, which is to say it has every artist. What you see when you walk through is the sum of everyone who stopped, looked around, and felt like doing something about it.`,
+        `<div class="sec">The Custom</div>`,
+        `It is customary to add something to Recovery Lane when you pass through, if you feel the need. You may feel nothing, and that is fine. You may feel a sudden and unexplained urge to move a stick six inches to the left. Trust that. It is probably load-bearing.`,
+        `<div class="sec">What You May Add</div>`,
+        `Anything you like, provided it meets two conditions. <b>It must be found nearby</b>: a stick, a stone, a strip of bark, a particularly judgmental seed pod. Nothing carried in, nothing bought, nothing that was not already living within sight of the Lane. And <b>it must be constructive, not destructive</b>. Add. Arrange. Balance. Stack. Do not snap a living branch off a tree to make your point, and do not take the Lane apart to make a better one. The Lane forgives a great deal, but not that.`,
+        `<div class="sec">If You Knock Something Over</div>`,
+        `You will. The Lane is made of things balanced on other things, and you will be walking past in a state of mild enlightenment or severe fatigue. If you knock anything over here, not to worry. Just stack it back up again. That's the whole lane. It was always going to fall over a bit, and the Lane is, in a real sense, the act of putting it back.`
+      ],
+      see:["trench","leave"] },
+
+    { id:"easy", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
+      quote:[
+        "All roads and made walking trails with machine are called easy street.",
+        "Easy way off easy street, also the #9 best termite mound is here.",
+        "Even easier way off easy street."
+      ],
+      text:[
+        `It is a truth universally acknowledged, in every corner of the galaxy that has ever had a corner, that nothing good is ever easy. The Guide has checked this against every known civilisation, three or four unknown ones, and a surprisingly well-travelled dog, and found no exceptions. Easy Street is the exception that proves the rule, and, as we shall see, it is only an exception in the sense that it is very nearly one.`,
+        `<div class="sec">What Easy Street Is</div>`,
+        `Easy Street is every road, and every walking trail made with a machine, on the whole property. On the map they are the blue lines. They are wide, they are sensible, they go somewhere, and they have been put there by somebody who wanted you to arrive. This makes them, by definition, the opposite of everything Mind Garden stands for.`,
+        `<div class="sec">On the Enjoyment of Easy Street</div>`,
+        `The Guide wishes to be perfectly clear that <b>you can have a great time on Easy Street.</b> You will enjoy yourself. The walking is pleasant. The views are agreeable. The people around you will be happy, well-rested, and in no particular hurry. Entire afternoons have been spent on Easy Street, and none of them have been wasted. It is a thoroughly decent place to be, and nobody will think any less of you for being on it.`,
+        `You will also, and this is the part the Guide feels obliged to mention gently, <b>never find Mind Garden there.</b> Not once. Not on a good day, not on a great day, not on the sort of day when the whole property seems to lean in and whisper. Mind Garden is not on Easy Street. Mind Garden is not near Easy Street. Mind Garden is, in the strictest geographical sense, wherever Easy Street isn't.`,
+        `<div class="sec">On Leaving</div>`,
+        `There is, you will notice on the map, an <i>easy way off Easy Street</i>, and an <i>even easier way off Easy Street</i>. The Guide admires the optimism of this. It is true that leaving Easy Street is as easy as stepping sideways. It is also true that stepping sideways is the only part of the whole day that anyone has ever found hard. This is not a contradiction. It is, if anything, the entire point.`,
+        `Beyond the edge of the blue, the ground gets steeper, the scrub gets closer, the map gets more of an opinion, and the whole thing starts to feel like exactly the sort of idea that sounded better at 06:00. That is where Mind Garden begins. The Guide has no further advice, except that nothing you came here for was ever going to be handed to you on a paved path.`,
+        `<div class="sec">A Note on the Way Home</div>`,
+        `For the record, Easy Street is also the way back. This is not a loophole, it is a safety net. If you are tired, if it is getting late, or if the day has gone sideways in a way that no longer feels like adventure, the blue lines will get you to the Door. Take them without shame. Just be through it before 18:00.`,
+        `On the dose: Easy Street may, at certain hours, appear to be moving. It is a road. It is not. Stay on it or step off it, but make the decision on purpose.`,
+      ],
+      see:["termites","safety"] },
 
     { id:"fringes", cat:"Places", title:"The Fringes", pins:[[45.1,58.5]],
       quote:["The edge of the crowd is where the room is."],
