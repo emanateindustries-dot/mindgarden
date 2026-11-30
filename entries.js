@@ -112,7 +112,7 @@ window.GUIDE = {
     { id:"day", cat:"Rules", title:"The Day, Start to Finish",
       text:[
         `<ol>
-          <li><b>06:00.</b> Everyone at the Door at the top. Ornate door, multiple locks, old trinkets. We open it and walk through. Brodie leaves both doors open for the whole day, so anyone running late can still come in.</li>
+          <li><b>06:00.</b> Everyone at the Door at the top. Ornate door, multiple locks, old trinkets. <b>The Mind Garden door is unlocked and the exit is left open.</b></li>
           <li><b>Hike in.</b> Open-world sandbox: no path, just your map. Please respect your dose, and a buddy system is advised.</li>
           <li><b>Find Mind Garden.</b> Brodie will guide people down into Mind Garden, for those who are keen enough to meet him at the Mind Garden Door at 06:00.</li>
           <li><b>12:00.</b> Music at Mind Garden stops. After that, there is no schedule. The rest of the day is yours to find.</li>
