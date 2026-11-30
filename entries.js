@@ -802,7 +802,7 @@ window.GUIDE = {
       see:["schwechten","leave","losers"] },
 
     /* ================= THINGS ================= */
-    { id:"howmany", cat:"Things", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket?",
+    { id:"howmany", cat:"Things", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket? actually scratch that reverse wait what im confused",
       quote:["Twenty-five of you, and one very deserving artist."],
       text:[
         `<div class="short">The event is capped at <b>25 people.</b> The <b>26th place belongs to the artist we funded for his or her day off.</b> Everyone else is a friend of Mind Garden.</div>`,
