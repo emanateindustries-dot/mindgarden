@@ -169,6 +169,8 @@ window.GUIDE = {
         `<div class="short">If you didn't pack it, the only way to buy it is with <b>Neil's Bigcoin.</b></div>`,
         `<div class="sec">The Short Answer</div>`,
         `You should have read the Guide. The only way to buy anything you didn't pack is to buy some of <a href="#" data-open="neilbigcoin"><b>Neil's Bigcoin</b></a>. It is meant to be a <b>working currency,</b> and <b>we are working on it.</b>`,
+        `Once again, it is a <b>community effort.</b> If you run out of water, like Brodie always does, he usually makes a trade with MG for some. If you are short on anything else, ask around and work it out with the people beside you.`,
+        `<b>The one exception is the hammock.</b> You <b>cannot rent or trade your hammock</b> with anyone. If you did not pack one, <b>the Mind Garden bus is the only place you can buy one,</b> and it is <b>not bought with Neil's Bigcoin.</b> It has to be purchased inside the bus, and only if <a href="#" data-open="listeningroom"><b>the bus</b></a> is actually there.`,
         `<div class="sec">What That Means Right Now</div>`,
         `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you, and the full list is in <a href="#" data-open="must"><b>The Must-Have List</b></a>.`,
         `<div class="sec">How You Earn Bigcoin</div>`,
