@@ -129,7 +129,7 @@ window.GUIDE = {
           <li><b>A good and respectful attitude.</b></li>
         </ul>`
       ],
-      see:["ticket","leave","kevin","jonahs"] },
+      see:["ticket","leave","kevin","trench"] },
 
     { id:"leave", cat:"Rules", title:"Leave No Trace",
       quote:["If you litter you are instantly disqualified."],
@@ -297,7 +297,7 @@ window.GUIDE = {
         `<div class="sec">The Standard Rule</div>`,
         `If you open the Mind Garden door, you are not caring for children. That is the standard rule, and it has no exceptions. Whoever is walking the day is not on childcare. So your partner must stay behind, or stay with you and the children on <a href="#" data-open="easy">Easy Street</a>, down into <a href="#" data-open="recovery">Recovery Lane</a>.`,
         `<div class="sec">Getting Down There</div>`,
-        `There is 4x4 access down Easy Street into Recovery Lane. Brodie can bring his family of five into <a href="#" data-open="bend">the Bend</a> for a half day, and it is, as he puts it, easy as. It is steep, but you will find a spot. In the worst conditions Brodie has only ever needed high-range four-wheel drive to get back up the hill.`,
+        `There is 4x4 access down Easy Street into Recovery Lane. Brodie can bring his family of five into <a href="#" data-open="trench">the Bend</a> for a half day, and it is, as he puts it, easy as. It is steep, but you will find a spot. In the worst conditions Brodie has only ever needed high-range four-wheel drive to get back up the hill.`,
         `<div class="sec">Bringing a Dog</div>`,
         `The same rule applies to dogs. If you bring a dog, it is treated exactly like a child: <b>someone sober must watch it the entire time.</b> Not the group, not Brodie, not whoever happens to be nearest. You. A dog on a block this size is one distracted afternoon away from a snake, a wallaby, a cliff or a very long walk home without you.`,
         `<div class="sec">Firm Rule: Dogs on a Leash</div>`,
@@ -305,7 +305,7 @@ window.GUIDE = {
         `<div class="sec">The Good Bit</div>`,
         `If you do Mind Garden right, your life partner will be there to meet you for a loving embrace as you walk into <a href="#" data-open="trench">the Trench</a> to finish the day. This is one of the best things the Guide knows of, and it only works if the children were looked after, and somebody was sober, and the partner stayed behind and made it down. Do it properly and you get the embrace.`
       ],
-      see:["trench","bend","easy","recovery","substances"] },
+      see:["trench","easy","recovery","substances"] },
 
     { id:"losers", cat:"Rules", title:"The Door of Losers",
       text:[
@@ -675,7 +675,7 @@ window.GUIDE = {
         `<div class="short">The battery and solar numbers use guessed averages. Measure a real session with a power meter and plug the results into the formulas.</div>`
       ],
       see:[] },
-    { id:"trench", cat:"Places", title:"The Trench", pins:[[53.9,7.2]],
+    { id:"trench", cat:"Places", title:"The Trench, the Bend, Jonah's Pool and WWA", pins:[[53.9,7.2],[53.6,5.0],[50.7,7.2]],
       text:[
         `Where the day finishes, metres from the Bend.`,
         `<div class="sec">A Dance Floor, Built by a River</div>`,
@@ -692,41 +692,28 @@ window.GUIDE = {
         `<div class="sec">There Is Much to See</div>`,
         `The Trench runs for hundreds of metres, and there is a lot in it. Take your time. Walk it. Look up at the walls the river made. You will not see it all in one afternoon, and the Guide considers that a feature.`,
         `<div class="sec">Where It Leads</div>`,
-        `The Trench feeds into <a href="#" data-open="wwa">WWA</a>, <a href="#" data-open="bend">the Bend</a> and <a href="#" data-open="jonahs">Jonah's Pool</a>. If you want to see them, follow the Trench. It is, in effect, the main road, and the river was its engineer.`,
+        `The Trench feeds into the Bend, Jonah's Pool and WWA, and all three are below on this page. If you want to see them, follow the Trench. It is, in effect, the main road, and the river was its engineer.`,
         `<div class="sec">The Afternoon</div>`,
         `Once the proper Mind Gardeners have made it through, avoiding <a href="#" data-open="kevin">Kevin</a> on the way, they descend into the Trench for the rest of the afternoon. This is what the day was building towards. Come down, kick your shoes off, and join them.`,
-        `You still have to walk back.`
-      ],
-      see:["bend","jonahs","leave","wwa","recovery","children"] },
-
-    { id:"bend", cat:"Places", title:"The Bend", pins:[[53.6,5.0]],
-      text:[
+        `You still have to walk back.`,
+        `<div class="sec">The Bend</div>`,
         `The big turn right at the bottom of the property, as far from the Door as you can get, and a swim spot, metres from the party in the Trench. Bring bathers.`,
-        `<div class="sec">The Deepest, Sandiest Spot</div>`,
+        `<div class="sec">The Bend: The Deepest, Sandiest Spot</div>`,
         `The Bend is the deepest swimming spot near the Trench, and one of the sandiest. The river swings round in a long, slow turn and leaves the deep water on the outside and the soft sand on the inside, which is exactly where you want them both.`,
-        `<div class="sec">Built for Basking</div>`,
+        `<div class="sec">The Bend: Built for Basking</div>`,
         `The Bend was made for lying on warm sand. That is its job. You swim, you get out, and you lie in the sun on the sand while it dries you off. The Guide has watched many people arrive at the Bend with a plan for the afternoon and abandon it in under four minutes.`,
-        `<div class="sec">An Escape From the Noise</div>`,
+        `<div class="sec">The Bend: An Escape From the Noise</div>`,
         `The Trench is loud, in the best way. It has the dancing, the acoustics, the sound of a great many people having the time of their lives. The Bend is only metres away, and the Guide does not know how, but it is a different world. If you have had enough of the noise, walk a few steps, get in the water, and the party gradually turns into something you can hear from a comfortable distance. Then, when you are ready, you walk back and rejoin it.`,
-        `<div class="sec">If You Have Children</div>`,
-        `The Bend is deep, and it is a river. If you bring children, a sober carer must supervise them at all times, in and out of the water. See <a href="#" data-open="children">Bringing Children</a>.`
-      ],
-      see:["trench","jonahs","children"] },
-
-    { id:"jonahs", cat:"Places", title:"Jonah's Pool", pins:[],
-      text:[
+        `<div class="sec">The Bend: If You Have Children</div>`,
+        `The Bend is deep, and it is a river. If you bring children, a sober carer must supervise them at all times, in and out of the water. See <a href="#" data-open="children">Bringing Children</a>.`,
+        `<div class="sec">Jonah's Pool</div>`,
         `A swim spot. Bring bathers.`,
-        `The Guide has been told the full story of Jonah's Pool, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
-      ],
-      see:["bend","trench","must"] },
-
-    { id:"wwa", cat:"Places", title:"WWA", pins:[[50.7,7.2]],
-      quote:["“WWA” or weight of the world above me"],
-      text:[
-        `Up near the Trench.`,
+        `The Guide has been told the full story of Jonah's Pool, and it has been told it is not the Guide's to tell. Ask Matt about this one.`,
+        `<div class="sec">WWA</div>`,
+        `<i>"WWA" or weight of the world above me.</i> Up near the Trench.`,
         `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
       ],
-      see:["trench"] },
+      see:["leave","recovery","children","must"] },
 
     { id:"recovery", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
       quote:["If you knock anything over here, not to worry just stack them back up again."],
@@ -980,10 +967,10 @@ window.GUIDE = {
         `<div class="sec">The Recipe</div>`,
         `Nobody knows it. This includes <a href="#" data-open="neil">Neil</a> and it includes Brodie, who has been trying for some time. The recipe belongs to Sarah, and the Guide has respectfully decided to keep it that way. If you ever find yourself in possession of it, you have either been trusted with something very serious or you have made a mistake, and in either case you should go and talk to Sarah.`,
         `<div class="sec">What to Do</div>`,
-        `<ul><li>Yes, you can follow Matt.</li><li>If you want to know the story of <a href="#" data-open="jonahs">Jonah's Pool</a> or <a href="#" data-open="wwa">WWA</a>, ask him. The Guide has been told that it is not the Guide's to tell.</li><li>If you want the slice, sit down, talk, and wait. In that order.</li><li>If you find him on the trail, ask if he has found his clippers.</li></ul>`,
+        `<ul><li>Yes, you can follow Matt.</li><li>If you want to know the story of <a href="#" data-open="trench">Jonah's Pool</a> or <a href="#" data-open="trench">WWA</a>, ask him. The Guide has been told that it is not the Guide's to tell.</li><li>If you want the slice, sit down, talk, and wait. In that order.</li><li>If you find him on the trail, ask if he has found his clippers.</li></ul>`,
         `<div class="short">The key is Matt's. The slice is Sarah's. The recipe is nobody's.</div>`
       ],
-      see:["door","schwechten","jonahs","wwa","brodie","rock"] },
+      see:["door","schwechten","trench","brodie","rock"] },
     { id:"dyslexia", cat:"Things", title:"Hlp, I'm Dslxc nd Cn't Rd. Cn I Stll Entr Wthot a Bk?",
       quote:["Ask a mtae. Cmoe in anawyy."],
       text:[
