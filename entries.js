@@ -175,11 +175,12 @@ window.GUIDE = {
         `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you, and the full list is in <a href="#" data-open="must"><b>The Must-Have List</b></a>.`,
         `<div class="sec">How You Earn Bigcoin</div>`,
         `If Neil is there, he can <b>value a shell you have donated to the pile,</b> and that will reward you with some Bigcoin to trade with others.`,
+        `You can also earn it with <a href="#" data-open="bigcoinapp"><b>the Bigcoin app</b></a>: go to the beach with your family, take a photo with a shell in your hand, leave the shell there, and the app grades it and pays you in Bigcoin. The app is not built yet.`,
         `<div class="sec">Bigcoin Can Be Bought, But Not Like That</div>`,
         `Make no mistake: <b>Bigcoin can be bought.</b> But the collection <b>has not been valued yet,</b> and Brodie does not want Bigcoin to become <b>another pump and dump with a physical shell.</b> It is being built slowly, so that the coin stands for something real.`,
         `<div class="short">Pack it, or buy Bigcoin. There is nothing else.</div>`
       ],
-      see:["neilbigcoin","must","leave"] },
+      see:["neilbigcoin","bigcoinapp","must","leave"] },
 
 
     { id:"leave", cat:"Rules", title:"Leave No Trace",
@@ -1281,7 +1282,28 @@ window.GUIDE = {
         `Find Neil, in person, and ask. Payment is accepted in conversation, in a good yarn, or in a shell of equal or greater interest. There is no exchange, no app and no chart. If the price moves, he will tell you about it over a cup of tea.`,
         `<div class="short">Bigcoin is a joke. It is not a real token, it cannot be bought anywhere, and nothing here is financial advice. The shells, however, are real, and so is Neil.</div>`
       ],
-      see:["neilshells","neil","neilwild","neilfans"] },
+      see:["neilshells","neil","neilwild","neilfans","bigcoinapp"] },
+
+    { id:"bigcoinapp", cat:"Things", title:"The Bigcoin App: What Is Your Shell Really Worth?",
+      quote:["A shell is worth what it is worth. The app just works it out."],
+      text:[
+        `<div class="short">The <b>Bigcoin app</b> rates the real working value of a seashell from a photo, and pays you in <a href="#" data-open="neilbigcoin"><b>Bigcoin</b></a> you can spend at Mind Garden. <b>It is being built.</b></div>`,
+        `<div class="sec">What It Is</div>`,
+        `Bigcoin is meant to be a <b>working currency,</b> and the Bigcoin app is where it is earned. It is an application that rates the <b>real working value of a seashell.</b> You do not need to bring the shell to Mind Garden. You only need a photo of it.`,
+        `<div class="sec">How You Earn Bigcoin</div>`,
+        `<ol><li><b>Go to the beach.</b> Take your family. Look for shells.</li><li><b>Take a photo with the shell in your hand.</b> It must be in your hand, in the photo. That is the proof you were there and that you found it.</li><li><b>The app grades it.</b> The shell is graded for quality, and given a <b>dollar value based on known shell values.</b></li><li><b>You are paid in Bigcoin.</b> That Bigcoin is yours to spend at Mind Garden.</li></ol>`,
+        `Only the photo is needed.`,
+        `<div class="sec">Leave the Shell at the Beach</div>`,
+        `Once you have the photo, <b>leave the shell where you found it.</b> The beach is where it lives, and it is not coming home with you. This is the same rule as <a href="#" data-open="rock"><b>Can I Take This Rock Home?</b></a> Marine parks also have their own rules about collecting, which is one more reason the photo is enough. See <a href="#" data-open="neilshells"><b>Neil's shells</b></a> for the long version.`,
+        `<div class="sec">Why a Photo Is Enough</div>`,
+        `The value comes from <b>known shell values,</b> the same way Neil's collection is valued, and not from hype. Brodie does not want Bigcoin to turn into another pump and dump with a physical shell, and a coin that is earned by finding a real shell at a real beach, then leaving it alone, is the opposite of that.`,
+        `<div class="sec">What You Can Spend It On</div>`,
+        `At Mind Garden, Bigcoin is how you buy anything you did not pack, such as water. Read <a href="#" data-open="buying"><b>How Do I Buy Something at Mind Garden?</b></a> for the full story. The one thing it does not buy is a hammock, and that is bought inside the bus.`,
+        `<div class="sec">Where It Is Up To</div>`,
+        `<b>The app does not exist yet.</b> Brodie has not made it. How the grading works, what the exact values are and when it goes live are all still being worked out, and the Guide will not guess. It will say so here when it is real.`,
+        `<div class="short">How good. You went to the beach, found shells with your family, and now you can buy water at Mind Garden.</div>`
+      ],
+      see:["neilbigcoin","buying","rock","neilshells"] },
     { id:"spiders", cat:"Things", title:"Why Spiders Cannot Be Farmed",
       quote:["Eight legs, eight eyes, no interest in your business plan."],
       text:[
