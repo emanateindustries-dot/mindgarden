@@ -126,13 +126,13 @@ window.GUIDE = {
         `Music is still allowed once the Door is closed, but after <b>9 pm</b> we switch to <b>instruments only</b>.`,
         `And if <a href="#" data-open="listeningroom"><b>the bus</b></a> is there, it is the place to be. <b>Buy a few tickets and enjoy yourself. That is where the music is.</b> That is how serious Mind Garden is about music: we literally brought a bus, to give the right sound to the select people.`,
         `In an ideal world, the perfect Mind Gardener is home by then: showered, and asleep in their own bed.`,
-        `<a href="#" data-open="camping">Camping</a> is allowed, free, and recommended for your first Mind Garden experience.`,
+        `<a href="#" data-open="leave">Camping</a> is allowed, free, and recommended for your first Mind Garden experience.`,
         `<div class="sec">The Bus</div>`,
         `If <a href="#" data-open="listeningroom"><b>the bus</b></a> is there, buy a ticket and enjoy the ride.`,
         `<div class="sec">The Ultimate Gardener</div>`,
-        `<b>The ultimate gardener is willing, able and safe to drive home.</b> That is the perfect world. But Mind Garden knows the best things in life are not perfect, and that is why there is <a href="#" data-open="camping"><b>free camping</b></a>.`
+        `<b>The ultimate gardener is willing, able and safe to drive home.</b> That is the perfect world. But Mind Garden knows the best things in life are not perfect, and that is why there is <a href="#" data-open="leave"><b>free camping</b></a>.`
       ],
-      see:["find","gully","trench","losers","door","neil","easy","camping","listeningroom"] },
+      see:["find","gully","trench","losers","door","neil","easy","leave","listeningroom"] },
 
     { id:"find", cat:"Rules", title:"How to Find Mind Garden",
       quote:["You will know when you find Mind Garden. It's hard to find, but once you find it, you'll know."],
@@ -183,36 +183,33 @@ window.GUIDE = {
       see:["neilbigcoin","bigcoinapp","must","leave"] },
 
 
-    { id:"leave", cat:"Rules", title:"Leave No Trace",
+    { id:"leave", cat:"Rules", title:"Leave No Trace and Camping",
       quote:["If you litter you are instantly disqualified."],
       text:[
+        `<div class="sec">Leave No Trace</div>`,
         "If you litter, Brodie will be forced to remove you from Mind Garden, violent or not, your choice.",
         "<b>Rubbish:</b> pack a small zip lock bag.",
         "<b>Organic waste:</b> can be disposed of at the Trench, where the giant ants' nest lives nearby. They love a good donation.",
-        "<b>Toilet:</b> there's a toilet at Neil's, but it's only for the few who arrive early with Brodie. For everyone else there isn't one. If you must poo or wee, pick a spot and use toilet paper only. <b>No wet wipes.</b> <b>Camping overnight?</b> You take your waste with you. The house septic can't handle the bulk waste, so see <a href=\"#\" data-open=\"camping\">Camping</a>."
-      ],
-      see:["trench","must"] },
-
-    { id:"camping", cat:"Rules", title:"Camping",
-      quote:["Camp anywhere. Leave nothing."],
-      text:[
+        "<b>Toilet:</b> there's a toilet at Neil's, but it's only for the few who arrive early with Brodie. For everyone else there isn't one. If you must poo or wee, pick a spot and use toilet paper only. <b>No wet wipes.</b> <b>Camping overnight?</b> You take your waste with you. The house septic can't handle the bulk waste, so see <a href=\"#\" data-open=\"camping\">Camping</a>.",
+        `<div class="sec">Camping</div>`,
+        `<i>Camp anywhere. Leave nothing.</i>`,
         `Camping is allowed, welcomed, free, and recommended for your first Mind Garden experience. Many people make a night of it, and the Guide thoroughly approves. One night only.`,
-        `<div class="sec">What Camping Is For</div>`,
+        `<div class="sec">Camping: What Camping Is For</div>`,
         `Camping is just for the night of Mind Garden. This is not a party. It is an experience. Mind Garden is a day-only event, and camping at night is there for one reason: <b>safety</b>. A lot of people travel a long way to get here, and driving home after a full day of Mind Gardening is a real risk. Camp so you don't have to.`,
-        `<div class="sec">When</div>`,
+        `<div class="sec">Camping: When</div>`,
         `You can arrive early and set up camp before Mind Garden, or set up after it. Either works. Remember, this isn't a party. It's an experience.`,
-        `<div class="sec">Where</div>`,
+        `<div class="sec">Camping: Where</div>`,
         `You are welcome to camp anywhere on the block. The property is large, with many places to camp, so there is no need to pile on top of each other. Find a spot you like, away from everyone else if that is what you want. The Guide has never known anyone to run out of options.`,
-        `<div class="sec">Off Limits</div>`,
+        `<div class="sec">Camping: Off Limits</div>`,
         `Two places only. <b>The main drive</b> and <b>the road down to Recovery Lane.</b> Both are used to get in and out, and someone will need to drive down them at an inconvenient hour. Do not camp on either. Do not park across either, either.`,
-        `<div class="sec">Leave No Trace Still Applies</div>`,
-        `<a href="#" data-open="leave">Leave No Trace</a> is a firm rule, and it does not take the night off. Camping makes it harder, not easier, so plan for it. In particular, <b>pack a shitter.</b> Bring a way to take your waste with you, and then take it with you. If you bring it in, you carry it out.`,
-        `<div class="sec">There Is No Toilet</div>`,
+        `<div class="sec">Camping: Leave No Trace Still Applies</div>`,
+        `Leave No Trace is a firm rule, and it does not take the night off. Camping makes it harder, not easier, so plan for it. In particular, <b>pack a shitter.</b> Bring a way to take your waste with you, and then take it with you. If you bring it in, you carry it out.`,
+        `<div class="sec">Camping: There Is No Toilet</div>`,
         `There is <b>no toilet at the block.</b> Anyone camping has to <b>take their waste with them</b> when they leave. The house septic cannot handle the bulk waste of a campsite full of people, so it is not an option, and please do not ask to use it for this. Bring a portable toilet, or a bucket and bags, and plan how you will carry it out before you arrive.`,
-        `<div class="sec">It Gets Easier</div>`,
+        `<div class="sec">Camping: It Gets Easier</div>`,
         `Over the years, as you get better at Mind Garden, you will learn how much to pack and how long to stay. You will learn what you actually used and what you carried up a hill for nothing. And you will learn to be okay with missing some of it. Nobody sees all of Mind Garden in one go.`
       ],
-      see:["leave","must","recovery","day"] },
+      see:["trench","must","recovery","day"] },
 
     { id:"substances", cat:"Rules", title:"Drugs: What's Banned",
       text:[
