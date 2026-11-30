@@ -815,6 +815,7 @@ window.GUIDE = {
         `Mind Garden is <b>totally free.</b> The ticket is not money. It is a <b>book</b> that has changed you, signed and left behind for the library. The full instructions are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
         `<div class="sec">Physical Tickets</div>`,
         `If you have been handed a <b>physical ticket,</b> it <b>does not expire.</b> Miss this one and you can use the same ticket at <b>another Mind Garden within the year.</b> A ticket is good for <b>one Mind Garden and one guest,</b> and it still counts toward the cap. Children and dogs each need their own ticket. The full rules are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
+        `<b>We also have a calendar system, and it needs to be filled.</b> It is the <b>guest list,</b> and places are <b>first come, first served.</b>`,
         `<div class="sec">How Do I Get One?</div>`,
         `<b>If you are a friend of the Mind Garden community,</b> you already know how to get one. Ask whoever brought you.`,
         `<b>If you are not,</b> write to us at <a href="mailto:mindgarden1313@gmail.com">mindgarden1313@gmail.com</a>. Do not send a line or two. Explain, <b>in great detail:</b>`,
