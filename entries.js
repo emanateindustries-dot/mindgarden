@@ -171,6 +171,10 @@ window.GUIDE = {
         `You should have read the Guide. The only way to buy anything you didn't pack is to buy some of <a href="#" data-open="neilbigcoin"><b>Neil's Bigcoin</b></a>. It is meant to be a <b>working currency,</b> and <b>we are working on it.</b>`,
         `<div class="sec">What That Means Right Now</div>`,
         `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you, and the full list is in <a href="#" data-open="must"><b>The Must-Have List</b></a>.`,
+        `<div class="sec">How You Earn Bigcoin</div>`,
+        `If Neil is there, he can <b>value a shell you have donated to the pile,</b> and that will reward you with some Bigcoin to trade with others.`,
+        `<div class="sec">Bigcoin Can Be Bought, But Not Like That</div>`,
+        `Make no mistake: <b>Bigcoin can be bought.</b> But the collection <b>has not been valued yet,</b> and Brodie does not want Bigcoin to become <b>another pump and dump with a physical shell.</b> It is being built slowly, so that the coin stands for something real.`,
         `<div class="short">Pack it, or buy Bigcoin. There is nothing else.</div>`
       ],
       see:["neilbigcoin","must","leave"] },
