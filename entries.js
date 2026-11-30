@@ -486,8 +486,8 @@ window.GUIDE = {
         `The listening room was always going to be a bus. It was <b>Matt's dream,</b> and Brodie was once again wrong about it. That is exactly why <b>killing your ego is fucking good:</b> the best idea in the room was not the one Brodie was holding. Every other plan has been deleted. <b>The Guide notes that yes, this does still in fact piss Brodie off at times,</b> but in a good way, like a teacher getting bested by his student.`,
         `<div class="sec">Who Does What</div>`,
         `<ul>
-<li><b>MG picks the bus,</b> and has found it.</li>
-<li><b>Brodie is in charge of the sound.</b> The speakers, the acoustics and the power for them are his.</li>
+<li><b>MG picks the bus,</b> has found it, and is in charge of <b>keeping it in the utmost working order at all times,</b> including <b>maintenance checks, documented regularly.</b></li>
+<li><b>Brodie is in charge of the sound.</b> The speakers, the acoustics and the power for them are his. It is an <b>off grid battery and solar deal,</b> and the bus, like us humans, also needs to charge at times.</li>
 </ul>`,
         `<div class="sec">The Fare</div>`,
         `There is exactly one way into the bus, and that is to <b>pay the fare: 99c.</b> The fare funds <b>the artist's day off.</b> Each fare is 99c, but the minimum you can pay is <b>$5, which gets you 5 tickets.</b> There are no exceptions, and nobody gets in any other way. <b>The only people who do not pay are the ones who helped fund the bus.</b It is tracked by camera at the entry and the exit. See <a href="#" data-open="legal"><b>Part G of the agreement</b></a>.`,
