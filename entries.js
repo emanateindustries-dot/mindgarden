@@ -65,6 +65,9 @@ window.GUIDE = {
         "<div class=\"sec\">Mark It Up</div>",
         "Do whatever you want to your book. <b>Write notes. Highlight. Underline. Scribble in the margins.</b> A clean book is a book nobody has read. Leave trails to other books and other knowledge: \"if this hit you, read X next\", a page number, a name, an idea to chase. Somebody will follow it.",
         "You also bring <b>something you've made</b> to share with another Mind Garden participant: handmade sliced bread, anything that might help a fellow traveller find Mind Garden. <b>It must be made by you, not bought.</b>"
+        "<div class=\"sec\">If You've Been Given a Ticket</div>",
+        "Besides the book, there is also a <b>ticket.</b> If someone has given you one, it is valid for <b>one and only one Mind Garden,</b> plus <b>one guest of your choosing.</b>",
+        "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
       ],
       see:["must","day"] },
 
@@ -821,7 +824,7 @@ window.GUIDE = {
         `<div class="sec">What a Ticket Is</div>`,
         `Mind Garden is <b>totally free.</b> The ticket is not money. It is a <b>book</b> that has changed you, signed and left behind for the library. The full instructions are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
         `<div class="sec">Physical Tickets</div>`,
-        `If you have been handed a <b>physical ticket,</b> it <b>does not expire.</b> Miss this one and you can use the same ticket at <b>another Mind Garden within the year.</b> Each printed ticket is <b>one entry,</b> so a person, a child or a dog each need their own slip.`,
+        `If you have been handed a <b>physical ticket,</b> it <b>does not expire.</b> Miss this one and you can use the same ticket at <b>another Mind Garden within the year.</b> A ticket is good for <b>one Mind Garden and one guest,</b> and it still counts toward the cap. Children and dogs each need their own ticket. The full rules are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
         `<div class="sec">How Do I Get One?</div>`,
         `<b>If you are a friend of the Mind Garden community,</b> you already know how to get one. Ask whoever brought you.`,
         `<b>If you are not,</b> write to us at <a href="mailto:mindgarden1313@gmail.com">mindgarden1313@gmail.com</a>. Do not send a line or two. Explain, <b>in great detail:</b>`,
