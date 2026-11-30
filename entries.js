@@ -91,6 +91,7 @@ window.GUIDE = {
         "<div class=\"sec\">If You've Been Given a Ticket</div>",
         "Besides the book, there is also a <b>ticket.</b> If someone has given you one, it is valid for <b>one and only one Mind Garden,</b> plus <b>one guest of your choosing.</b>",
         "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
+        "<b>That is why the ticket is a +1.</b> New people in the garden bring new books and new ideas, and that is what keeps the library, and Mind Garden, growing.",
       ],
       see:["must","day"] },
 
