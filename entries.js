@@ -675,9 +675,9 @@ window.GUIDE = {
         `<div class="short">The battery and solar numbers use guessed averages. Measure a real session with a power meter and plug the results into the formulas.</div>`
       ],
       see:[] },
-    { id:"trench", cat:"Places", title:"The Trench, the Bend, Jonah's Pool and WWA", pins:[[53.9,7.2],[53.6,5.0],[50.7,7.2]],
+    { id:"trench", cat:"Places", title:"The Bend", pins:[[53.9,7.2],[53.6,5.0],[50.7,7.2]],
       text:[
-        `Where the day finishes, metres from the Bend.`,
+        `Where the day finishes: the Trench, the Bend, Jonah's Pool and WWA, all in one place.`,
         `<div class="sec">A Dance Floor, Built by a River</div>`,
         `The Trench is a purpose-built dance floor. Nobody built it, exactly. It was foraged over years, as the river moved and changed with the landscape and left behind a long, benched stretch of soft sand, cut deep into the old riverbed. It sits in exactly the right place to dance in bare feet.`,
         `<div class="sec">Why It Works</div>`,
