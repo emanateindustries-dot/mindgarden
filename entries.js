@@ -185,11 +185,8 @@ window.GUIDE = {
       ],
       see:["leave","must","recovery","day"] },
 
-    { id:"substances", cat:"Rules", title:"Drugs: What's In, What's Out",
+    { id:"substances", cat:"Rules", title:"Drugs: What's Banned",
       text:[
-        "<b>Recommended for a Mind Garden experience:</b> LSD (advanced), mushrooms, MDMA, ketamine (this may well slow you down finding Mind Garden), DMT, mescaline and edibles.",
-        "<b>Respect the dose.</b> A buddy system is advised. Lower doses are recommended for your first time here. Sober is also great, especially if you're hanging out with your family and bring them to swim.",
-        "Vaping is allowed.",
         `<div class="sec">This Is Not the Place for a Mega Dose</div>`,
         "Mind Garden is not the time or the place to take a mega dose of anything and disappear on a solely internal journey. It is a game of the ultimate self control. It is about respecting your body, respecting your resources, and respecting everyone else out there doing the same.",
         "If you take a big dose and think you are going to walk into Mind Garden, that is fucking idiotic. It cuts against everything this is about: control, resource management, community and presence. You will not find the gully. You will find a log, and you will sit on it, and that is a perfectly good day, but it is not this one.",
@@ -208,7 +205,7 @@ window.GUIDE = {
         `Nobody has to take anything to come to Mind Garden. Sober is good. Sober is more than good: it is the highest form of mind gardening there is, and even Brodie has not reached those levels of enlightenment. If you are walking the whole day with nothing in your system, you are not missing out, you are the reference point. Zero is a dose, and the Guide respects it completely. See <a href="#" data-open="sober">Can I Do This Sober?</a>`,
         `Think of it in terms of <a href="#" data-open="kernel">the Linux kernel</a>. In a computer the kernel is the small, steady core that everything else runs on, and the thing every other part is measured against. Whoever goes in sober is the kernel of the group. Everyone else's programs can wobble, freeze or run a bit strange for the day, and the sober one keeps running underneath, knows where the Door is and keeps time. Every group needs at least one, and the Guide would like it to be you.`,
         `<div class="sec">After 18:00</div>`,
-        `Once Mind Garden is finished at 18:00, the drug ban lifts and alcohol is allowed. The rules above are for Mind Garden, door to door. Carers of children stay sober for as long as the children are in their care, whatever the time. See <a href="#" data-open="children">Bringing Children</a>.`,
+        `The bans above are for Mind Garden, door to door, 06:00 to 18:00. Carers of children stay sober for as long as the children are in their care, whatever the time. See <a href="#" data-open="children">Bringing Children</a>.`,
         `<div class="sec">Neil's Place</div>`,
         `This is Neil's property, so Neil is not bound by any Mind Garden rules. He can do whatever he sees fit. It is his place, and he has let Brodie use it four times a year to show everyone how beautiful it is. Treat it, and him, accordingly.`
       ],
