@@ -120,7 +120,7 @@ window.GUIDE = {
           <li><b>Swim, rest, party.</b> Where, and how, is for you to find.</li>
           <li><b>Back to the Door by 18:00.</b> That's 200 metres of climb, at the end of the day. Don't be late. Remember, this is a carry in, carry out deal. You have to pack and carry everything you need for the day, and if you open the Mind Garden Door, that's your responsibility.</li>
         </ol>`,
-        `You can finish early if you want. Hang out with <a href="#" data-open="neil">Neil</a>, or spend time with the family at camp or on <a href="#" data-open="easy">Easy Street</a>.`,
+        `You can finish early if you want. Hang out with <a href="#" data-open="neil">Neil</a>, or spend time with the family at camp or on <a href="#" data-open="easy">Easy Street</a>. Or, even better, go home to your loving family, or the dog you didn't have a ticket for.`,
         `Go and see <a href="#" data-open="schwechten"><b>the insane piano we almost destroyed.</b></a> <b>If Neil is in the house, you must ask to go in.</b>`,
         `<div class="sec">After the Door Closes</div>`,
         `Music is still allowed once the Door is closed, but after <b>9 pm</b> we switch to <b>instruments only</b>.`,
