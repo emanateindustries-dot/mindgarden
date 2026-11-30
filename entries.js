@@ -1301,6 +1301,33 @@ window.GUIDE = {
         `<div class="short">How good. You went to the beach, found shells with your family, and now you can buy water at Mind Garden.</div>`
       ],
       see:["neilbigcoin","buying","rock","neilshells"] },
+
+    { id:"bridges", cat:"Things", title:"It Takes Twice as Long to Build Bridges You Burn",
+      quote:["Burning one takes a match. Rebuilding it takes the rest of your life."],
+      text:[
+        `<div class="short">Close your loops. Reputation takes years to earn and about four seconds to lose.</div>`,
+        `Nobody ever talks about the second half of that old saying. A bridge you burn does not stay burnt. Sooner or later you need to get across that river again, and the only way over is to build it from scratch. <b>It takes twice as long the second time,</b> and you are building it while the other side watches and remembers.`,
+        `<div class="sec">What a Loop Is</div>`,
+        `A loop is anything you opened and have not closed. The message you read and never answered. The thing you borrowed. The promise you made on a good day. The gear you said you would return. The "I'll be there" that turned into silence. Every one of them is a small door left open, and people feel it, even when they never say a word.`,
+        `<div class="sec">Why Closing Loops Helps</div>`,
+        `<b>It costs almost nothing and it is worth a lot.</b> A loop closed is usually one sentence. "I can't make it." "Thanks, got it." "Sorry, I dropped the ball." That sentence takes thirty seconds, and it tells the other person three things: you are reliable, you respect their time, and they never have to wonder. <b>Silence feels like disrespect. A short honest no feels like respect.</b>`,
+        `It also helps you. Open loops sit in your head and quietly eat attention. Closing one is the cheapest way there is to get some of your mind back.`,
+        `<div class="sec">Reputation: Hard to Gain, Easy as Fuck to Lose</div>`,
+        `Reputation is the sum of what people expect you to do, and it is built the slow way: one kept promise at a time, for years. Nobody ever hands it over for one big gesture. People watch the small stuff, the unglamorous stuff, the stuff you did when it was inconvenient and nobody would ever have known.`,
+        `Then you lose it in a single moment. One no-show, one lie, one time you left someone holding the bag. <b>It is easy as fuck to lose and brutal to get back.</b>`,
+        `<div class="sec">The Deep Dive: Why It Is So Lopsided</div>`,
+        `<b>1. Bad is louder than good.</b> People remember a betrayal far longer than they remember a favour. Psychologists call it negativity bias, and the short version is that the brain treats a bad experience as information about danger, and a good one as just a nice day. A hundred good turns can be undone by one rotten one, because the rotten one is the one the brain filed under <i>this could hurt me.</i>`,
+        `<b>2. Trust is built on a pattern, and a pattern needs data.</b> Every kept promise is one more data point saying "this person does what they say." That takes many points. A single broken promise is a data point that says the opposite, and it also makes the other person doubt all the earlier ones. One bad result can rewrite the whole story.`,
+        `<b>3. The cost of being wrong is lopsided.</b> If I trust you and you are reliable, I gain a little. If I trust you and you burn me, I lose a lot. So people are quick to withdraw trust and slow to give it back. That is not them being petty. It is them being careful, and you taught them to be.`,
+        `<b>4. Stories travel.</b> Good behaviour is boring and rarely repeated. A burnt bridge is a story, and people tell stories. The version that spreads is never kinder than what happened, and you do not get to correct it.`,
+        `<b>5. You are a different person the second time.</b> The first time you built that bridge, you started from a stranger's trust, which is neutral. The second time you start from below zero. You are not trying to be liked anymore, you are trying to be forgiven, and forgiveness has to be earned in front of someone who is still watching for the next slip. That is why it takes twice as long.`,
+        `<div class="sec">How to Close a Loop</div>`,
+        `<ul><li><b>Do it fast.</b> The longer a loop is open, the heavier it gets.</li><li><b>Keep it short.</b> One honest sentence beats a long apology.</li><li><b>Say the hard thing.</b> "No" now is kinder than "yes" followed by nothing.</li><li><b>Give back what you borrowed,</b> in better shape than you got it.</li><li><b>Say goodbye properly.</b> Leave a place, a job, or a friend in a way you would be happy to be remembered for.</li></ul>`,
+        `<div class="sec">At Mind Garden</div>`,
+        `Mind Garden runs on exactly this. You pay the fare in and the fare out. You leave no trace. You are back at the Door by 18:00. Every one of those is a loop, closed. Nobody is chasing you, nobody is watching, and the whole thing works because everyone quietly does what they said they would. The people who do not are the ones the Guide will not mention by name.`,
+        `<div class="short">Build bridges. Close the loop. You will need to cross again.</div>`
+      ],
+      see:["leave","losers"] },
     { id:"spiders", cat:"Things", title:"Why Spiders Cannot Be Farmed",
       quote:["Eight legs, eight eyes, no interest in your business plan."],
       text:[
