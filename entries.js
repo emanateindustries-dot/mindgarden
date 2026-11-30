@@ -123,7 +123,7 @@ window.GUIDE = {
         `You can finish early if you want. Hang out with <a href="#" data-open="neil">Neil</a>, or spend time with the family at camp or on <a href="#" data-open="easy">Easy Street</a>.`,
         `<div class="sec">After the Door Closes</div>`,
         `Music is still allowed once the Door is closed, but after <b>9 pm</b> we switch to <b>instruments only</b>.`,
-        `And if <a href="#" data-open="listeningroom"><b>the bus</b></a> is there, it is the place to be. <b>Buy a few tickets and enjoy yourself. That is where the music is.</b>`,
+        `And if <a href="#" data-open="listeningroom"><b>the bus</b></a> is there, it is the place to be. <b>Buy a few tickets and enjoy yourself. That is where the music is.</b> That is how serious Mind Garden is about music: we literally brought a bus, to give the right sound to the select people.`,
         `In an ideal world, the perfect Mind Gardener is home by then: showered, and asleep in their own bed.`,
         `<a href="#" data-open="camping">Camping</a> is allowed, free, and recommended for your first Mind Garden experience.`,
         `<div class="sec">The Bus</div>`,
