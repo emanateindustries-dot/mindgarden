@@ -500,6 +500,8 @@ window.GUIDE = {
         `<div class="sec">The Two-Person System</div>`,
         `MG and Brodie have <b>designed a system</b> so that it takes <b>both of them</b> to move the bus around the block. <b>One drives.</b> The other <b>holds a very hard to press kill switch</b> that <b>locks the brakes completely.</b>`,
         `<b>That is a feature, not a bug.</b> It is built for safety when the bus is being moved.`,
+        `<div class="sec">Maintenance</div>`,
+        `<b>The bus is maintained very seriously.</b> Keeping it in good order is not a chore on the list. It is the whole point. Owning a cool bus is <b>MG's dream.</b> Not having it end up in his asshole is <b>Brodie's dream.</b> Between the two of them, the bus gets looked after.`,
         `<div class="sec">The Rules</div>`,
         `<ol>
 <li><b>The bus cannot be driven anywhere on the block without both MG and Brodie.</b> It takes the two of them, every time.</li>
