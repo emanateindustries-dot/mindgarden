@@ -158,6 +158,7 @@ window.GUIDE = {
           <li><b>Bathers</b> for the swim at Jonah's Pool or the Bend.</li>
           <li><b>Your ticket:</b> a book, and something you made.</li>
           <li><b>A good and respectful attitude.</b></li>
+          <li><b>A good set of garden clippers.</b> They will help you, but they are not to be used, only carried.</li>
         </ul>`
       ],
       see:["ticket","leave","kevin","trench"] },
