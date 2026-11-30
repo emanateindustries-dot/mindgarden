@@ -64,7 +64,7 @@ window.GUIDE = {
         "<b>If a book is read and re-donated,</b> the next reader writes their name and message in it too, under the last one. Over the years a book collects a list of the people who read it.",
         "<div class=\"sec\">Mark It Up</div>",
         "Do whatever you want to your book. <b>Write notes. Highlight. Underline. Scribble in the margins.</b> A clean book is a book nobody has read. Leave trails to other books and other knowledge: \"if this hit you, read X next\", a page number, a name, an idea to chase. Somebody will follow it.",
-        "You also bring <b>something you've made</b> to share with another Mind Garden participant: handmade sliced bread, anything that might help a fellow traveller find Mind Garden. <b>It must be made by you, not bought.</b>"
+        "You also bring <b>something you've made</b> to share with another Mind Garden participant: handmade sliced bread, anything that might help a fellow traveller find Mind Garden. <b>It must be made by you, not bought.</b>",
         "<div class=\"sec\">If You've Been Given a Ticket</div>",
         "Besides the book, there is also a <b>ticket.</b> If someone has given you one, it is valid for <b>one and only one Mind Garden,</b> plus <b>one guest of your choosing.</b>",
         "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
