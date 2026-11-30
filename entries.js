@@ -483,7 +483,7 @@ window.GUIDE = {
       text:[
         `<div class="short">This is the Guide's plan for the listening room, and it is <b>no longer private: we are doing it.</b> It is an <b>old bus</b> built for <b>two to five people</b> to hear music at the best sound quality it can give. The bus, the budget and the mechanical side are all handled. This page covers the <b>story</b> of the bus first, and then the <b>sound</b> and the <b>batteries</b>.</div>`,
         `<div class="sec">How It Became a Bus</div>`,
-        `The listening room was always going to be a bus. It was <b>Matt's dream,</b> and Brodie was once again wrong about it. That is exactly why <b>killing your ego is fucking good:</b> the best idea in the room was not the one Brodie was holding. Every other plan has been deleted.`,
+        `The listening room was always going to be a bus. It was <b>Matt's dream,</b> and Brodie was once again wrong about it. That is exactly why <b>killing your ego is fucking good:</b> the best idea in the room was not the one Brodie was holding. Every other plan has been deleted. <b>The Guide notes that yes, this does still in fact piss Brodie off at times,</b> but in a good way, like a teacher getting bested by his student.`,
         `<div class="sec">Who Does What</div>`,
         `<ul>
 <li><b>MG picks the bus,</b> and has found it.</li>
