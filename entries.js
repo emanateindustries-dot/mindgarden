@@ -113,7 +113,7 @@ window.GUIDE = {
       text:[
         `<ol>
           <li><b>06:00.</b> Everyone at the Door at the top. <b>The Mind Garden door is unlocked and the exit is left open.</b></li>
-          <li><b>Hike in.</b> Open-world sandbox: no path, just your map. Please respect your dose, and a buddy system is advised.</li>
+          <li><b>Hike in.</b> Open-world sandbox: no path, just your map. Please respect your dose, and a buddy system is advised. <a href="#" data-open="substances"><b>Mindblighting</b></a> ends in a permanent ban.</li>
           <li><b>Find Mind Garden.</b> Brodie will guide people down into Mind Garden, for those who are keen enough to meet him at the Mind Garden Door at 06:00.</li>
           <li><b>12:00.</b> Music at Mind Garden stops. After that, there is no schedule. The rest of the day is yours to find.</li>
           <li><b>Lunch: free time.</b> Everyone is free to do whatever they want, as long as the rules are followed.</li>
