@@ -813,11 +813,11 @@ window.GUIDE = {
 
     /* ================= THINGS ================= */
     { id:"howmany", cat:"Things", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket?",
-      quote:["Forty-nine of you, and one very deserving artist."],
+      quote:["Twenty-five of you, and one very deserving artist."],
       text:[
-        `<div class="short">The event is capped at <b>49 people.</b> The <b>50th place belongs to the artist we funded for his day off.</b> Everyone else is a friend of Mind Garden.</div>`,
+        `<div class="short">The event is capped at <b>25 people.</b> The <b>26th place belongs to the artist we funded for his day off.</b> Everyone else is a friend of Mind Garden.</div>`,
         `<div class="sec">How Many Can Come</div>`,
-        `<b>49 people, and no more.</b> That is a hard cap, and it is not going up. The 50th person is not one of the 49. The 50th place is held for <b>the artist whose day off the community funded,</b> so he is guaranteed a seat at the event his day off paid for.`,
+        `<b>25 people, and no more.</b> That is a hard cap, and it is not going up. The 26th person is not one of the 25. The 26th place is held for <b>the artist whose day off the community funded,</b> so he is guaranteed a seat at the event his day off paid for.`,
         `<div class="sec">Everyone Needs a Ticket</div>`,
         `<ul><li><b>Every adult needs a ticket.</b></li><li><b>Your children all need a ticket,</b> each one. A child is not a plus-one.</li><li><b>Your dog also counts as a ticket.</b> If the dog is coming, the dog needs one, and the dog uses up a place.</li></ul>`,
         `So a family of four with a dog is five tickets. Count them before you ask.`,
@@ -830,7 +830,7 @@ window.GUIDE = {
         `<b>If you are not,</b> write to us at <a href="mailto:mindgarden1313@gmail.com">mindgarden1313@gmail.com</a>. Do not send a line or two. Explain, <b>in great detail:</b>`,
         `<ol><li><b>How you found the app.</b></li><li><b>Why we should let you be part of this totally free event.</b></li><li><b>What you have actually done to better those around you.</b></li></ol>`,
         `Do not be a <b>thirsty camel,</b> turning up with too many beers in your beer hole and a lot of expectations. Give us a real reason, and tell us about the people you have made better.`,
-        `<div class="short">Forty-nine places. One book each. Bring the dog's too.</div>`
+        `<div class="short">Twenty-five places. One book each. Bring the dog's too.</div>`
       ],
       see:["ticket","rules"] },
 
