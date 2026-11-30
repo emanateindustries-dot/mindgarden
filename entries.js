@@ -162,6 +162,19 @@ window.GUIDE = {
       ],
       see:["ticket","leave","kevin","trench"] },
 
+    { id:"buying", cat:"Rules", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
+      quote:["You didn't pack it, dumbass."],
+      text:[
+        `<div class="short">If you didn't pack it, the only way to buy it is with <b>Neil's Bigcoin.</b></div>`,
+        `<div class="sec">The Short Answer</div>`,
+        `You should have read the Guide. The only way to buy anything you didn't pack is to buy some of <a href="#" data-open="neilbigcoin"><b>Neil's Bigcoin</b></a>. It is meant to be a <b>working currency,</b> and <b>we are working on it.</b>`,
+        `<div class="sec">What That Means Right Now</div>`,
+        `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you, and the full list is in <a href="#" data-open="must"><b>The Must-Have List</b></a>.`,
+        `<div class="short">Pack it, or buy Bigcoin. There is nothing else.</div>`
+      ],
+      see:["neilbigcoin","must","leave"] },
+
+
     { id:"leave", cat:"Rules", title:"Leave No Trace",
       quote:["If you litter you are instantly disqualified."],
       text:[
