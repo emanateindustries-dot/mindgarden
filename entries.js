@@ -508,6 +508,7 @@ window.GUIDE = {
 <li>It stays <b>unregistered,</b> and it stays <b>working at all times.</b></li>
 <li><b>Fully off grid:</b> solar and batteries, with no generator. It is silent, with no vibration, while it is being listened to.</li>
 </ol>`,
+        `<div class="sec">The Technical Side</div>`,
         `<div class="sec">The Brief</div>`,
         `<ul>
 <li><b>Two to five people</b> listening together, <b>lying in hammocks.</b> There are no seats in this bus.</li>
