@@ -201,6 +201,7 @@ window.GUIDE = {
           <li>Smoking cigarettes</li>
           <li>Anything fucking disgusting, really</li>
         </ul>`,
+        "<b>Every one of these carries a lifetime ban</b> for anyone found to be <b>mindblighting.</b> Mindblighting is the reverse of mind gardening: instead of tending a mind, you poison it, scorch the ground around it and walk off. The Guide does not give second chances to a mindblighter.",
         `<div class="sec">Sober Is Good Too</div>`,
         `Nobody has to take anything to come to Mind Garden. Sober is good. Sober is more than good: it is the highest form of mind gardening there is, and even Brodie has not reached those levels of enlightenment. If you are walking the whole day with nothing in your system, you are not missing out, you are the reference point. Zero is a dose, and the Guide respects it completely. See <a href="#" data-open="sober">Can I Do This Sober?</a>`,
         `Think of it in terms of <a href="#" data-open="kernel">the Linux kernel</a>. In a computer the kernel is the small, steady core that everything else runs on, and the thing every other part is measured against. Whoever goes in sober is the kernel of the group. Everyone else's programs can wobble, freeze or run a bit strange for the day, and the sober one keeps running underneath, knows where the Door is and keeps time. Every group needs at least one, and the Guide would like it to be you.`,
