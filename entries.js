@@ -124,9 +124,11 @@ window.GUIDE = {
         `<div class="sec">After the Door Closes</div>`,
         `Music is still allowed once the Door is closed, but after <b>9 pm</b> we switch to <b>instruments only</b>.`,
         `In an ideal world, the perfect Mind Gardener is home by then: showered, and asleep in their own bed.`,
-        `<a href="#" data-open="camping">Camping</a> is allowed, free, and recommended for your first Mind Garden experience.`
+        `<a href="#" data-open="camping">Camping</a> is allowed, free, and recommended for your first Mind Garden experience.`,
+        `<div class="sec">The Bus</div>`,
+        `If <a href="#" data-open="listeningroom"><b>the bus</b></a> is there, buy a ticket and enjoy the ride.`
       ],
-      see:["find","gully","trench","losers","door","neil","easy","camping"] },
+      see:["find","gully","trench","losers","door","neil","easy","camping","listeningroom"] },
 
     { id:"find", cat:"Rules", title:"How to Find Mind Garden",
       quote:["You will know when you find Mind Garden. It's hard to find, but once you find it, you'll know."],
