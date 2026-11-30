@@ -103,7 +103,7 @@ window.GUIDE = {
         "<b>4.</b> Be back at the Door by <b>18:00</b>. You can't win Mind Garden, but you can actually lose it, and if you do, there is the <a href=\"#\" data-open=\"losers\">Door of Losers</a>.",
         "<b>5.</b> You can't “win” Mind Garden. You already won if you opened the Door. But you can lose it.",
         "<b>6.</b> No littering. Ever. Seriously. This is our family property, and it's a zero chance system. We don't actually have a bin here, so pack it out.",
-        "<b>7.</b> Respect your dose. Buddy system advised.",
+        "<b>7.</b> Respect your dose. Buddy system advised. <b>Any mindblighting ends in a permanent ban for you and your +1.</b> You are linked in that regard.",
         "<b>8.</b> Everyone who opens the Mind Garden Door must obey the <a href=\"#\" data-open=\"substances\">substance rules</a>. Carers of children, and of dogs, must also obey the sober rule if you bring them. Dogs must be on a leash at all times. See <a href=\"#\" data-open=\"children\">Bringing Children</a>.",
         "<b>9.</b> Respect Kevin."
       ],
