@@ -675,6 +675,22 @@ window.GUIDE = {
         `<div class="short">The battery and solar numbers use guessed averages. Measure a real session with a power meter and plug the results into the formulas.</div>`
       ],
       see:[] },
+    { id:"recovery", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
+      quote:["If you knock anything over here, not to worry just stack them back up again."],
+      text:[
+        `Recovery Lane is a short stretch of track that looks, at first glance, like somebody has been very busy and then gone away. This is accurate. It is a living, breathing art installation, and it has been built entirely by hand, one small contribution at a time, by people who happened to be walking past.`,
+        `Recovery Lane was essential to Brodie's recovery from his injury. The Guide does not know exactly how a pile of arranged objects in the bush repairs a person, but it has stopped asking. It works. Brodie says so, and the Lane is still there.`,
+        `<div class="sec">It Is Collaborative</div>`,
+        `Nobody owns Recovery Lane, nobody curates it, and nobody has ever been asked to sign off on a change. It is the only piece of art on the block with no artist, which is to say it has every artist. What you see when you walk through is the sum of everyone who stopped, looked around, and felt like doing something about it.`,
+        `<div class="sec">The Custom</div>`,
+        `It is customary to add something to Recovery Lane when you pass through, if you feel the need. You may feel nothing, and that is fine. You may feel a sudden and unexplained urge to move a stick six inches to the left. Trust that. It is probably load-bearing.`,
+        `<div class="sec">What You May Add</div>`,
+        `Anything you like, provided it meets two conditions. <b>It must be found nearby</b>: a stick, a stone, a strip of bark, a particularly judgmental seed pod. Nothing carried in, nothing bought, nothing that was not already living within sight of the Lane. And <b>it must be constructive, not destructive</b>. Add. Arrange. Balance. Stack. Do not snap a living branch off a tree to make your point, and do not take the Lane apart to make a better one. The Lane forgives a great deal, but not that.`,
+        `<div class="sec">If You Knock Something Over</div>`,
+        `You will. The Lane is made of things balanced on other things, and you will be walking past in a state of mild enlightenment or severe fatigue. If you knock anything over here, not to worry. Just stack it back up again. That's the whole lane. It was always going to fall over a bit, and the Lane is, in a real sense, the act of putting it back.`
+      ],
+      see:["trench","leave"] },
+
     { id:"trench", cat:"Places", title:"The Bend", pins:[[53.9,7.2],[53.6,5.0],[50.7,7.2]],
       text:[
         `Where the day finishes: the Trench, the Bend, Jonah's Pool and WWA, all in one place.`,
@@ -714,22 +730,6 @@ window.GUIDE = {
         `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
       ],
       see:["leave","recovery","children","must"] },
-
-    { id:"recovery", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
-      quote:["If you knock anything over here, not to worry just stack them back up again."],
-      text:[
-        `Recovery Lane is a short stretch of track that looks, at first glance, like somebody has been very busy and then gone away. This is accurate. It is a living, breathing art installation, and it has been built entirely by hand, one small contribution at a time, by people who happened to be walking past.`,
-        `Recovery Lane was essential to Brodie's recovery from his injury. The Guide does not know exactly how a pile of arranged objects in the bush repairs a person, but it has stopped asking. It works. Brodie says so, and the Lane is still there.`,
-        `<div class="sec">It Is Collaborative</div>`,
-        `Nobody owns Recovery Lane, nobody curates it, and nobody has ever been asked to sign off on a change. It is the only piece of art on the block with no artist, which is to say it has every artist. What you see when you walk through is the sum of everyone who stopped, looked around, and felt like doing something about it.`,
-        `<div class="sec">The Custom</div>`,
-        `It is customary to add something to Recovery Lane when you pass through, if you feel the need. You may feel nothing, and that is fine. You may feel a sudden and unexplained urge to move a stick six inches to the left. Trust that. It is probably load-bearing.`,
-        `<div class="sec">What You May Add</div>`,
-        `Anything you like, provided it meets two conditions. <b>It must be found nearby</b>: a stick, a stone, a strip of bark, a particularly judgmental seed pod. Nothing carried in, nothing bought, nothing that was not already living within sight of the Lane. And <b>it must be constructive, not destructive</b>. Add. Arrange. Balance. Stack. Do not snap a living branch off a tree to make your point, and do not take the Lane apart to make a better one. The Lane forgives a great deal, but not that.`,
-        `<div class="sec">If You Knock Something Over</div>`,
-        `You will. The Lane is made of things balanced on other things, and you will be walking past in a state of mild enlightenment or severe fatigue. If you knock anything over here, not to worry. Just stack it back up again. That's the whole lane. It was always going to fall over a bit, and the Lane is, in a real sense, the act of putting it back.`
-      ],
-      see:["trench","leave"] },
 
     { id:"easy", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
       quote:[
