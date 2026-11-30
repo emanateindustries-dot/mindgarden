@@ -100,7 +100,7 @@ window.GUIDE = {
         "<b>1.</b> Be at the Mind Garden Door at <b>06:00</b>. If you're late, that's okay. Follow your map into Mind Garden. It's close to the public toilet. But don't forget to go through the Door at the top of the map.",
         "<b>2.</b> Every guest gets a map. Check this app for the <a href=\"#map\" data-tab=\"map\">map</a>. Pay close attention to it. It will help you navigate the block and, hopefully, find Mind Garden.",
         "<b>3.</b> Find Mind Garden. There's no path in. <b>Brodie leaves Mind Garden at 12 noon,</b> and after that, who knows.",
-        "<b>4.</b> Be back at the Door by <b>18:00</b>.",
+        "<b>4.</b> Be back at the Door by <b>18:00</b>. You can't win Mind Garden, but you can actually lose it, and if you do, there is the <a href=\"#\" data-open=\"losers\">Door of Losers</a>.",
         "<b>5.</b> You can't “win” Mind Garden. You already won if you opened the Door. But you can lose it.",
         "<b>6.</b> No littering. Ever. Seriously. This is our family property, and it's a zero chance system. We don't actually have a bin here, so pack it out.",
         "<b>7.</b> Respect your dose. Buddy system advised.",
