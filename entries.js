@@ -56,6 +56,29 @@ window.GUIDE = {
       ],
       see:["rules","day","find","sober","substances","safety"] },
 
+    { id:"howmany", cat:"Rules", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket? actually scratch that reverse wait what im confused what the fuck is a Mindgarden and does it need N-(phosphonomethyl)glycine?",
+      quote:["Twenty-five of you, and one very deserving artist."],
+      text:[
+        `<div class="short">The event is capped at <b>25 people.</b> The <b>26th place belongs to the artist we funded for his or her day off.</b> Everyone else is a friend of Mind Garden.</div>`,
+        `<div class="sec">How Many Can Come</div>`,
+        `<b>25 people, and no more.</b> That is a hard cap, and it is not going up. The 26th person is not one of the 25. The 26th place is held for <b>the artist whose day off the community funded,</b> so he or she is guaranteed a seat at the event that day off paid for.`,
+        `<div class="sec">Everyone Needs a Ticket</div>`,
+        `<ul><li><b>Every adult needs a ticket.</b></li><li><b>Your children all need a ticket,</b> each one. A child is not a plus-one.</li><li><b>Your dog also counts as a ticket.</b> If the dog is coming, the dog needs one, and the dog uses up a place.</li></ul>`,
+        `So a family of four with a dog is five tickets. Count them before you ask.`,
+        `<div class="sec">What a Ticket Is</div>`,
+        `Mind Garden is <b>totally free.</b> The ticket is not money. It is a <b>book</b> that has changed you, signed and left behind for the library. The full instructions are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
+        `<div class="sec">Physical Tickets</div>`,
+        `If you have been handed a <b>physical ticket,</b> it <b>does not expire.</b> Miss this one and you can use the same ticket at <b>another Mind Garden within the year.</b> A ticket is good for <b>one Mind Garden and one guest,</b> and it still counts toward the cap. Children and dogs each need their own ticket. The full rules are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
+        `<b>We also have a calendar system, and it needs to be filled.</b> It is the <b>guest list,</b> and places are <b>first come, first served.</b>`,
+        `<div class="sec">How Do I Get One?</div>`,
+        `<b>If you are a friend of the Mind Garden community,</b> you already know how to get one. Ask whoever brought you.`,
+        `<b>If you are not,</b> write to us at <a href="mailto:mindgarden1313@gmail.com">mindgarden1313@gmail.com</a>. Do not send a line or two. Explain, <b>in great detail:</b>`,
+        `<ol><li><b>How you found the app.</b></li><li><b>Why we should let you be part of this totally free event.</b></li><li><b>What you have actually done to better those around you.</b></li></ol>`,
+        `Do not be a <b>thirsty camel,</b> turning up with too many beers in your beer hole and a lot of expectations. Give us a real reason, and tell us about the people you have made better.`,
+        `<div class="short">Twenty-five places. One book each. Bring the dog's too.</div>`
+      ],
+      see:["ticket","rules"] },
+
     { id:"ticket", cat:"Rules", title:"Your Ticket In",
       text:[
         "Your ticket is a <b>book</b> that has impacted you or made you grow. Fiction or non-fiction, it doesn't matter. It's donated to the Mind Garden library for others to take home and read. <b>You don't get it back.</b> It's your ticket in.",
@@ -802,29 +825,6 @@ window.GUIDE = {
       see:["schwechten","leave","losers"] },
 
     /* ================= THINGS ================= */
-    { id:"howmany", cat:"Things", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket? actually scratch that reverse wait what im confused what the fuck is a Mindgarden and does it need N-(phosphonomethyl)glycine?",
-      quote:["Twenty-five of you, and one very deserving artist."],
-      text:[
-        `<div class="short">The event is capped at <b>25 people.</b> The <b>26th place belongs to the artist we funded for his or her day off.</b> Everyone else is a friend of Mind Garden.</div>`,
-        `<div class="sec">How Many Can Come</div>`,
-        `<b>25 people, and no more.</b> That is a hard cap, and it is not going up. The 26th person is not one of the 25. The 26th place is held for <b>the artist whose day off the community funded,</b> so he or she is guaranteed a seat at the event that day off paid for.`,
-        `<div class="sec">Everyone Needs a Ticket</div>`,
-        `<ul><li><b>Every adult needs a ticket.</b></li><li><b>Your children all need a ticket,</b> each one. A child is not a plus-one.</li><li><b>Your dog also counts as a ticket.</b> If the dog is coming, the dog needs one, and the dog uses up a place.</li></ul>`,
-        `So a family of four with a dog is five tickets. Count them before you ask.`,
-        `<div class="sec">What a Ticket Is</div>`,
-        `Mind Garden is <b>totally free.</b> The ticket is not money. It is a <b>book</b> that has changed you, signed and left behind for the library. The full instructions are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
-        `<div class="sec">Physical Tickets</div>`,
-        `If you have been handed a <b>physical ticket,</b> it <b>does not expire.</b> Miss this one and you can use the same ticket at <b>another Mind Garden within the year.</b> A ticket is good for <b>one Mind Garden and one guest,</b> and it still counts toward the cap. Children and dogs each need their own ticket. The full rules are in <a href="#" data-open="ticket"><b>Your Ticket In</b></a>.`,
-        `<b>We also have a calendar system, and it needs to be filled.</b> It is the <b>guest list,</b> and places are <b>first come, first served.</b>`,
-        `<div class="sec">How Do I Get One?</div>`,
-        `<b>If you are a friend of the Mind Garden community,</b> you already know how to get one. Ask whoever brought you.`,
-        `<b>If you are not,</b> write to us at <a href="mailto:mindgarden1313@gmail.com">mindgarden1313@gmail.com</a>. Do not send a line or two. Explain, <b>in great detail:</b>`,
-        `<ol><li><b>How you found the app.</b></li><li><b>Why we should let you be part of this totally free event.</b></li><li><b>What you have actually done to better those around you.</b></li></ol>`,
-        `Do not be a <b>thirsty camel,</b> turning up with too many beers in your beer hole and a lot of expectations. Give us a real reason, and tell us about the people you have made better.`,
-        `<div class="short">Twenty-five places. One book each. Bring the dog's too.</div>`
-      ],
-      see:["ticket","rules"] },
-
     { id:"imitation", cat:"Things", title:"Imitation: The Track of 2026",
       quote:["Some tracks you listen to. Some tracks you get taken apart by."],
       text:[
