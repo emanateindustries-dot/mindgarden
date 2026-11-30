@@ -115,9 +115,9 @@ window.GUIDE = {
           <li><b>06:00.</b> Everyone at the Door at the top. Ornate door, multiple locks, old trinkets. We open it and walk through. Brodie leaves both doors open for the whole day, so anyone running late can still come in.</li>
           <li><b>Hike in.</b> Open-world sandbox: no path, just your map. Please respect your dose, and a buddy system is advised.</li>
           <li><b>Find Mind Garden.</b> Brodie will guide people down into Mind Garden, for those who are keen enough to meet him at the Mind Garden Door at 06:00.</li>
-          <li><b>12:00.</b> Music at Mind Garden stops. Brodie hikes out with everyone who's found him and heads down to the Bend, then the Trench, for more music. Haven't found it by noon? Head down to the Trench and we'll meet you there.</li>
+          <li><b>12:00.</b> Music at Mind Garden stops. After that, there is no schedule. The rest of the day is yours to find.</li>
           <li><b>Lunch: free time.</b> Everyone is free to do whatever they want, as long as the rules are followed.</li>
-          <li><b>Swim, rest, party.</b> Jonah's Pool or the Bend, metres from the party in the Trench.</li>
+          <li><b>Swim, rest, party.</b> Where, and how, is for you to find.</li>
           <li><b>Back to the Door by 18:00.</b> That's 200 metres of climb, at the end of the day. Don't be late. Remember, this is a carry in, carry out deal. You have to pack and carry everything you need for the day, and if you open the Mind Garden Door, that's your responsibility.</li>
         </ol>`,
         `You can finish early if you want. Hang out with <a href="#" data-open="neil">Neil</a>, or spend time with the family at camp or on <a href="#" data-open="easy">Easy Street</a>.`,
