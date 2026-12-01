@@ -175,6 +175,7 @@ window.GUIDE = {
         `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you, and the full list is in <a href="#" data-open="must"><b>The Must-Have List</b></a>.`,
         `<div class="sec">How You Earn Bigcoin</div>`,
         `If Neil is there, he can <b>value a shell you have donated to the pile,</b> and that will reward you with some Bigcoin to trade with others.`,
+        `<b>A donated shell is gone for good.</b> It goes into the Bigcoin shell collection and stays there with the rest of them. You cannot get it back. In return you are paid in Bigcoin, which is <b>backed by the value of the collection.</b>`,
         `You can also earn it with <a href="#" data-open="bigcoinapp"><b>the Bigcoin app</b></a>: go to the beach with your family, take a photo with a shell in your hand, leave the shell there, and the app grades it and pays you in Bigcoin. The app is not built yet.`,
         `<b>The app's price can be contested.</b> If you think the app got it wrong, take it to Neil. If he is there, he looks at the shell you brought, or the photo, and tells you whether it is worth <b>more or less</b> than what the app says. <b>Neil's word is final.</b>`,
         `<div class="sec">Bigcoin Can Be Bought, But Not Like That</div>`,
