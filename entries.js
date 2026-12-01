@@ -414,7 +414,7 @@ window.GUIDE = {
         `When Brodie first found it, he stood on a log, in the sun, in the middle of it, and was so overwhelmed that he said he was ready to die right there. This is Brodie's way of saying that it is the most special place he has ever been. The Guide recommends taking him at his word on the specialness and not on the dying.`,
         `<div class="sec">Make No Mistake</div>`,
         `There is no path into it. It is one of the most remote places Brodie has ever been. That is exactly why it is so good.`,
-        `Music stops at 12:00, after which we hike out and head to <a href="#" data-open="trench">the Trench</a>.`
+        `Music stops at 12:00, and after that, who fucking knows. If <a href="#" data-open="hardworkingman">Wombat</a> is there, Brodie will offer to mow with him and give him a day off.`
       ],
       see:["find","day","door","trench"] },
 
