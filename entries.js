@@ -180,6 +180,7 @@ window.GUIDE = {
         `<b>The app's price can be contested.</b> If you think the app got it wrong, take it to Neil. If he is there, he looks at the shell you brought, or the photo, and tells you whether it is worth <b>more or less</b> than what the app says. <b>Neil's word is final.</b>`,
         `<div class="sec">Bigcoin Can Be Bought, But Not Like That</div>`,
         `Make no mistake: <b>Bigcoin can be bought.</b> But the collection <b>has not been valued yet,</b> and Brodie does not want Bigcoin to become <b>another pump and dump with a physical shell.</b> It is being built slowly, so that the coin stands for something real.`,
+        `<b>We mean that at Mind Garden.</b> If Bigcoin is not up by the time you get here, just make a trade for something. <b>Everything has a price,</b> but <b>money cannot be used to buy a resource you need at Mind Garden.</b> The only exception is <b>hammocks in the bus,</b> if the bus is there.`,
         `<div class="short">Pack it, or buy Bigcoin. There is nothing else.</div>`
       ],
       see:["neilbigcoin","bigcoinapp","must","leave"] },
