@@ -402,7 +402,7 @@ window.GUIDE = {
       quote:["The hardest bloody place to find on the property."],
       text:[
         `Mind Garden is the hardest bloody place to find on the entire property. The only clue Brodie will give you is that it is close to a public toilet. That is all. The Guide has read the clue many times and is no closer, which is sort of the point.`,
-        `It is also, and the Guide does not say this lightly, <b>fucking spectacular</b>. This gully is one of the most spectacular on the property. Like wow. Go and have a look.`,
+        `It is also, and the Guide does not say this lightly, <b>fucking spectacular</b>. Like wow. Go and have a look.`,
         `<div class="sec">If You Arrive at 6</div>`,
         `Those who arrive at 06:00 and follow Brodie in get the best deal on offer. You will get one of the best bush walks around, and you will be treated to some of the best tunes all along the way. At the end of it is a dance party stage, designed over thousands of years, and made, the Guide is told, entirely for us. It is the one bit of Mind Garden that comes with a guide.`,
         `<div class="sec">If You Are Late</div>`,
