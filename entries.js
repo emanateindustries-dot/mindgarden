@@ -221,6 +221,8 @@ window.GUIDE = {
         "Mind Garden is not the time or the place to take a mega dose of anything and disappear on a solely internal journey. It is a game of the ultimate self control. It is about respecting your body, respecting your resources, and respecting everyone else out there doing the same.",
         "If you take a big dose and think you are going to walk into Mind Garden, that is fucking idiotic. It cuts against everything this is about: control, resource management, community and presence. You will not find Mind Garden. You will find a log, and you will sit on it, and that is a perfectly good day, but it is not this one.",
         "Make no mistake, Mind Garden is a journey of mind, body and soul. It goes outwards as much as it goes inwards. The water you carry, the people beside you, the ground under your feet and the hours left before the Door closes are all part of it. Remember that. And how the fuck do I get my Mind Garden hammock back into this tiny bag??",
+        `<div class="sec">The Hammock Question</div>`,
+        `Ask <a href="#" data-open="rubenqubit"><b>Ruben Von Qubit</b></a>, if he is at Mind Garden. He is an expert in <b>multidimensional mathematics,</b> and a hammock going back into a bag that small is, as far as the Guide can tell, a multidimensional problem.`,
         "<b>Banned at Mind Garden:</b>",
         `<ul>
           <li>Methamphetamine</li>
