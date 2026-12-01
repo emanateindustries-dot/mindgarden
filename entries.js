@@ -1577,6 +1577,7 @@ window.GUIDE = {
     { id:"budget", cat:"Things", title:"she's making hard to make some sense but she ain't got a dime",
       quote:["Money with no plan still goes somewhere. You just don't get to watch."],
       text:[
+        `<p>🎵 <b>Play this first:</b> <a href="https://www.youtube.com/results?search_query=Tyler+Childers+Charleston+Girl" target="_blank" rel="noopener">&ldquo;Charleston Girl&rdquo; by Tyler Childers</a>.</p>`,
         `This one is going to be simple. Money advice usually isn't, and that is half the reason people give up on it. The Guide will keep chiming in with the proper numbers, the books and the nitty gritty, and it has also hidden a plan in here, one step at a time, for fixing your finances with an AI. Read the plain bit first. Read the boxes when you're ready.`,
         `<div class="sec">What a Budget Is</div>`,
         `A budget is a list. On one side is the money that comes in. On the other side is where it goes.`,
