@@ -176,6 +176,7 @@ window.GUIDE = {
         `<div class="sec">How You Earn Bigcoin</div>`,
         `If Neil is there, he can <b>value a shell you have donated to the pile,</b> and that will reward you with some Bigcoin to trade with others.`,
         `You can also earn it with <a href="#" data-open="bigcoinapp"><b>the Bigcoin app</b></a>: go to the beach with your family, take a photo with a shell in your hand, leave the shell there, and the app grades it and pays you in Bigcoin. The app is not built yet.`,
+        `<b>The app's price can be contested.</b> If you think the app got it wrong, take it to Neil. If he is there, he looks at the shell you brought, or the photo, and tells you whether it is worth <b>more or less</b> than what the app says. <b>Neil's word is final.</b>`,
         `<div class="sec">Bigcoin Can Be Bought, But Not Like That</div>`,
         `Make no mistake: <b>Bigcoin can be bought.</b> But the collection <b>has not been valued yet,</b> and Brodie does not want Bigcoin to become <b>another pump and dump with a physical shell.</b> It is being built slowly, so that the coin stands for something real.`,
         `<div class="short">Pack it, or buy Bigcoin. There is nothing else.</div>`
@@ -1290,6 +1291,7 @@ window.GUIDE = {
         `<div class="sec">How You Earn Bigcoin</div>`,
         `<ol><li><b>Go to the beach.</b> Take your family. Look for shells.</li><li><b>Take a photo with the shell in your hand.</b> It must be in your hand, in the photo. That is the proof you were there and that you found it.</li><li><b>The app grades it.</b> The shell is graded for quality, and given a <b>dollar value based on known shell values.</b></li><li><b>You are paid in Bigcoin.</b> That Bigcoin is yours to spend at Mind Garden.</li></ol>`,
         `Only the photo is needed.`,
+        `<b>The price can be contested.</b> The app's value is a starting point, not the last word. At Mind Garden, Neil can look at your shell or your photo and say whether it is worth <b>more or less</b> than the app says, and that is the price you get.`,
         `<div class="sec">Leave the Shell at the Beach</div>`,
         `Once you have the photo, <b>leave the shell where you found it.</b> The beach is where it lives, and it is not coming home with you. This is the same rule as <a href="#" data-open="rock"><b>Can I Take This Rock Home?</b></a> Marine parks also have their own rules about collecting, which is one more reason the photo is enough. See <a href="#" data-open="neilshells"><b>Neil's shells</b></a> for the long version.`,
         `<div class="sec">Why a Photo Is Enough</div>`,
