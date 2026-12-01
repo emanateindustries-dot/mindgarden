@@ -177,6 +177,7 @@ window.GUIDE = {
         `If Neil is there, he can <b>value a shell you have donated to the pile,</b> and that will reward you with some Bigcoin to trade with others.`,
         `<b>A donated shell is gone for good.</b> It goes into the Bigcoin shell collection and stays there with the rest of them. You cannot get it back. In return you are paid in Bigcoin, which is <b>backed by the value of the collection.</b>`,
         `You can also earn it with <a href="#" data-open="bigcoinapp"><b>the Bigcoin app</b></a>: go to the beach with your family, take a photo with a shell in your hand, leave the shell there, and the app grades it and pays you in Bigcoin. The app is not built yet.`,
+        `<b>Physical shells donated to the pile are worth more.</b> But lots of trips to the beach is a great way to earn a little Bigcoin, and you get to visit the beach with your family. <b>Win win.</b>`,
         `<b>The app's price can be contested.</b> If you think the app got it wrong, take it to Neil. If he is there, he looks at the shell you brought, or the photo, and tells you whether it is worth <b>more or less</b> than what the app says. <b>Neil's word is final.</b>`,
         `<div class="sec">Bigcoin Can Be Bought, But Not Like That</div>`,
         `Make no mistake: <b>Bigcoin can be bought.</b> But the collection <b>has not been valued yet,</b> and Brodie does not want Bigcoin to become <b>another pump and dump with a physical shell.</b> It is being built slowly, so that the coin stands for something real.`,
