@@ -472,6 +472,7 @@ window.GUIDE = {
         `<b>Made:</b> the 1890s, in Berlin.`,
         `<b>Cost new:</b> unknown. The Guide searched and could not find a recorded price for a Schwechten upright from the 1890s, and it will not make one up. She came from a court-appointed Berlin maker with a good name, so she was unlikely to have been a cheap piano. If you find a receipt or a price in the paperwork, this is where it goes.`,
         `<b>Worth now:</b> the Guide's rough guess is <b>A$500 to A$2,500 as she sits,</b> and perhaps <b>A$4,000 to A$9,000</b> once she has been properly restored. A full rebuild would likely cost more than that. It is an estimate from comparable antique German uprights, not a valuation, and a piano technician could give a real figure after one visit.`,
+        `<b>Condition:</b> the piano is in <b>very, very good condition.</b> Like very, very good. And <b>Mind Garden is taking out an insurance policy on her,</b> backed by <a href="#" data-open="neilbigcoin"><b>Neil's Bigcoin</b></a>.`,
         `<b>The number is not the figure. The friendship is.</b> She was free, and she is worth more than anything a price list can say, because of who found her and who she brought back together.`,
         `<div class="sec">The Rebuild Guide</div>`,
         `<div class="short">How to bring the old girl back, from the first photo to the last tuning. Slowly, in order, with the original parts kept wherever they can be saved. A rebuild done in a rush is worse than none.</div>`,
