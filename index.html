@@ -174,6 +174,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 .cm-d{flex:1;min-width:0;font:700 13px Cinzel,serif;letter-spacing:.04em}.cm-n{font-size:13px;color:var(--mute);white-space:nowrap}.cm-n.full{color:var(--red);font-weight:700}
 .cm-m{height:5px;background:var(--line)}.cm-m i{display:block;height:100%;background:var(--ink)}.cm-m.full i{background:var(--red)}
 .cm-l{padding:6px 14px 12px;font-size:14px;line-height:1.5}.cm-l div{padding:5px 0;border-top:1px solid var(--line)}.cm-l div:first-child{border-top:0}.cm-l small{color:var(--mute)}
+.cm-book{display:block;margin:12px 0 4px;padding:14px;border:1.5px solid var(--ink,#111);border-radius:14px;text-align:center;font-variant:small-caps;letter-spacing:.12em;font-weight:600;text-decoration:none;color:#fff;background:#111}
 .cm-s{font-size:12px;color:var(--mute);text-align:center;margin:6px 0 0}
 .hint.tk{margin-top:6px}.hint.tk a{color:inherit}
 #sheet .short{background:var(--ink);color:#fff;border-radius:12px;padding:14px 16px;margin:16px 0 0;line-height:1.5;font-size:15px}
@@ -535,6 +536,7 @@ function comingInit(){
           l.appendChild(r);
         });
         d.appendChild(l);box.appendChild(d);
+        if(!full){const a=document.createElement('a');a.href='tickets.html';a.className='cm-book';a.textContent='Book your spot';box.appendChild(a)}
       });
       const n=document.createElement('p');n.className='cm-s';n.textContent='One Mind Garden is open at a time. The next one opens once this door closes. Names are shown so you can see it fill up.';box.appendChild(n);
     };

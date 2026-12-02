@@ -354,6 +354,30 @@ function guestView(){var box=el("div");var code=S.code;
   box.appendChild(form);}
  return box;}
 
+function bookView(){var box=el("div");
+ var w0=el("div",{class:"wmk"});w0.innerHTML="<b>M</b>INDGARDE<b>N</b>";box.appendChild(w0);box.appendChild(el("div",{class:"wmx",text:"THE EXPERIENCE"}));
+ box.appendChild(el("p",{class:"sub"},[el("a",{href:"./",text:"\u2190 The Guide"})]));
+ if(!S.events)return box.appendChild(el("p",{class:"sub",text:"Loading\u2026"})),box;
+ var oid=openEventId(),e=oid&&ev(oid);
+ if(!e){box.appendChild(el("div",{class:"msg",text:"No Mind Garden is open for booking yet."}));return box;}
+ if(S.canWrite===false){box.appendChild(el("div",{class:"msg",text:"You can look but not book yet. Write to mindgarden1313@gmail.com and Brodie will sort it."}));}
+ var cap=e.cap||CAP,left=cap-evUsed(oid);
+ box.appendChild(el("h2",{text:fmtDate(e.date)}));
+ box.appendChild(el("p",{class:"mute",text:left>0?(left+" of "+cap+" places left. Door 6am\u20136pm."):"This one is full."}));
+ if(left<=0)return box;
+ if(S.err)box.appendChild(el("div",{class:"msg",text:S.err}));
+ var name=el("input",{type:"text",placeholder:"Your name",maxlength:"60"});
+ var A=0,K=0,D=0,tot=el("b",{text:"1 place"});
+ function upd(){var n=1+A+K+D;tot.textContent=n+" place"+(n>1?"s":"");}
+ box.appendChild(el("div",{class:"card"},[el("b",{text:"Book your spot"}),el("label",{text:"Name"}),name,
+  el("label",{text:"Extra adults"}),stepper(0,function(v){A=v;upd();},0,20),
+  el("label",{text:"Children (each needs a place)"}),stepper(0,function(v){K=v;upd();},0,20),
+  el("label",{text:"Dogs (each counts as a place)"}),stepper(0,function(v){D=v;upd();},0,10),
+  el("div",{class:"row",style:"margin-top:14px"},[el("button",{class:"pri",type:"button",text:"Book it",onclick:async function(){
+   if(S.canWrite===false)return;S.err="";await issue(name.value,A,K,D,"");
+   if(S.lastIssued&&!S.err){location.hash="t-"+S.lastIssued;}}}),el("span",{class:"mute"},[tot])])]));
+ return box;}
+
 function noAccess(){return el("div",{class:"card"},[el("b",{text:"Sign in to see this page"}),el("p",{class:"mute",text:"Tickets need you to be signed in."})]);}
 
 function render(){
@@ -363,7 +387,7 @@ function render(){
  if(S.code&&S.admin&&S.entry!=null)$app.appendChild(doorView());
  else if(S.code)$app.appendChild(guestView());
  else if(S.admin)$app.appendChild(adminView());
- else $app.appendChild(el("div",{},[el("h1",{text:"Mind Garden"}),el("p",{class:"sub",text:"Open the ticket link you were sent. If you do not have one, write to mindgarden1313@gmail.com."})]));
+ else $app.appendChild(bookView());
 }
 render();start();
 })();
