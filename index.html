@@ -270,11 +270,13 @@ setInterval(tickDoor,1000);
 function renderList(filter=''){
   const f=filter.trim().toLowerCase(); let out='';
   for(const cat of ['Keys','Rules','Places','Things','Access Denied']){
-    const items=G.entries.filter(e=>e.cat===cat&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
+    const items=G.entries.filter(e=>e.cat===cat&&e.id!=='betyoucan'&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
     if(items.length){
       out+=`<div class="cat">${cat}</div>`+(cat==='Keys'?`<div class="sub" style="margin:0 0 6px">For the curious.</div>`:cat==='Access Denied'?`<div class="sub" style="margin:0 0 6px">Restricted mind gardening. The dark arts.</div>`:'')+items.map(e=>`<button class="row" data-open="${e.id}">${e.title}<span>›</span></button>`).join('');
     }
   }
+  const bet=E['betyoucan'];
+  if(bet&&(!f||bet.title.toLowerCase().includes(f))) out+=`<div style="margin:34px 0 240px"><button class="row" data-open="betyoucan" style="border-bottom:0">${bet.title}<span>›</span></button></div>`;
   $('#list').innerHTML=out||'<p class="empty">Nothing in the Guide about that. Yet.</p>';
 }
 $('#q').addEventListener('input',e=>renderList(e.target.value));
@@ -443,14 +445,6 @@ function betMove(row){
   row.style.transition='transform .12s ease-out';
   row.style.transform='translate('+x+'%,'+y+'px) rotate('+r+'deg)';
 }
-document.addEventListener('pointerdown',e=>{
-  const row=e.target.closest&&e.target.closest('[data-open="betyoucan"]');
-  if(row&&!betOK&&Math.random()<.6) betMove(row);
-});
-document.addEventListener('pointerover',e=>{
-  const row=e.pointerType==='mouse'&&e.target.closest&&e.target.closest('[data-open="betyoucan"]');
-  if(row&&!betOK&&Math.random()<.3) betMove(row);
-});
 function betDone(row){
   if(betOK) return true;
   betCount++;
