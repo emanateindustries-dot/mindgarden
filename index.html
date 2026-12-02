@@ -170,7 +170,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 #sheet .qt .ye{display:block}
 #sheet .qt .by{font:500 11px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:4px}
 .coming{margin-top:26px}.coming h3{font:700 11px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin:0 0 8px;text-align:center}
-.cm-ev{border:1px solid var(--line);border-radius:12px;background:#fff;margin:0 0 8px;overflow:hidden}.cm-ev summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;align-items:center;gap:10px}.cm-ev summary::-webkit-details-marker{display:none}
+.cm-ev{border:1px solid var(--line);border-radius:12px;background:#fff;margin:0 0 8px;overflow:hidden}.cm-sum{padding:12px 14px;display:flex;align-items:center;gap:10px}
 .cm-d{flex:1;min-width:0;font:700 13px Cinzel,serif;letter-spacing:.04em}.cm-n{font-size:13px;color:var(--mute);white-space:nowrap}.cm-n.full{color:var(--red);font-weight:700}
 .cm-m{height:5px;background:var(--line)}.cm-m i{display:block;height:100%;background:var(--ink)}.cm-m.full i{background:var(--red)}
 .cm-l{padding:6px 14px 12px;font-size:14px;line-height:1.5}.cm-l div{padding:5px 0;border-top:1px solid var(--line)}.cm-l div:first-child{border-top:0}.cm-l small{color:var(--mute)}
@@ -510,17 +510,17 @@ function comingInit(){
     if(!db){ say("Sign in to Claude to see who is coming."); return }
     let EV={},TK={},timer=setTimeout(()=>say("Who is coming is not loading right now."),10000);
     const draw=()=>{
-      const today=new Date().toISOString().slice(0,10);
-      const evs=Object.keys(EV).map(id=>({id,e:EV[id]})).filter(x=>x.e&&x.e.date>=today).sort((a,b)=>a.e.date<b.e.date?-1:1).slice(0,5);
+      const mn=melNow();
+      const evs=Object.keys(EV).map(id=>({id,e:EV[id]})).filter(x=>x.e&&(x.e.date>mn.date||(x.e.date===mn.date&&mn.secs<CLOSE))).sort((a,b)=>a.e.date<b.e.date?-1:1).slice(0,1);
       box.textContent='';
-      const h=document.createElement('h3');h.textContent="Who's coming";box.appendChild(h);
-      if(!evs.length){say("No dates are open yet.");return}
+      const h=document.createElement('h3');h.textContent="Now open: who's coming";box.appendChild(h);
+      if(!evs.length){say("The next Mind Garden has not been opened yet.");return}
       evs.forEach((x,i)=>{
         const cap=x.e.cap||25;
         const tix=Object.keys(TK).map(c=>TK[c]).filter(t=>t&&t.eventId===x.id&&t.status!=='cancelled').sort((a,b)=>(a.createdAt||0)-(b.createdAt||0));
         const used=tix.reduce((n,t)=>n+1+(t.adults||0)+(t.kids||0)+(t.dogs||0),0), full=used>=cap;
-        const d=document.createElement('details');d.className='cm-ev'; if(i===0) d.open=true;
-        const sm=document.createElement('summary');
+        const d=document.createElement('div');d.className='cm-ev';
+        const sm=document.createElement('div');sm.className='cm-sum';
         const dd=document.createElement('span');dd.className='cm-d';
         const dt=new Date(x.e.date+'T12:00:00');dd.textContent=dt.toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
         const nn=document.createElement('span');nn.className='cm-n'+(full?' full':'');nn.textContent=full?'Full':used+' of '+cap;
@@ -536,7 +536,7 @@ function comingInit(){
         });
         d.appendChild(l);box.appendChild(d);
       });
-      const n=document.createElement('p');n.className='cm-s';n.textContent='Names are shown so you can see it fill up.';box.appendChild(n);
+      const n=document.createElement('p');n.className='cm-s';n.textContent='One Mind Garden is open at a time. The next one opens once this door closes. Names are shown so you can see it fill up.';box.appendChild(n);
     };
     const get=(name,store)=>db.collection(name).onSnapshot(snap=>{clearTimeout(timer);const o={};snap.docs.forEach(d=>{o[d.id]=d.data()});store(o);draw()},()=>say("Who is coming is not loading right now."));
     get('events',o=>{EV=o});get('tickets',o=>{TK=o});

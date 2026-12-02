@@ -118,6 +118,8 @@ function linkFor(code,i){var b=baseUrl();return b?b+"#t-"+code+(i!=null?"-"+i:""
 function qrSvg(text){try{var q=qrcode(0,"M");q.addData(text);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true});}catch(e){return "";}}
 function fmtDate(d){if(!d)return"";var p=d.split("-");var dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));return dt.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});}
 function today(){var n=new Date();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0");}
+function melParts(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Melbourne",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());var g=function(k){return p.filter(function(x){return x.type===k;})[0].value;};return {date:g("year")+"-"+g("month")+"-"+g("day"),mins:+g("hour")*60+ +g("minute")};}
+function openEventId(){var n=melParts();var a=sortedEvents();for(var i=0;i<a.length;i++){var d=a[i].e.date||"";if(d>n.date||(d===n.date&&n.mins<18*60))return a[i].id;}return null;}
 function sortedEvents(){var a=[];for(var id in (S.events||{}))a.push({id:id,e:S.events[id]});a.sort(function(x,y){return (x.e.date||"").localeCompare(y.e.date||"");});return a;}
 function pickDefaultEvent(){var a=sortedEvents();if(!a.length){S.evId=null;return;}if(S.evId&&S.events[S.evId])return;var t=today();var up=a.filter(function(x){return (x.e.date||"")>=t;});S.evId=(up[0]||a[a.length-1]).id;}
 function copy(text,btn){var done=function(ok){if(btn){var o=btn.textContent;btn.textContent=ok?"Copied":"Select and copy";setTimeout(function(){btn.textContent=o;},1600);}};try{navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});}catch(e){done(false);}}
@@ -155,6 +157,7 @@ async function addEvent(title,date,cap){if(!date)return say("err","Pick a date."
  try{await S.db.doc("events/"+id).set({title:(title||"Mind Garden").slice(0,80),date:date,cap:n,createdAt:Date.now()});S.evId=id;S.calYM=date.slice(0,7);say("ok","Event added.");}catch(e){say("err",errText(e));}}
 async function issue(name,a,k,d,note){
  var e=ev(S.evId);if(!e)return say("err","Add an event first.");
+ var oid=openEventId();if(S.evId!==oid)return say("err","Only the next Mind Garden is open for tickets"+(oid&&ev(oid)?" ("+fmtDate(ev(oid).date)+")":"")+". The one after it opens once the door closes.");
  name=(name||"").trim();if(!name)return say("err","Put a name on the ticket.");
  var t={adults:a,kids:k,dogs:d};var need=total(t);var cap=e.cap||CAP;var left=cap-evUsed(S.evId);
  if(need>left)return say("err","Not enough places. This ticket needs "+need+" and only "+left+" are left.");
@@ -181,7 +184,7 @@ function capBlock(id){var e=ev(id);var cap=(e&&e.cap)||CAP;var used=evUsed(id);v
   el("div",{class:"stats"},[el("div",{},[el("b",{text:String(br.adults)}),el("span",{text:"Adults"})]),el("div",{},[el("b",{text:String(br.kids)}),el("span",{text:"Children"})]),el("div",{},[el("b",{text:String(br.dogs)}),el("span",{text:"Dogs"})]),el("div",{},[el("b",{text:String(br.groups)}),el("span",{text:"Tickets"})])])
  ]);}
 
-function eventPicker(){var a=sortedEvents();var sel=el("select",{onchange:function(){S.evId=this.value;var e=ev(S.evId);if(e&&e.date)S.calYM=e.date.slice(0,7);render();}},a.map(function(x){var o=el("option",{value:x.id,text:fmtDate(x.e.date)+" · "+(x.e.title||"")});if(x.id===S.evId)o.selected=true;return o;}));return sel;}
+function eventPicker(){var a=sortedEvents();var sel=el("select",{onchange:function(){S.evId=this.value;var e=ev(S.evId);if(e&&e.date)S.calYM=e.date.slice(0,7);render();}},a.map(function(x){var o=el("option",{value:x.id,text:fmtDate(x.e.date)+" · "+(x.e.title||"")+(x.id===openEventId()?" · OPEN":(x.e.date<melParts().date||(x.e.date===melParts().date&&melParts().mins>=1080)?" · closed":" · opens later"))});if(x.id===S.evId)o.selected=true;return o;}));return sel;}
 
 function newEventCard(){var t=el("input",{type:"text",placeholder:"Mind Garden",maxlength:"80"});var d=el("input",{type:"date",min:today(),max:(new Date().getFullYear()+10)+"-12-31"});var c=el("input",{type:"number",min:"1",max:"500",value:String(CAP)});
  return el("div",{class:"card"},[el("div",{class:"row"},[el("div",{class:"grow"},[el("label",{text:"Event name"}),t]),el("div",{class:"grow"},[el("label",{text:"Date"}),d]),el("div",{style:"width:90px"},[el("label",{text:"Cap"}),c])]),
