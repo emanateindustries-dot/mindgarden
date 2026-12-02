@@ -1558,7 +1558,7 @@ window.GUIDE = {
         `<p><a href="https://www.abc.net.au/news" target="_blank" rel="noopener"><b>Fake news you can now trust, click here</b></a></p>`
       ],
       see:[] },
-    { id:"hardworkingman", cat:"Things", title:"Underpaid, Overworked and Just Fucking Hates the Fucking Greenies, the Government and Anything That Does Not Fucking Work Reliably Cunt Fuck",
+    { id:"hardworkingman", cat:"Pinned", title:"Underpaid, Overworked and Just Fucking Hates the Fucking Greenies, the Government and Anything That Does Not Fucking Work Reliably Cunt Fuck",
       quote:["A tale of how offering a cold glass of donkey piss to a hard working man on a hot, muggy summer day."],
       text:[
         `A note before the story. Offering a hard working man a cold glass of <a href="#" data-open="donkeypiss">donkey piss</a> is, in fact, an <b>S-tier mindgardening act</b>, especially when you are on <a href="#" data-open="lsd">LSD</a>. It is also <b>not advised</b>. Both of these are true at the same time, and the Guide has stopped trying to separate them. (For anyone arriving late: donkey piss is cordial. No donkeys are involved.)`,
