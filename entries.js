@@ -6687,7 +6687,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `If you need help understanding why, the Guide has only one piece of advice: do more Mind Gardens. You will eventually get it. Brodie did, on his first run through, when he discovered it. He did not get it from someone telling him. He got it from being there when it ended. You will too.`
       ],
       see:["rules","beginners","brodie"] },
-    { id:"betyoucan", cat:"Things", title:"I Bet You Can Open This",
+    { id:"betyoucan", cat:"Things", title:"I Got 999 Problems But Clicking on This Post Isn't One",
       quote:["Patience is the only key that fits every lock. It is also the slowest."],
       text:[
         `<div class="short">You did it. You clicked it 999 times while it kept slipping away from you.</div>`,
