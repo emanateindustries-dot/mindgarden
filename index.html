@@ -72,6 +72,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 /* list */
 .search{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;font:16px Inter;background:#fff;margin-bottom:6px}
 .cat{font:700 17px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:24px 0 4px}
+#v-list{overflow-x:hidden}
 .row{display:flex;justify-content:space-between;align-items:center;width:100%;padding:15px 2px;border:0;border-bottom:1px solid var(--line);background:none;font:500 16px Inter;text-align:left;color:var(--ink);cursor:pointer}
 .row span{color:var(--mute)}
 /* dates */
@@ -432,9 +433,26 @@ document.addEventListener('click',async e=>{
 });
 function closeSheet(){$('#sheet').classList.remove('on');$('#back').classList.remove('on')}
 $('#back').addEventListener('click',closeSheet);
+
+/* ---------- the joke entry that runs away ---------- */
+const BET_N=999;let betCount=0,betOK=false,betDir=1,betTimer=0;
+try{betCount=+localStorage.getItem('mg_bet')||0;betOK=localStorage.getItem('mg_bet_ok')==='1'}catch(_){}
+function betDone(row){
+  if(betOK) return true;
+  betCount++;
+  try{localStorage.setItem('mg_bet',betCount)}catch(_){}
+  if(betCount>=BET_N){betOK=true;try{localStorage.setItem('mg_bet_ok','1')}catch(_){}row.style.transform='';return true}
+  betDir=-betDir;
+  row.style.transition='transform .16s ease-out';
+  row.style.transform='translateX('+(betDir*(30+Math.random()*25))+'%)';
+  let t=document.getElementById('bettoast');
+  if(!t){t=document.createElement('div');t.id='bettoast';t.style.cssText='position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:#fff;font:700 12px Cinzel,serif;letter-spacing:.14em;padding:8px 14px;border-radius:999px;z-index:99;pointer-events:none;transition:opacity .2s';document.body.appendChild(t)}
+  t.textContent='Nope. '+betCount+' of '+BET_N;t.style.opacity=1;clearTimeout(betTimer);betTimer=setTimeout(()=>{t.style.opacity=0},900);
+  return false;
+}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 document.addEventListener('click',e=>{
-  const o=e.target.closest('[data-open]'); if(o){e.preventDefault();openEntry(o.dataset.open);return}
+  const o=e.target.closest('[data-open]'); if(o){e.preventDefault();if(o.dataset.open==='betyoucan'&&!betDone(o)){return}openEntry(o.dataset.open);return}
   const g=e.target.closest('[data-tab]'); if(g){e.preventDefault();closeSheet();location.hash='#'+g.dataset.tab;return}
   const m=e.target.closest('[data-map]'); if(m){closeSheet();focusEntry(m.dataset.map)}
 });
