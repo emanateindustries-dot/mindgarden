@@ -437,17 +437,23 @@ $('#back').addEventListener('click',closeSheet);
 /* ---------- the joke entry that runs away ---------- */
 const BET_N=999;let betCount=0,betOK=false,betDir=1,betTimer=0;
 try{betCount=+localStorage.getItem('mg_bet')||0;betOK=localStorage.getItem('mg_bet_ok')==='1'}catch(_){}
+function betMove(row){
+  betDir=-betDir;
+  const x=betDir*(15+Math.random()*45),y=(Math.random()<.5?-1:1)*(10+Math.random()*70),r=(Math.random()*10-5);
+  row.style.position='relative';row.style.zIndex=3;
+  row.style.transition='transform .14s ease-out';
+  row.style.transform='translate('+x+'%,'+y+'px) rotate('+r+'deg)';
+}
+document.addEventListener('pointerdown',e=>{
+  const row=e.target.closest&&e.target.closest('[data-open="betyoucan"]');
+  if(row&&!betOK&&Math.random()<.4) betMove(row);
+});
 function betDone(row){
   if(betOK) return true;
   betCount++;
   try{localStorage.setItem('mg_bet',betCount)}catch(_){}
   if(betCount>=BET_N){betOK=true;try{localStorage.setItem('mg_bet_ok','1')}catch(_){}row.style.transform='';return true}
-  betDir=-betDir;
-  row.style.transition='transform .16s ease-out';
-  row.style.transform='translateX('+(betDir*(30+Math.random()*25))+'%)';
-  let t=document.getElementById('bettoast');
-  if(!t){t=document.createElement('div');t.id='bettoast';t.style.cssText='position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:#fff;font:700 12px Cinzel,serif;letter-spacing:.14em;padding:8px 14px;border-radius:999px;z-index:99;pointer-events:none;transition:opacity .2s';document.body.appendChild(t)}
-  t.textContent='Nope. '+betCount+' of '+BET_N;t.style.opacity=1;clearTimeout(betTimer);betTimer=setTimeout(()=>{t.style.opacity=0},900);
+  betMove(row);
   return false;
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
