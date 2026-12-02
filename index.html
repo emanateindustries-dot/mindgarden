@@ -407,8 +407,15 @@ document.addEventListener('click',async e=>{
   if(!name){nm.focus();out.textContent='Type your name first.';return}
   b.disabled=true;out.textContent='Printing...';
   const url=await certDraw(name);
-  out.innerHTML='<img alt="Your Schmeckle Certification certificate" src="'+url+'"><a download="schmeckle-certificate.png" href="'+url+'">Download PNG</a><button type="button" class="cert-print">Print</button><div style="font-size:13px;opacity:.7;margin-top:6px">Prints on A4 landscape. If the Print button does nothing on your device, save the image and print it from there.</div>';
-  out.querySelector('.cert-print')._u=url; b.disabled=false;b.textContent='Remake with a different name';
+  out.innerHTML='<img alt="Your Schmeckle Certification certificate" src="'+url+'"><button type="button" class="cert-save">Save as image</button><button type="button" class="cert-print">Print</button><div style="font-size:13px;opacity:.7;margin-top:6px">Prints on A4 landscape. If the Print button does nothing on your device, save the image and print it from there.</div>';
+  out.querySelector('.cert-print')._u=url; out.querySelector('.cert-save')._u=url; try{if(window.claude&&claude.use){claude.use('downloads').then(d=>{if(!d){const sv=out.querySelector('.cert-save');if(sv)sv.remove()}})}else{const sv=out.querySelector('.cert-save');if(sv)sv.remove()}}catch(_){} b.disabled=false;b.textContent='Remake with a different name';
+});
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('.cert-save'); if(!b) return; e.preventDefault();
+  const m=b.parentNode.querySelector('.cert-msg')||b.parentNode.appendChild(Object.assign(document.createElement('div'),{className:'cert-msg',style:'font-size:13px;margin-top:6px'}));
+  try{const d=await claude.use('downloads'); if(!d){m.textContent='Saving is not available here. Press and hold the image to save it.';return}
+    const blob=await (await fetch(b._u)).blob(); await d.save({filename:'schmeckle-certificate.png',data:blob}); m.textContent='Saved.'}
+  catch(err){m.textContent=(err&&err.code==='declined')?'No worries. You can still press and hold the image to save it.':'Could not save here. Press and hold the image to save it.'}
 });
 document.addEventListener('click',e=>{
   const b=e.target.closest('.cert-print'); if(!b) return; e.preventDefault();
