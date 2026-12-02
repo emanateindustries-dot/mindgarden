@@ -270,13 +270,11 @@ setInterval(tickDoor,1000);
 function renderList(filter=''){
   const f=filter.trim().toLowerCase(); let out='';
   for(const cat of ['Keys','Rules','Places','Things','Access Denied']){
-    const items=G.entries.filter(e=>e.cat===cat&&e.id!=='betyoucan'&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
+    const items=G.entries.filter(e=>e.cat===cat&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
     if(items.length){
       out+=`<div class="cat">${cat}</div>`+(cat==='Keys'?`<div class="sub" style="margin:0 0 6px">For the curious.</div>`:cat==='Access Denied'?`<div class="sub" style="margin:0 0 6px">Restricted mind gardening. The dark arts.</div>`:'')+items.map(e=>`<button class="row" data-open="${e.id}">${e.title}<span>›</span></button>`).join('');
     }
   }
-  const bet=E['betyoucan'];
-  if(bet&&(!f||bet.title.toLowerCase().includes(f))) out+=`<div style="margin:34px 0 240px"><button class="row" data-open="betyoucan" style="border-bottom:0">${bet.title}<span>›</span></button></div>`;
   $('#list').innerHTML=out||'<p class="empty">Nothing in the Guide about that. Yet.</p>';
 }
 $('#q').addEventListener('input',e=>renderList(e.target.value));
@@ -436,25 +434,9 @@ document.addEventListener('click',async e=>{
 function closeSheet(){$('#sheet').classList.remove('on');$('#back').classList.remove('on')}
 $('#back').addEventListener('click',closeSheet);
 
-/* ---------- the joke entry that runs away ---------- */
-const BET_N=999;let betCount=0,betOK=false,betDir=1,betTimer=0;
-function betMove(row){
-  betDir=-betDir;
-  const x=betDir*(25+Math.random()*65),y=(Math.random()<.5?-1:1)*(20+Math.random()*200),r=(Math.random()*24-12);
-  row.style.position='relative';row.style.zIndex=3;
-  row.style.transition='transform .12s ease-out';
-  row.style.transform='translate('+x+'%,'+y+'px) rotate('+r+'deg)';
-}
-function betDone(row){
-  if(betOK) return true;
-  betCount++;
-  if(betCount>=BET_N){betOK=true;row.style.transform='';return true}
-  betMove(row);
-  return false;
-}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 document.addEventListener('click',e=>{
-  const o=e.target.closest('[data-open]'); if(o){e.preventDefault();if(o.dataset.open==='betyoucan'&&!betDone(o)){return}openEntry(o.dataset.open);return}
+  const o=e.target.closest('[data-open]'); if(o){e.preventDefault();openEntry(o.dataset.open);return}
   const g=e.target.closest('[data-tab]'); if(g){e.preventDefault();closeSheet();location.hash='#'+g.dataset.tab;return}
   const m=e.target.closest('[data-map]'); if(m){closeSheet();focusEntry(m.dataset.map)}
 });

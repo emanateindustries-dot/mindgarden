@@ -6687,19 +6687,6 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `If you need help understanding why, the Guide has only one piece of advice: do more Mind Gardens. You will eventually get it. Brodie did, on his first run through, when he discovered it. He did not get it from someone telling him. He got it from being there when it ended. You will too.`
       ],
       see:["rules","beginners","brodie"] },
-    { id:"betyoucan", cat:"Things", title:"I Got 999 Problems But Clicking on This Post Isn't One",
-      quote:["Patience is the only key that fits every lock. It is also the slowest."],
-      text:[
-        `<div class="short">You did it. You clicked it 999 times while it kept slipping away from you.</div>`,
-        `Nobody said it would hold still. It never did. You kept going anyway, and the Guide noticed.`,
-        `<div class="sec">The Codes to the Forbidden Library</div>`,
-        `The Guide has checked this page very carefully, and has to report that <b>there are no codes on it.</b> There never were. The codes are earned by reading, not by clicking, and no number of clicks will change that.`,
-        `But the Guide does count what you just did. Nine hundred and ninety-nine times, with a sore thumb and a title running away from you. That is <b>patience,</b> and in this place it is worth more than any code.`,
-        `<div class="sec">What To Do Now</div>`,
-        `Go and read the rest of the Guide, properly, from the start. The Guide has told you before that it is longer than it looks, and that the way in is in the reading.`,
-        `<div class="short">Well done. Now go outside.</div>`
-      ],
-      see:[] },
     { id:"secret", cat:"Things", title:"The Secret to Life",
       text:[`<div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;margin:0 -22px 10px;padding:10px 22px;background:var(--paper);border-bottom:1px solid var(--line);font:700 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)"><span>Easy way out</span><button onclick="closeSheet()" aria-label="Close" style="width:32px;height:32px;border-radius:50%;border:0;background:#e9e7df;font-size:20px;line-height:1;color:var(--ink)">&times;</button></div>`,`It begins with being able to <a href="mower.html">hire Brodie's mower</a>. The Guide can only report that Brodie lets absolutely anyone use his mower, that it is a totally free service, and that he takes a keen interest in who does. It is all booked through the app, because it is such a good community service. And the final answer is at the footnote of this page.`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`],
       see:[] }
