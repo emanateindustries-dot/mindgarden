@@ -506,10 +506,16 @@ document.addEventListener('click',e=>{
 
 
 /* ---------- who's coming (front page, live) ---------- */
+const ARTIFACT_URL='https://claude.ai/artifact/R7386JhqdhAJz2p7YCt8Es';
 function comingInit(){
   const box=document.getElementById('coming'); if(!box) return;
   const say=t=>{box.textContent='';const p=document.createElement('p');p.className='cm-s';p.textContent=t;box.appendChild(p)};
-  if(!(window.claude&&claude.use)){return}
+  if(!(window.claude&&claude.use)){
+    box.textContent='';
+    const h=document.createElement('h3');h.textContent="Now open: who's coming";box.appendChild(h);
+    const a=document.createElement('a');a.href=ARTIFACT_URL;a.className='cm-book';a.textContent='Book your spot';box.appendChild(a);
+    const n=document.createElement('p');n.className='cm-s';n.textContent='Booking and who is coming live in the Claude version of the Guide. Sign in to Claude and open the link above.';box.appendChild(n);
+    return}
   claude.use('db').then(db=>{
     if(!db){ say("Sign in to Claude to see who is coming."); return }
     let EV={},TK={},timer=setTimeout(()=>say("Who is coming is not loading right now."),10000);

@@ -132,6 +132,7 @@ function subCol(name,key){
  return col.onSnapshot(function(snap){var o={};snap.docs.forEach(function(d){o[d.id]=d.data();});S[key]=o;if(S.loadTimer){clearTimeout(S.loadTimer);S.loadTimer=null;}pickDefaultEvent();if(!S.calYM){var e=ev(S.evId);var d=(e&&e.date)||today();S.calYM=d.slice(0,7);}render();},function(){S[key]=S[key]||{};render();});
 }
 function start(){
+ if(!(window.claude&&claude.use)){S.ready=true;S.noRuntime=true;render();return;}
  S.code=codeFromHash();
  window.addEventListener("hashchange",function(){S.code=codeFromHash();render();});
  Promise.all([claude.use("db"),claude.use("user")]).then(async function(r){
@@ -383,6 +384,7 @@ function noAccess(){return el("div",{class:"card"},[el("b",{text:"Sign in to see
 function render(){
  $app.textContent="";
  if(!S.ready){$app.appendChild(el("p",{class:"sub",text:"Loading…"}));return;}
+ if(S.noRuntime){$app.appendChild(el("div",{class:"card"},[el("b",{text:"Booking lives in the Claude version"}),el("p",{class:"mute",text:"Tickets and who is coming only work inside the Claude version of the Guide. Sign in to Claude and open it from the link below."}),el("a",{href:"https://claude.ai/artifact/R7386JhqdhAJz2p7YCt8Es",text:"Open the Guide on Claude"})]));return;}
  if(!S.db){$app.appendChild(noAccess());return;}
  if(S.code&&S.admin&&S.entry!=null)$app.appendChild(doorView());
  else if(S.code)$app.appendChild(guestView());
