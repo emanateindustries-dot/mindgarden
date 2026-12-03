@@ -260,6 +260,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 <div id="sheet" role="dialog" aria-modal="true"></div>
 
 <script>if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script src="mgapi.js"></script>
 <script src="entries.js"></script>
 <script src="locked.js"></script>
 <script src="photos.js"></script>
@@ -322,7 +323,7 @@ function renderHome(){
     <div id="coming" class="coming"></div>
     <div class="go"><a href="#map">Map</a><a href="#entries">Entries</a><a href="#dates">Dates</a></div>
     <p class="hint">Start with <a href="#" data-open="rules" style="color:inherit">The Rules</a>.</p>
-    <p class="hint tk"><a href="tickets.html">Your ticket &middot; Door check-in</a></p>`;
+    <p class="hint tk"><a href="book.html">Your ticket &middot; Book</a></p>`;
   tickDoor(true); comingInit();
 }
 let lastKey='';
@@ -506,52 +507,46 @@ document.addEventListener('click',e=>{
 
 
 /* ---------- who's coming (front page, live) ---------- */
-const ARTIFACT_URL='https://claude.ai/artifact/R7386JhqdhAJz2p7YCt8Es';
 function comingInit(){
-  const box=document.getElementById('coming'); if(!box) return;
-  const say=t=>{box.textContent='';const p=document.createElement('p');p.className='cm-s';p.textContent=t;box.appendChild(p)};
-  if(!(window.claude&&claude.use)){
+  const box=document.getElementById('coming'); if(!box||!window.MG) return;
+  if(window.claude&&claude.use){
     box.textContent='';
     const h=document.createElement('h3');h.textContent="Now open: who's coming";box.appendChild(h);
-    const a=document.createElement('a');a.href=ARTIFACT_URL;a.className='cm-book';a.textContent='Book your spot';box.appendChild(a);
-    const n=document.createElement('p');n.className='cm-s';n.textContent='Booking and who is coming live in the Claude version of the Guide. Sign in to Claude and open the link above.';box.appendChild(n);
+    const a=document.createElement('a');a.href='https://emanateindustries-dot.github.io/mindgarden/book.html';a.className='cm-book';a.textContent='Book your spot';box.appendChild(a);
+    const n=document.createElement('p');n.className='cm-s';n.textContent='Booking and who is coming live on the public Guide page. Open the link above.';box.appendChild(n);
     return}
-  claude.use('db').then(db=>{
-    if(!db){ say("Sign in to Claude to see who is coming."); return }
-    let EV={},TK={},timer=setTimeout(()=>say("Who is coming is not loading right now."),10000);
-    const draw=()=>{
-      const mn=melNow();
-      const evs=Object.keys(EV).map(id=>({id,e:EV[id]})).filter(x=>x.e&&(x.e.date>mn.date||(x.e.date===mn.date&&mn.secs<CLOSE))).sort((a,b)=>a.e.date<b.e.date?-1:1).slice(0,1);
-      box.textContent='';
-      const h=document.createElement('h3');h.textContent="Now open: who's coming";box.appendChild(h);
-      if(!evs.length){say("The next Mind Garden has not been opened yet.");return}
-      evs.forEach((x,i)=>{
-        const cap=x.e.cap||25;
-        const tix=Object.keys(TK).map(c=>TK[c]).filter(t=>t&&t.eventId===x.id&&t.status!=='cancelled').sort((a,b)=>(a.createdAt||0)-(b.createdAt||0));
-        const used=tix.reduce((n,t)=>n+1+(t.adults||0)+(t.kids||0)+(t.dogs||0),0), full=used>=cap;
-        const d=document.createElement('div');d.className='cm-ev';
-        const sm=document.createElement('div');sm.className='cm-sum';
-        const dd=document.createElement('span');dd.className='cm-d';
-        const dt=new Date(x.e.date+'T12:00:00');dd.textContent=dt.toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
-        const nn=document.createElement('span');nn.className='cm-n'+(full?' full':'');nn.textContent=full?'Full':used+' of '+cap;
-        sm.appendChild(dd);sm.appendChild(nn);d.appendChild(sm);
-        const m=document.createElement('div');m.className='cm-m'+(full?' full':'');const b=document.createElement('i');b.style.width=Math.min(100,Math.round(used/cap*100))+'%';m.appendChild(b);d.appendChild(m);
-        const l=document.createElement('div');l.className='cm-l';
-        if(!tix.length){const r=document.createElement('div');r.textContent='Nobody yet.';l.appendChild(r)}
-        tix.forEach(t=>{
-          const r=document.createElement('div');r.appendChild(document.createTextNode(t.name||'Guest'));
-          const bits=[];const ad=t.adults||0;if(ad)bits.push('+'+ad+' adult'+(ad>1?'s':''));if(t.kids)bits.push(t.kids+' child'+(t.kids>1?'ren':''));if(t.dogs)bits.push(t.dogs+' dog'+(t.dogs>1?'s':''));
-          if(bits.length){const sg=document.createElement('small');sg.textContent='  '+bits.join(', ');r.appendChild(sg)}
-          l.appendChild(r);
-        });
-        d.appendChild(l);box.appendChild(d);
-        if(!full){const a=document.createElement('a');a.href='tickets.html';a.className='cm-book';a.textContent='Book your spot';box.appendChild(a)}
-      });
-      const n=document.createElement('p');n.className='cm-s';n.textContent='One Mind Garden is open at a time. The next one opens once this door closes. Names are shown so you can see it fill up.';box.appendChild(n);
-    };
-    const get=(name,store)=>db.collection(name).onSnapshot(snap=>{clearTimeout(timer);const o={};snap.docs.forEach(d=>{o[d.id]=d.data()});store(o);draw()},()=>say("Who is coming is not loading right now."));
-    get('events',o=>{EV=o});get('tickets',o=>{TK=o});
-  }).catch(()=>{});
+  const fmtD=d=>{const p=d.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})};
+  const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+  const note=t=>{box.appendChild(mk('p','cm-s',t))};
+  const draw=o=>{
+    box.textContent='';
+    box.appendChild(mk('h3',null,"Now open: who's coming"));
+    if(!o||!o.open){note('The next Mind Garden has not been opened yet.');return}
+    if(!o.valid){
+      const d=mk('div','cm-ev');const sm=mk('div','cm-sum');sm.appendChild(mk('span','cm-d',fmtD(o.date)));d.appendChild(sm);
+      const l=mk('div','cm-l');const inp=document.createElement('input');inp.type='text';inp.placeholder='Invite code';inp.autocapitalize='off';inp.autocomplete='off';inp.value=MG.getInvite();inp.style.cssText='width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)';
+      const go=()=>{MG.setInvite(inp.value.trim());load()};
+      inp.addEventListener('keydown',e=>{if(e.key==='Enter')go()});
+      l.appendChild(inp);d.appendChild(l);box.appendChild(d);
+      const b=mk('button','cm-book','Enter invite code');b.type='button';b.addEventListener('click',go);box.appendChild(b);
+      note(MG.getInvite()?'That code did not work. Check it and try again.':'Ask Brodie for the invite code to see who is coming and to book.');
+      return}
+    const cap=o.cap||25,used=o.used||0,full=used>=cap;
+    const d=mk('div','cm-ev');const sm=mk('div','cm-sum');
+    sm.appendChild(mk('span','cm-d',fmtD(o.date)));sm.appendChild(mk('span','cm-n'+(full?' full':''),full?'Full':used+' of '+cap));d.appendChild(sm);
+    const m=mk('div','cm-m'+(full?' full':''));const b=document.createElement('i');b.style.width=Math.min(100,Math.round(used/cap*100))+'%';m.appendChild(b);d.appendChild(m);
+    const l=mk('div','cm-l');
+    if(!(o.people||[]).length)l.appendChild(mk('div',null,'Nobody yet.'));
+    (o.people||[]).forEach(t=>{
+      const r=mk('div',null,t.name||'Guest');const bits=[];
+      if(t.adults)bits.push('+'+t.adults+' adult'+(t.adults>1?'s':''));if(t.kids)bits.push(t.kids+' child'+(t.kids>1?'ren':''));if(t.dogs)bits.push(t.dogs+' dog'+(t.dogs>1?'s':''));
+      if(bits.length)r.appendChild(mk('small',null,'  '+bits.join(', ')));l.appendChild(r)});
+    d.appendChild(l);box.appendChild(d);
+    if(!full){const a=mk('a','cm-book','Book your spot');a.href='book.html';box.appendChild(a)}
+    note('One Mind Garden is open at a time. The next one opens once this door closes. Names are shown so you can see it fill up.');
+  };
+  const load=()=>{MG.rpc('mg_overview',{p_code:MG.getInvite()}).then(draw).catch(()=>{box.textContent='';box.appendChild(mk('h3',null,"Now open: who's coming"));note('Who is coming is not loading right now.')})};
+  load();
 }
 
 /* ---------- paged books inside entries ---------- */

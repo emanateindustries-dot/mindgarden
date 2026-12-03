@@ -384,7 +384,7 @@ function noAccess(){return el("div",{class:"card"},[el("b",{text:"Sign in to see
 function render(){
  $app.textContent="";
  if(!S.ready){$app.appendChild(el("p",{class:"sub",text:"Loading…"}));return;}
- if(S.noRuntime){$app.appendChild(el("div",{class:"card"},[el("b",{text:"Booking lives in the Claude version"}),el("p",{class:"mute",text:"Tickets and who is coming only work inside the Claude version of the Guide. Sign in to Claude and open it from the link below."}),el("a",{href:"https://claude.ai/artifact/R7386JhqdhAJz2p7YCt8Es",text:"Open the Guide on Claude"})]));return;}
+ if(S.noRuntime){$app.appendChild(el("div",{class:"card"},[el("b",{text:"Booking has moved"}),el("p",{class:"mute",text:"Book a spot or open your ticket on the booking page."}),el("a",{href:"book.html",text:"Go to booking"})]));return;}
  if(!S.db){$app.appendChild(noAccess());return;}
  if(S.code&&S.admin&&S.entry!=null)$app.appendChild(doorView());
  else if(S.code)$app.appendChild(guestView());
