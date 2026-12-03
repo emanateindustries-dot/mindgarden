@@ -6687,6 +6687,31 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `If you need help understanding why, the Guide has only one piece of advice: do more Mind Gardens. You will eventually get it. Brodie did, on his first run through, when he discovered it. He did not get it from someone telling him. He got it from being there when it ended. You will too.`
       ],
       see:["rules","beginners","brodie"] },
+    { id:"makingbow", cat:"Brodie's Hobbies", title:"The Making of the Bow",
+      quote:["Brodie did not choose bow hunting. It chose him, by accident, and now he is building the thing."],
+      text:[
+        `<div class="short">A compound bow is a machine for storing a lie: it feels like you are holding sixty pounds, and at full draw you are not.</div>`,
+        `Brodie got into <b>compound bow hunting</b> by accident, and now describes himself, with only mild embarrassment, as a <b>Greenie.</b> The long-term plan is to <b>design, build and shoot his own compound bow, made in Australia.</b> That plan is a plan. The Guide has not seen a bow yet, and will not pretend one exists.`,
+        `<div class="sec">The Setup Today</div>`,
+        `<ul><li><b>Draw weight:</b> 60 lb.</li><li><b>Draw length:</b> 29 inches.</li><li><b>Arrows:</b> 350 grain, Carbon Express.</li><li><b>Broadheads:</b> Ozcut Elite Series, three blade.</li></ul>`,
+        `<div class="sec">The Universe, Again</div>`,
+        `Here is the bit the universe does not want you to notice. A compound bow uses <b>cams,</b> the oddly shaped wheels on the ends. They are oddly shaped on purpose: they make the draw heavy in the middle and then <b>let off</b> near the end, so that, in most modern bows, you hold only a fraction of the draw weight at full draw. A machine built to make a hard thing feel easy at exactly the moment you need to be still. Most of life would be improved by cams.`,
+        `<div class="sec">What Brodie Is Doing First</div>`,
+        `Before any of this, Brodie is learning to <b>track sambar deer on the block, unarmed,</b> which is the sensible order: learn where the animal is before inventing the tool. The Guide will add the build here as it happens, and not before.`,
+        `<i>The Guide is not a hunting instructor, and is not a lawyer. Check the rules for where you are, and have someone who knows teach you.</i>`
+      ],
+      see:["guitarbuild","dadgad"] },
+    { id:"dadgad", cat:"Brodie's Hobbies", title:"DADGAD",
+      quote:["A tuning that refuses to say whether the chord is happy or sad."],
+      text:[
+        `<div class="short">DADGAD is six strings tuned so that nothing is major and nothing is minor. It is the guitar equivalent of "it depends".</div>`,
+        `From low string to high, <b>D, A, D, G, A, D.</b> You get there from standard tuning by dropping the low E down a whole tone to D, the B down to A, and the high E down to D. Brodie plays his acoustic in it, <b>strummed and fingerpicked, mostly flamenco-style.</b>`,
+        `<div class="sec">Why It Is Funny</div>`,
+        `A chord needs a third to be happy (major) or sad (minor). DADGAD has <b>no third.</b> Strum all six open strings and you get a chord that is neither, an open, suspended sound that just hangs there, waiting for you to decide how you feel. Most of reality works the same way, and nobody tells you the third is optional.`,
+        `<div class="sec">Where Brodie Is At</div>`,
+        `Self-taught, never properly disciplined about it, and honest about being weak on scales. He got a new acoustic in October 2026 and wants a daily routine. He drummed for about a decade, so his <b>time is good.</b> If he is on the guitar at Mind Garden, ask him to play. Do not make him explain the tuning.`
+      ],
+      see:["guitarbuild","makingbow"] },
     { id:"guitarbuild", cat:"Things", title:"Fuck These Hobbies Are Worse Than Crack Cocaine",
       quote:["A build guide for a handmade steel-string acoustic guitar, in the spirit of a German master luthier, written by someone who has not built one yet."],
       text:[
