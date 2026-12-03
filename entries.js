@@ -6712,7 +6712,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Self-taught, never properly disciplined about it, and honest about being weak on scales. He got a new acoustic in October 2026 and wants a daily routine. He drummed for about a decade, so his <b>time is good.</b> If he is on the guitar at Mind Garden, ask him to play. Do not make him explain the tuning.`
       ],
       see:["guitarbuild","makingbow"] },
-    { id:"guitarbuild", cat:"Things", title:"Fuck These Hobbies Are Worse Than Crack Cocaine",
+    { id:"guitarbuild", cat:"Brodie's Hobbies", title:"Fuck These Hobbies Are Worse Than Crack Cocaine",
       quote:["A build guide for a handmade steel-string acoustic guitar, in the spirit of a German master luthier, written by someone who has not built one yet."],
       text:[
         `<div class="short">You do not need another hobby. You are going to build a guitar anyway.</div>`,
