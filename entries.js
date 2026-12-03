@@ -1091,6 +1091,28 @@ window.GUIDE = {
         `<p style="font-size:22px;letter-spacing:.3em;margin-top:18px">&ldquo;Well, it's&hellip;</p>`
       ],
       see:["neil","brodie","trench"] },
+    { id:"butterfly89", cat:"Things", title:"The Number 89 Butterfly",
+      quote:["Nobody told the butterfly. It has been wearing a number for millions of years."],
+      text:[
+        `<div class="short">Somewhere in the forests of Central and South America there is a butterfly with a number printed on its back. Not a pattern. A number. The Guide would like it noted that this is more than most of us have managed.</div>`,
+        `<div class="sec">The Butterfly</div>`,
+        `It is <b>Diaethria clymena</b>, known as <b>Cramer's eighty-eight</b>, and in some quarters as the 89 butterfly. From above it is a modest black butterfly with a blue band across each wing, about 30 to 40 millimetres across. Nothing to see. Then it lands, folds its wings, and you see the underside: red and white, with black stripes that read as an outlined <b>89</b>. Or <b>98</b>. It depends which way up you are holding the butterfly, and the butterfly has not agreed to be held.`,
+        `<div class="sec">Which Number Is It?</div>`,
+        `This is where the universe starts being funny. The whole genus, <b>Diaethria</b>, wears the same sort of mark: black dots ringed by concentric white and black lines, on the underside of the hindwing. Depending on the species and the light, it looks like 88, or 89, or 98. People who collect these butterflies call them all <b>eighty-eights</b>. One species, <b>Diaethria candrena</b>, is called <b>number eighty</b>. One, <b>Diaethria phlogea</b> from Colombia, has the nickname <b>89/98</b>, which is the butterfly refusing to commit. The cousins in the genera Callicore and Perisama have their own eighty-eights, because evolution found a good number and kept it.`,
+        `<div class="sec">Where It Lives and What It Eats</div>`,
+        `Cramer's eighty-eight is found from Mexico down to Peru and Brazil. It was described to science by Pieter Cramer in 1775, in a Dutch work with the very long title <i>De uitlandsche Kapellen</i>, which is about as sexy as a name for butterflies gets. The caterpillars eat the leaves of Trema trees and of <b>Theobroma</b>, the genus that gives us cacao. So the 89 butterfly grew up on chocolate trees. The Guide asks that you do not be jealous of a caterpillar. It is beneath you.`,
+        `It also turns up in Florida on rare occasions, which means that somewhere there is an American who looked at a butterfly and saw a number, and could not be convinced otherwise.`,
+        `<div class="sec">What the Number Is For</div>`,
+        `The Guide looked, and could not find a source that says what the pattern is for, so the Guide will not make one up. What the Guide can say is the thing every good guide says in the end: <b>the butterfly is not writing a number</b>. It has never heard of numbers. It has never counted anything. A pattern of rings and dots happens, on a wing, and a human, who is a pattern-spotting animal with a head full of decimal digits, looks at it and sees 89.`,
+        `That is the whole trick. Your brain will find a face in a power socket, a number on a wing and a message in the way two strangers happened to sit on the same bench. Sometimes it is the pattern. Sometimes it is the brain. The skill, and it is a lifelong one, is working out which. See <a href="#" data-open="synchronicities">Synchronicities</a>, where this gets out of hand.`,
+        `<div class="sec">The Number Itself</div>`,
+        `For the maths people, and Ruben will be one of them, 89 is a real number with a real career. It is a <b>prime</b>, and it is the <b>eleventh Fibonacci number</b>: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89. Each is the two before it added together, which is the same rule that shows up in the spirals of sunflowers and pine cones. So the butterfly has accidentally put a bit of the universe's favourite sequence on its wing, and then folded it away where only the people who sneak up on it will see.`,
+        `Take that how you like. The Guide is not claiming the butterfly did it on purpose. The Guide is claiming that if you were a butterfly, and a number came out of nowhere on your back, it might as well be a good one.`,
+        `<div class="sec">How to Find One</div>`,
+        `You will not find one on the block. They are Neotropical, and the block is in East Gippsland, which has plenty of butterflies and no eighty-eights. The Guide has checked the entire place, mostly by accident, and it is a disappointment to report that every butterfly out here is wearing nothing but its own colours. If you are ever in the right forest in the right continent, look for a small black butterfly with a blue band. Wait for it to land. Wait for it to fold its wings. Then tilt your head. It does not matter which way. The point is that you looked.`,
+        `<div class="short">Somewhere in the Americas a butterfly is sitting on a leaf with 89 on its back and no idea. This is as close as the Guide can get to a religion.</div>`
+      ],
+      see:["fortytwo","rubenqubit","synchronicities"] },
     { id:"kevin", cat:"Things", title:"What to Do If You Find Yourself Running Into Kevin", pins:[[43.3,33.6],[43.4,52.8]],
       quote:["Kevin sighted."],
       text:[
