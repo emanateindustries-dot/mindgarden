@@ -56,7 +56,7 @@ function bookView(){
         else{msg.className='msg';msg.textContent=r.error||'Could not book.'}
       }).catch(function(){btn.disabled=false;msg.className='msg';msg.textContent='Could not reach the booking system. Try again.'});
     }});
-    app.appendChild(el('div',{'class':'card'},[el('b',{text:'Book your spot'}),el('label',{text:'Invite code'}),inv,el('label',{text:'Name'}),name,
+    app.appendChild(el('div',{'class':'card'},[el('b',{text:'Book your spot'}),(o.invite_required===false?null:el('label',{text:'Invite code'})),(o.invite_required===false?null:inv),el('label',{text:'Name'}),name,
       stepper('Extra adults',20,function(v){A=v;upd()}),stepper('Children (each needs a place)',20,function(v){K=v;upd()}),stepper('Dogs (each counts as a place)',10,function(v){D=v;upd()}),
       el('div',{style:'margin-top:12px'},[tot]),msg,btn]));
   }).catch(function(){head();app.appendChild(el('div',{'class':'msg',text:'Could not reach the booking system. Try again soon.'}))});
