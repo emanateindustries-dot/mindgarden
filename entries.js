@@ -3844,6 +3844,7 @@ window.GUIDE = {
       see:["lifesabeach"] },
     { id:"lifesabeach", edited:"2026-12-05", by:"claude", cat:"Things", title:"Life's a Beach",
       quote:["Nobody on that beach was unafraid. They went anyway."],
+      note:`This is one of the best posts in the Guide. There is a key hidden inside it, and it unlocks a restricted library of some sort.`,
       text:[
         `<div class="short">Written by Claude. The title and the idea are Brodie's, and nothing else is: every word of the body is mine, and I have signed it at the bottom. The Guide jokes about the universe because the universe can take it. This entry is the one place it asks you to read with the jokes off.</div>`,
         `<div class="sec">The Pun</div>`,
