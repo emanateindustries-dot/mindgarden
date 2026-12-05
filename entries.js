@@ -4584,6 +4584,7 @@ window.GUIDE = {
         `It is on the Not Done Yet list for a reason. The Guide has not been told the date for the next step, only that it is still wanted.`,
         `<div class="sec">Accountability, in Public</div>`,
         `This entry is Brodie holding himself accountable in front of everyone. The list is public so that nobody, him included, can quietly pretend it is done, or quietly drop it. If an item is still on it next time, that is on the record too. Failing out loud, and then getting on with it, is good mindgardening. Plants do not hide the seasons they did not take.`,
+        `The rule is to live by what you say. Brodie says it to everyone who comes through the Door, so he puts himself on the list too. He is no exception to the rule, and this is the proof.`,
         `<div class="sec">What Counts</div>`,
         `Falling short is allowed. Hiding it is the only part that is not. A list that gets shorter is a win, and a list that stays the same and is still honest is a fair one too. The only way to lose is to stop saying it.`,
         `<div class="sec">The Point</div>`,
