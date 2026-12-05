@@ -1035,7 +1035,8 @@ window.GUIDE = {
         `Here's why he's like this. <b>Time is the only resource that can't be bought.</b> Money comes back, and so do tools and plans. An hour spent is gone for good, and life is going to kill you anyway. So the clock gets kept, and nobody gets asked.`,
         `<div class="sec">The Point</div>`,
         `The Guide thinks there is something right about this arrangement. A thing that is explained by the person who is living it is worth more than a thing that is explained by a book. So come in at six. Find Matt. Sit down. Ask.`,
-        `<div class="short">Ask Matt. Not Brodie. Be on time.</div>`
+        `<div class="short">Ask Matt. Not Brodie. Be on time.</div>`,
+        `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`
       ],
       see:["door","matt","late"] },
     { id:"panic", edited:"2026-11-25", cat:"Things", title:"Don't Panic",
