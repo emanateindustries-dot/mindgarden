@@ -1041,6 +1041,7 @@ window.GUIDE = {
         `<div class="sec">The Better Source</div>`,
         `Which brings the Guide to the trains, and to the trick behind them.`,
         `Japan's railways are regarded as some of the best in the world. The Tokaido Shinkansen between Tokyo and Osaka had an average delay of 0.7 minutes in 2018. Part of the reason is a habit that looks silly to visitors. Before a train leaves, the staff point along the platform and call out "All clear!" Every important detail is pointed at and named aloud. The railways call it <b>Pointing-and-Calling</b>, or <i>shisa kanko</i>. Brodie calls it point and shoot.`,
+        `Brodie has taught this trick to a great many people, because the <a href="#" data-open="substances">Mindblighters</a> didn't pick a fucking book up.`,
         `As the story goes, it started with a steam train driver named Yasoichi Hori, who was worried his eyesight was failing and that he'd miss a signal. So he began pointing at each one and calling it out, and the practice was written into the railway manuals in 1913. It works because it uses your body as well as your head: you point, you say it, you hear it, you see it. James Clear writes in <i>Atomic Habits</i> that it reduces errors by up to 85 percent.`,
         `<i>Platform clear. <b>Check.</b></i>`,
         `<div class="sec">How Brodie Keeps It Running</div>`,
