@@ -4581,7 +4581,7 @@ window.GUIDE = {
       text:[
         `<div class="short">Mind Garden has a new thing. The Mind Garden YouTube is Brodie, an acoustic guitar, and nothing plugged in, somewhere quiet. That's the whole channel.</div>`,
         `<div class="sec">The Rule</div>`,
-        `Unplugged. No amp, no pedals, no cables. Just a guitar, a person and whatever the place sounds like around them. And Brodie never speaks in the clips, ever. No intro, no chat, no "smash that like button". He plays, and the video ends.`,
+        `Unplugged. No amp, no pedals, no cables. Just a guitar, a person and whatever the place sounds like around them. Brodie always wears a hunting hat and mirrored archery-style glasses, so you never see his eyes. And he never speaks in the clips, ever. No intro, no chat, no "smash that like button". He plays, and the video ends.`,
         `<div class="sec">The Argument</div>`,
         `The idea is that people in the comments will argue about whether it's been edited. Brodie's position is that it hasn't, because he is just that good. The Guide has no way of checking this, which is exactly the point. The channel will not confirm or deny anything, and the argument is part of the show.`,
         `<div class="sec">Why Unplugged</div>`,
