@@ -949,7 +949,7 @@ window.GUIDE = {
         `<div class="sec">A Note on Reliability</div>`,
         `Mind Garden is so hard to find that even Brodie misses it at times. The Guide regards this as an honest feature rather than a flaw. A guide who occasionally walks straight past the destination is simply the most accurate possible description of the destination.`,
         `<div class="sec">If You're Late</div>`,
-        `Late? Then follow the music in. Mind Garden has a sound, and once it's going, it carries. Music stops at 12:00, after which the day heads down to the Trench. Be warned that following sound through thick bush is a skill, and the bush has opinions about it.`,
+        `Late? Then follow the music in. Mind Garden has a sound, and once it's going, it carries. Music stops at 12:00. After that, nobody knows, including us. Be warned that following sound through thick bush is a skill, and the bush has opinions about it.`,
         `<div class="sec">The Residents</div>`,
         `Mind Garden is beautiful. It is also a wild place, and its residents were not consulted about your itinerary. There is a clear and known danger on the property, and it comes in several forms:`,
         `<ul>
