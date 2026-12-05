@@ -4565,6 +4565,17 @@ window.GUIDE = {
         `<div class="short">Lest the Guide make a joke it will regret: respect to every man who crossed that beach, and to the ones who did not get across it.</div>`
       ],
       see:["panic"] },
+    { id:"easyforyou", cat:"Brodie's Hobbies", title:"Well It's Easy for You to Say",
+      quote:["Fair call. Here is the list."],
+      text:[
+        `<div class="short">The beach entry says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything Mind Garden that is still on the way, not done yet, and being worked on anyway.</div>`,
+        `<div class="sec">Not Done Yet</div>`,
+        `<ul><li>Get the next Mind Garden, Tuesday 22 December 2026, up and running with the Door open from 6am to 6pm.</li><li>Run Mind Garden every quarter and keep it going.</li><li>Build the Mind Garden simulation, with the characters in it.</li><li>Get a proper check-in at the Door, with tickets that scan.</li><li>Find photos for the 89 butterfly entry.</li><li>Keep this Guide growing, one entry at a time.</li></ul>`,
+        `<div class="sec">The Point</div>`,
+        `Nobody on that beach had finished anything either. They had a list as well. They went anyway, and so is this one.`,
+        `<i>Compiled and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`
+      ],
+      see:["lifesabeach"] },
     { id:"bowbible", cat:"Things", title:"Fuck I Accidentally Got Into Bow Hunting and Now I'm a Greenie",
       quote:["A bow makes you part of the land. The shot is the shortest chapter of the day."],
       text:[
