@@ -979,7 +979,7 @@ window.GUIDE = {
       see:["find","gully","kevin","safety","day"] },
     { id:"matt", edited:"2026-12-05", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
       quote:["Ask Matt. He will tell you. Sit down first."],
-      note:`This post is mostly finished, and it won't be edited much longer.`,
+      note:`Perfect is the enemy of done.`,
       text:[
         `The short answer is yes, and the Guide would encourage it. The long answer is that following Matt is a different thing from following <a href="#" data-open="brodie">Brodie</a>, and the person who has tried both will tell you that they feel nothing alike. Brodie leads by the steepest and most indirect route available. Matt arrives where he is going, and you find that you have come along without noticing the walk.`,
         `<div class="sec">The Gardener</div>`,
