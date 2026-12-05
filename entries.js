@@ -4568,7 +4568,7 @@ window.GUIDE = {
     { id:"easyforyou", cat:"Brodie's Hobbies", title:"Well It's Easy for You to Say",
       quote:["Fair call. Here is the list, in public, unfinished."],
       text:[
-        `<div class="short">The beach entry says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything, Mind Garden and otherwise, that is still on the way, not done yet, and being worked on anyway, written down where everyone can see it.</div>`,
+        `<div class="short"><a href="#" data-open="lifesabeach">Life's a Beach</a>, the entry about the Omaha Beach landings in 1944, says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything, Mind Garden and otherwise, that is still on the way, not done yet, and being worked on anyway, written down where everyone can see it.</div>`,
         `<div class="sec">Not Done Yet</div>`,
         `<ul><li>Get the next Mind Garden, Tuesday 22 December 2026, up and running with the Door open from 6am to 6pm.</li><li>Run Mind Garden every quarter and keep it going.</li><li>Build the Mind Garden simulation, with the characters in it.</li><li>Get a proper check-in at the Door, with tickets that scan.</li><li>Find photos for the 89 butterfly entry.</li><li>Put up the first unplugged video on the Mind Garden YouTube.</li><li>Get better at not giving a single fuck, with MN8 Industries first in line.</li><li>Keep this Guide growing, one entry at a time.</li></ul>`,
         `<div class="sec">MN8 Industries</div>`,
