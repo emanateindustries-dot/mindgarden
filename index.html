@@ -120,6 +120,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 .yrrow b{font:700 13px Cinzel,serif;letter-spacing:.06em;align-self:center}
 .yrrow span{white-space:nowrap}
 .yrrow span.nx{font-weight:700;color:var(--red)}
+.yrrow.part span{text-align:center}
 .go{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:20px}
 .go a{display:block;text-align:center;padding:14px 4px;border:1px solid var(--ink);border-radius:12px;font:700 12px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none}
 .go a:active{background:var(--ink);color:#fff}
@@ -311,7 +312,7 @@ function fiveYears(){
   const up=G.dates.filter(d=>d>=n.date&&d<cut); if(!up.length) return '';
   const by={}; up.forEach(d=>(by[d.slice(0,4)]=by[d.slice(0,4)]||[]).push(d));
   const fmt=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',timeZone:'UTC'})};
-  return `<div class="five"><h3>The next ten years</h3>`+Object.keys(by).map(y=>`<div class="yrrow"><b>${y}</b>${by[y].map(d=>`<span class="${d===up[0]?'nx':''}">${fmt(d)}</span>`).join('')}</div>`).join('')+`</div>`;
+  return `<div class="five"><h3>The next ten years</h3>`+Object.keys(by).map((y,i)=>`<div class="yrrow${i==0&&by[y].length<4?' part':''}" style="${i==0&&by[y].length<4?`grid-template-columns:44px repeat(${by[y].length},1fr) 44px`:''}"><b>${y}</b>${by[y].map(d=>`<span class="${d===up[0]?'nx':''}">${fmt(d)}</span>`).join('')}</div>`).join('')+`</div>`;
 }
 
 /* ---------- home ---------- */
