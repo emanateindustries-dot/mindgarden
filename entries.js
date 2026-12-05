@@ -14,7 +14,7 @@
    ===================================================================== */
 
 window.GUIDE = {
-  title: "A Mindgardener's Way to Gardening",
+  title: "A Mindgardener's Way",
   tagline: "Respect your dose.",
   doorOpens: "06:00",
   doorCloses: "18:00",

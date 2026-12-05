@@ -1,4 +1,4 @@
-# A Mindgardener's Way to Gardening
+# A Mindgardener's Way
 
 The guidebook for Mind Garden. Static site, no build step, no dependencies.
 
