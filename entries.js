@@ -1055,7 +1055,8 @@ window.GUIDE = {
         `<div class="sec">The Point</div>`,
         `A thing that is explained by the person who is living it is worth more than a thing that is explained by a book.`,
         `<b>Ask Matt. Not Brodie. Be on time.</b>`,
-        `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`
+        `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`,
+        `There's a story behind the line. Brodie's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Brodie get it. But now you all know. Welcome, brothers.`
       ],
       see:["door","matt","late"] },
     { id:"panic", edited:"2026-12-05", cat:"Things", title:"Maybe We Should Panic",
