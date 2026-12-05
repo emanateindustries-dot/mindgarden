@@ -977,7 +977,7 @@ window.GUIDE = {
         `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Brodie.`
       ],
       see:["find","gully","kevin","safety","day"] },
-    { id:"matt", edited:"2026-11-30", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
+    { id:"matt", edited:"2026-12-05", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
       quote:["Ask Matt. He will tell you. Sit down first."],
       text:[
         `The short answer is yes, and the Guide would encourage it. The long answer is that following Matt is a different thing from following <a href="#" data-open="brodie">Brodie</a>, and the person who has tried both will tell you that they feel nothing alike. Brodie leads by the steepest and most indirect route available. Matt arrives where he is going, and you find that you have come along without noticing the walk.`,
@@ -986,6 +986,7 @@ window.GUIDE = {
         `<div class="sec">The Door</div>`,
         `What you have heard about the Door is also true. Matt owns it. There are only three keys in the world that open the <a href="#" data-open="door">Door</a>, and one of them belongs to Matt, and to Matt alone. Not shared, not lent out, not left under a rock. The Guide does not say who holds the other two, and has never been tempted to.`,
         `There is a quiet point here that is easy to miss. A door that opens at six and closes at six depends on somebody who can open it and close it. In a place that says it runs on trust, somebody had to be trusted with the key, and Matt is the one who was.`,
+        `And Matt did more than hold the key. He hung the Door himself. It came with him to the second Mind Garden, the one where they actually found the place. He had kept that old door for years without ever knowing what to do with it, and it sat waiting for something. Then he trusted Brodie enough to carry the real, physical door out there and hang it that very day, in the spot the two of them had picked together. The Guide thinks that's what trust looks like. It is a door, and it came out of someone's life and into the bush because a friend said yes.`,
         `<div class="sec">The Slice</div>`,
         `Now to the important part. Matt's wife, Sarah, makes the official Mind Garden slice.`,
         `The Guide has examined the slice, in the way the Guide examines most things, which is to say with respect and at some length. It is the best slice in existence for mind gardening. This is not an exaggeration and it is not marketing. The Guide has no particular standing to rank slices, and it ranks this one first anyway, because nothing it has been offered since has changed its mind.`,
