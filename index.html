@@ -116,11 +116,11 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 .door.soon .big{color:var(--red)}
 .five{margin-top:26px}
 .five h3{font:700 11px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin:0 0 6px;text-align:center}
-.yrrow{display:grid;grid-template-columns:44px repeat(4,1fr);gap:4px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
+.yrrow{display:grid;grid-template-columns:56px repeat(4,1fr);gap:4px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
 .yrrow b{font:700 13px Cinzel,serif;letter-spacing:.06em;align-self:center}
 .yrrow span{white-space:nowrap}
 .yrrow span.nx{font-weight:700;color:var(--red)}
-.yrrow.part span{text-align:center}
+.nextmg{text-align:center;font:700 20px/1.2 Inter;color:var(--red);padding:6px 0 12px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 .go{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:20px}
 .go a{display:block;text-align:center;padding:14px 4px;border:1px solid var(--ink);border-radius:12px;font:700 12px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none}
 .go a:active{background:var(--ink);color:#fff}
@@ -312,7 +312,10 @@ function fiveYears(){
   const up=G.dates.filter(d=>d>=n.date&&d<cut); if(!up.length) return '';
   const by={}; up.forEach(d=>(by[d.slice(0,4)]=by[d.slice(0,4)]||[]).push(d));
   const fmt=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',timeZone:'UTC'})};
-  return `<div class="five"><h3>The next ten years</h3>`+Object.keys(by).map((y,i)=>`<div class="yrrow${i==0&&by[y].length<4?' part':''}" style="${i==0&&by[y].length<4?`grid-template-columns:44px repeat(${by[y].length},1fr) 44px`:''}"><b>${y}</b>${by[y].map(d=>`<span class="${d===up[0]?'nx':''}">${fmt(d)}</span>`).join('')}</div>`).join('')+`</div>`;
+  const nxt=up[0], full=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})};
+  const col=d=>({3:0,6:1,9:2,12:3})[+d.slice(5,7)];
+  const rows=Object.keys(by).map(y=>{const ds=by[y].filter(d=>d!==nxt); if(!ds.length) return ''; const cells=['','','','']; ds.forEach(d=>{const c=col(d); if(c!==undefined) cells[c]=fmt(d)}); return `<div class="yrrow"><b>${y}</b>${cells.map(t=>`<span>${t}</span>`).join('')}</div>`}).join('');
+  return `<div class="five"><h3>The next ten years</h3><div class="nextmg">${full(nxt)}</div>${rows}</div>`;
 }
 
 /* ---------- home ---------- */
