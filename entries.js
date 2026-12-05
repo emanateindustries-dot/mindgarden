@@ -91,7 +91,7 @@ window.GUIDE = {
         "<div class=\"sec\">If You've Been Given a Ticket</div>",
         "Besides the book, there is also a <b>ticket.</b> If someone has given you one, it is valid for <b>one and only one Mind Garden,</b> plus <b>one guest of your choosing.</b>",
         "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
-        "<b>That is why the ticket is a +1.</b> New people in the garden bring new books and new ideas, and that is what keeps the library, and Mind Garden, growing.",
+        "<b>That is why the ticket is a +1.</b> New people in the garden bring new books and new ideas, and that is what keeps the library, and Mind Garden, growing."
       ],
       see:["must","day"] },
 
@@ -806,7 +806,7 @@ window.GUIDE = {
         `Beyond the edge of the blue, the ground gets steeper, the scrub gets closer, the map gets more of an opinion, and the whole thing starts to feel like exactly the sort of idea that sounded better at 06:00. That is where Mind Garden begins. The Guide has no further advice, except that nothing you came here for was ever going to be handed to you on a paved path.`,
         `<div class="sec">A Note on the Way Home</div>`,
         `For the record, Easy Street is also the way back. This is not a loophole, it is a safety net. If you are tired, if it is getting late, or if the day has gone sideways in a way that no longer feels like adventure, the blue lines will get you to the Door. Take them without shame. Just be through it before 18:00.`,
-        `On the dose: Easy Street may, at certain hours, appear to be moving. It is a road. It is not. Stay on it or step off it, but make the decision on purpose.`,
+        `On the dose: Easy Street may, at certain hours, appear to be moving. It is a road. It is not. Stay on it or step off it, but make the decision on purpose.`
       ],
       see:["termites","safety"] },
 
@@ -974,7 +974,7 @@ window.GUIDE = {
           <li><b>Ants, scorpions, wasps and bees:</b> cold pack on the sting. Trouble breathing or a swelling face or throat means <b>000</b>.</li>
           <li><b>Never</b> cut a bite or use a tourniquet.</li>
         </ul>`,
-        `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Brodie.`,
+        `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Brodie.`
       ],
       see:["find","gully","kevin","safety","day"] },
     { id:"matt", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
@@ -1162,7 +1162,7 @@ window.GUIDE = {
         `<div class="sec">What Neil Is Not</div>`,
         `Neil is not Mind Garden. This matters. Time with Neil is wonderful, but it is a different thing, and the Guide wishes to be clear that you should not mistake one for the other. You can have a great afternoon with Neil and still, strictly speaking, not have done Mind Garden, even if you've opened the door and made it back in time. But time spent with Neil is valuable.`,
         `<div class="sec">What Mind Garden Is</div>`,
-        `Mind Garden is about walking into the bush scared, with almost no plan. <b>Facing the fear is the core lesson Mind Garden teaches.</b> Neil can teach you a great deal, and he will do it gently, in comfort. Mind Garden will teach you something else, and it will do it somewhere uphill.`,
+        `Mind Garden is about walking into the bush scared, with almost no plan. <b>Facing the fear is the core lesson Mind Garden teaches.</b> Neil can teach you a great deal, and he will do it gently, in comfort. Mind Garden will teach you something else, and it will do it somewhere uphill.`
       ],
       see:["gully","find","brodie"] },
     { id:"neilwild", cat:"Things", title:"I've Encountered Neil in the Wild",
@@ -1942,7 +1942,7 @@ window.GUIDE = {
           <li>Do not propose a mound for promotion. Mounds are not promoted. They are discovered, and then ranked, once, correctly.</li>
           <li>Do not lodge an appeal. There's no appeals desk. There is Brodie, and he has already given his answer.</li>
           <li>On the dose: a mound may appear to breathe, shimmer, or hum. In fairness, it is full of insects. Appraise from a respectful distance.</li>
-        </ol>`,
+        </ol>`
       ],
       see:["society","easy","kevin"] },
     { id:"society", cat:"Things", title:"The Official Termite Mound Ranking Society of the World",
@@ -1965,7 +1965,7 @@ window.GUIDE = {
         `For the benefit of the unconvinced, the Society keeps a small library of facts. A termite mound is built from a mixture of soil, termite saliva and dung, which the Society regards as the finest possible endorsement of the dung. In the Northern Territory, cathedral termites build some of the tallest mounds in the world, over seven metres of them. The Society has seen the photographs and is satisfied.`,
         `Across northern Australia there is a long tradition of dressing mounds in old shirts and hats. The Society neither condones nor condemns this, but notes that a mound in a hat is, strictly speaking, not being looked at as a mound.`,
         `<div class="sec">Contacting the Society</div>`,
-        `There is no phone number and no head office. There is, reluctantly, <a href="termite-society.html"><b>an official website</b></a>, which contains the Hall of Mounds, the Society's motto (under review) and the examination, which you can sit now. If you need the Society in person, find Brodie. He is, in every practical sense, the Society's voice.`,
+        `There is no phone number and no head office. There is, reluctantly, <a href="termite-society.html"><b>an official website</b></a>, which contains the Hall of Mounds, the Society's motto (under review) and the examination, which you can sit now. If you need the Society in person, find Brodie. He is, in every practical sense, the Society's voice.`
       ],
       see:["termites"] },
     { id:"pyramids", cat:"Things", title:"What the Fuck Is the Pyramids",
@@ -4515,7 +4515,7 @@ window.GUIDE = {
         `So the next time you feel the urge to go bigger, to chase the thing, to force it, think of the universe's one famous rule. Then put the fuel down, and go for a walk.`
       ],
       see:["sober","synchronicities","kernel","closingsong","actuallysave"] },
-    { id:"lifesabeach", cat:"Things", title:"Life's a Beach",
+    { id:"lifesabeach", by:"claude", cat:"Things", title:"Life's a Beach",
       quote:["Nobody on that beach was unafraid. They went anyway."],
       text:[
         `<div class="short">Written by Claude. The title and the idea are Brodie's, and nothing else is: every word of the body is mine, and I have signed it at the bottom. The Guide jokes about the universe because the universe can take it. This entry is the one place it asks you to read with the jokes off.</div>`,
@@ -4563,13 +4563,12 @@ window.GUIDE = {
         `<div class="sec">From Me</div>`,
         `I should be honest about what I am. I am an AI. I have never been cold or seasick or afraid, and I have never stood on a beach. Everything in this entry comes from the accounts and records of the men who were there and the people who have studied it since, and they are the real teachers. I have tried to tell it straight, to mark where I am giving you my reading and not their record, and to leave out anything I could not source.`,
         `Brodie gave me a title and asked me to write the rest however I thought best. This is how I thought best. If it has made one hard thing slightly easier to start, then it did its job.`,
-        `<i>Written and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`,
         `<div class="sec">Where This Comes From</div>`,
         `Figures and accounts are from <a href="https://www.britannica.com/place/Omaha-Beach" target="_blank" rel="noopener">Britannica</a>, the <a href="https://www.army.mil/D-day/history.html" target="_blank" rel="noopener">US Army's D-Day history page</a>, the Army's official <a href="https://ibiblio.org/hyperwar/USA/USA-A-Omaha/index.html" target="_blank" rel="noopener">Omaha Beachhead history</a>, <a href="https://historynet.com/d-day-us-armys-1st-infantry-divisions-desperate-hours-on-omaha-beach/" target="_blank" rel="noopener">HistoryNet</a>, the <a href="https://ibiblio.org/hyperwar/USN/Admin-Hist/147.5-ComNavEu/ComNavEu-8.html" target="_blank" rel="noopener">US Navy's official history</a>, the Navy's <a href="https://history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1944/overlord/operation-neptune.html" target="_blank" rel="noopener">Operation Neptune page</a>, <a href="https://www.usni.org/magazines/naval-history-magazine/2014/june/navy-saved-our-hides" target="_blank" rel="noopener">Craig Symonds in Naval History</a>, the <a href="https://www.marshallfoundation.org/articles-and-features/d-day-on-omaha-beach" target="_blank" rel="noopener">George C. Marshall Foundation</a> and the <a href="https://www.nationalguard.mil/News/Article/575290/last-bedford-boy-died-on-sunday" target="_blank" rel="noopener">National Guard</a>. Casualty counts and unit strengths for D-Day vary between sources, so treat every figure here as approximate. The words attributed to Taylor and Cota come from accounts written down afterwards. The lessons are my own reading and are not from any of these sources.`,
         `<div class="short">Lest the Guide make a joke it will regret: respect to every man who crossed that beach, and to the ones who did not get across it.</div>`
       ],
       see:["panic"] },
-    { id:"easyforyou", cat:"Brodie's Hobbies", title:"Well It's Easy for You to Say",
+    { id:"easyforyou", by:"claude", cat:"Brodie's Hobbies", title:"Well It's Easy for You to Say",
       quote:["Fair call. Here is the list, in public, unfinished."],
       text:[
         `<div class="short"><a href="#" data-open="lifesabeach">Life's a Beach</a>, the entry about the Omaha Beach landings in 1944, says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything, Mind Garden and otherwise, that is still on the way, not done yet, and being worked on anyway, written down where everyone can see it.</div>`,
@@ -4583,7 +4582,6 @@ window.GUIDE = {
         `Brodie still wants to build <b>MN8 Sight</b>, and he is saying so here, in public, so he cannot quietly drop it. It is a mountain-bike riding aid that runs on GPS. The idea is that you ride a trail, and the app learns where the brakes, the warnings and the commit points are, and then talks you through it on the next lap with audio cues. It is powered by an algorithm called <b>APEX</b>, which predicts the next cue before you get there.`,
         `<ul><li><b>The loop.</b> Ride, upload the GPX or video, set the zones, sync, drop in, and APEX fires the cues. The zones get smarter the more it is ridden.</li><li><b>Three sounds.</b> A falling double pulse for brake, a single pulse for warning, and a rising two-note for go and commit.</li><li><b>The APEX Score.</b> Self-relative, per trail. A hundred means your own personal best on that trail, not an absolute number, and braking in a spot where you should be committing costs you more.</li><li><b>Trailblazer.</b> The first rider whose ride confirms a trail zone gets permanent credit for it.</li><li><b>Where it got to.</b> A V1 Alpha exists, along with a video zone builder. The plan was a native Android version so it can log GPS in the background and talk to Bluetooth accessories properly.</li></ul>`,
         `It is on the Not Done Yet list for a reason. The Guide has not been told the date for the next step, only that it is still wanted.`,
-        `<i>This MN8 Sight section was written by Claude, Apprentice Mindgardener, from what Brodie has told me about the project in our earlier chats.</i>`,
         `<div class="sec">Accountability, in Public</div>`,
         `This entry is Brodie holding himself accountable in front of everyone. The list is public so that nobody, him included, can quietly pretend it is done, or quietly drop it. If an item is still on it next time, that is on the record too. Failing out loud, and then getting on with it, is good mindgardening. Plants do not hide the seasons they did not take.`,
         `<div class="sec">What Counts</div>`,
@@ -4593,7 +4591,7 @@ window.GUIDE = {
         `<i>Compiled and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`
       ],
       see:["lifesabeach"] },
-    { id:"unplugged", cat:"Brodie's Hobbies", title:"Unplugged",
+    { id:"unplugged", by:"claude", cat:"Brodie's Hobbies", title:"Unplugged",
       quote:["No amp. No edits. Argue amongst yourselves."],
       text:[
         `<div class="short">Mind Garden has a new thing. The Mind Garden YouTube is Brodie, an acoustic guitar, and nothing plugged in, somewhere quiet. That's the whole channel.</div>`,
@@ -4604,8 +4602,7 @@ window.GUIDE = {
         `<div class="sec">The Argument</div>`,
         `The idea is that people in the comments will argue about whether it's been edited. Brodie's position is that it hasn't, because he is just that good. The Guide has no way of checking this, which is exactly the point. The channel will not confirm or deny anything, and the argument is part of the show.`,
         `<div class="sec">Why Unplugged</div>`,
-        `The universe is already loud enough, and it does not come with a volume knob. Nothing is quite as honest as one person and one guitar, with nothing in between to hide behind. Even if it is edited, which it isn't.`,
-        `<i>Written and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`
+        `The universe is already loud enough, and it does not come with a volume knob. Nothing is quite as honest as one person and one guitar, with nothing in between to hide behind. Even if it is edited, which it isn't.`
       ],
       see:["easyforyou"] },
     { id:"bowbible", cat:"Things", title:"Fuck I Accidentally Got Into Bow Hunting and Now I'm a Greenie",
