@@ -109,6 +109,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 .door small{display:block;font:500 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 .door .big{font:900 56px/1.1 Inter;font-variant-numeric:tabular-nums;margin:6px 0 0}
 .door .when{color:var(--mute);font-size:14px}
+.door .when.tmr{font:700 26px/1.2 Inter;font-variant-numeric:tabular-nums;letter-spacing:.04em;margin-top:4px}
 .door.live{background:var(--ink);color:#fff;border-color:var(--ink)}
 .door.live small,.door.live .when{color:#bbb}
 .door.live .big{font-size:44px}
@@ -336,8 +337,14 @@ function tickDoor(force){
   const days=dayDiff(n.date,ev);
   let key,html,cls='door';
   if(days>0){
-    key='w'+days;
-    html=`<small>The Door opens in</small><div class="big">${days} day${days>1?'s':''}</div><div class="when">${longDate(ev)} · ${G.doorOpens}</div>`;
+    const rem=days*86400+OPEN-n.secs, dd=Math.floor(rem/86400);
+    if(dd>=1){
+      key='w'+dd;
+      html=`<small>The Door opens in</small><div class="big">${dd} day${dd>1?'s':''}</div><div class="when tmr" id="dclk">${hms(rem%86400)}</div>`;
+    } else {
+      key='w0';
+      html=`<small>The Door opens in</small><div class="big" id="dbig">${hms(rem)}</div>`;
+    }
   } else if(n.secs<OPEN){
     key='p'; html=`<small>Door opens in</small><div class="big" id="clk"></div><div class="when">Today · ${G.doorOpens}</div>`;
   } else if(n.secs<CLOSE){
@@ -347,6 +354,7 @@ function tickDoor(force){
     key='c'; cls+=' live'; html=`<small>The Door is shut</small><div class="when" style="font-size:16px;margin-top:8px">Until next time.</div>`;
   }
   if(force||key!==lastKey){box.className=cls;box.innerHTML=html;lastKey=key}
+  if(days>0){const rem=days*86400+OPEN-n.secs, a=$('#dclk'), b=$('#dbig'); if(a) a.textContent=hms(rem%86400); if(b) b.textContent=hms(rem)}
   const c=$('#clk'); if(c){const t=n.secs<OPEN?OPEN-n.secs:CLOSE-n.secs;c.textContent=hms(t);
     box.classList.toggle('soon',n.secs>=OPEN&&CLOSE-n.secs<3600)}
 }
