@@ -1019,7 +1019,7 @@ window.GUIDE = {
         `The Gduie has awayls thhugot the bset bit of any book is the prat taht is not wtrtein dwon. Mnid Gedran was nveer abuot reidang. It is aobut bneig trhee. You are gonig to be fnie.`
       ],
       see:["beginners","rules","legal"] },
-    { id:"schedule", edited:"2026-11-16", cat:"Things", title:"Why Keeping to a Schedule Is Important",
+    { id:"schedule", edited:"2026-12-05", cat:"Things", title:"Why Keeping to a Schedule Is Important",
       quote:["Do not ask Brodie. Not once. He is busy keeping to it."],
       text:[
         `The Guide has been asked to explain why keeping to a schedule is important, and it has decided, after some thought, that it is not the right party to do it. This is rare. The Guide will happily explain the Pyramids, the Kernel and what a goblin is thought to be. But on this one subject it has found a better source, and a Guide that points you to a better source is a Guide that has done its job.`,
@@ -1030,8 +1030,9 @@ window.GUIDE = {
         `Matt is the best person in the known universe to explain it, and the Guide would like the reasons on the record. He owns the Door. He holds one of the only three keys that open it, and it is his alone. He is the person on whom the whole idea of a schedule depends, because a door that opens and shuts on time needs a person who opens it and shuts it on time. The Guide has found that people explain best the things that they are personally responsible for, and he is more personally responsible for this than anyone.`,
         `He is also a gardener, and a gardener understands better than most that the day does not wait. A garden does not care what time you meant to arrive. You can find him and sit down with him, and when you have got to know him a little, ask. The answer will be better than anything the Guide could write, and it will come with a piece of <a href="#" data-open="matt">slice</a> if you ask in the right order.`,
         `<div class="sec">Who Not to Ask</div>`,
-        `<b>Do not ask Brodie.</b> Not at the Door, not on the trail, not at the Trench, and not once. The Guide wishes to be clear that this is not a matter of him being unwilling. Brodie is busy keeping to the schedule. He is the person on whom the schedule is currently being kept. He is, at this exact moment, in the middle of doing the very thing you would be asking him to explain, and the Guide does not believe that interrupting a man in the act of keeping to the clock will end well for either the clock or the man.`,
-        `If you do ask him, you will find that he is delighted to talk about it, which is the problem. He will talk about it, you will both lose track of the time, and the schedule will have been broken by a conversation about the importance of the schedule. The Guide has seen this happen. It was not pretty, and it was not on time.`,
+        `<b>Do not ask Brodie.</b> Not at the Door, not on the trail, and not once. It isn't that he's unwilling. He's busy keeping to the schedule, and he is the person the schedule is being kept on. He is in the middle of the very thing you'd be asking him to explain.`,
+        `If you do ask, he'll be delighted to talk about it, which is the problem. You'll both lose track of the time, and the schedule will have been broken by a conversation about the importance of the schedule. The Guide has seen it happen. It wasn't on time.`,
+        `Here's why he's like this. <b>Time is the only resource that can't be bought.</b> Money comes back, and so do tools and plans. An hour spent is gone for good, and life is going to kill you anyway. So the clock gets kept, and nobody gets asked.`,
         `<div class="sec">The Point</div>`,
         `The Guide thinks there is something right about this arrangement. A thing that is explained by the person who is living it is worth more than a thing that is explained by a book. So come in at six. Find Matt. Sit down. Ask.`,
         `<div class="short">Ask Matt. Not Brodie. Be on time.</div>`
