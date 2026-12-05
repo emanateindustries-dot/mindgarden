@@ -226,6 +226,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 .share{margin-top:24px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .share button{border:1px solid var(--ink);background:none;border-radius:99px;padding:8px 14px;font:500 13px Inter;color:var(--ink)}
 .share .sh-msg{font-size:12px;color:var(--mute)}
+.credit details.authnote{margin-top:6px}.credit details.authnote summary{cursor:pointer;opacity:.7}.credit details.authnote p{margin:6px 0 0;font-size:12px;line-height:1.5}
 .credit{margin-top:18px;font-size:11px;line-height:1.5;color:var(--mute);opacity:.85}
 .share input{flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:13px Inter;background:none;color:var(--ink)}
 .empty{color:var(--mute);font-style:italic}
@@ -401,7 +402,7 @@ function openEntry(id){
   (e.see||[]).filter(s=>E[s]).forEach(s=>chips.push(`<button data-open="${s}">${E[s].title}</button>`));
   if(chips.length) h+=`<div class="chips">${chips.join('')}</div>`;
   if(e.cat==='Things'||e.cat==="Brodie's Hobbies"||e.cat==='Access Denied') h+=`<div class="share"><button data-share="${e.id}">Copy link to share</button><span class="sh-msg" role="status"></span></div>`;
-  h+=`<div class="credit">${e.by==='claude'?'Written by Claude, Apprentice Mindgardener (an AI made by Anthropic). Title and idea: Brodie Richardson.':'Made by Brodie, with Claude, an AI made by Anthropic.'}${e.edited?' Last edited '+new Date(e.edited+'T00:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'})+'.':''}</div>`;
+  h+=`<div class="credit">${e.by==='claude'?'Written by Claude, Apprentice Mindgardener (an AI made by Anthropic). Title and idea: Brodie Richardson.':'Made by Brodie, with Claude, an AI made by Anthropic.'}${e.edited?' Last edited '+new Date(e.edited+'T00:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'})+'.':''}${e.note?`<details class="authnote"><summary>Author's note</summary><p>${e.note}</p></details>`:''}</div>`;
   $('#sheet').innerHTML=h; $('#sheet').classList.toggle('nobar',e.id==='secret'); $('#sheet').scrollTop=0; (function(){const sh=$('#sheet');sh.onscroll=null;if(e.id!=='secret')return;sh.onscroll=()=>{const L=sh.querySelector('.loop');if(!L)return;const H=L.offsetHeight,st=L.offsetTop;if(sh.scrollTop>st+2*H)sh.scrollTop-=H}})(); [...$('#sheet').children].forEach((c,i)=>c.style.animationDelay=(i*70)+'ms');
   initBooks(); rqInit();
   $('#sheet').classList.add('on'); $('#back').classList.add('on'); try{$('main').inert=true;$('#nav').inert=true}catch(e){}
