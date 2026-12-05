@@ -1053,8 +1053,8 @@ window.GUIDE = {
         `It feels silly for about ten seconds. Then it feels like a habit, and you've stopped making the mistake you used to make on autopilot. The trains don't run on time because the drivers are in a hurry. They run on time because a hundred small things get checked, out loud, every single time, and nobody leaves it to luck. That is the whole idea behind the Mind Garden clock. The reference is <i>Atomic Habits</i> by James Clear (2018), where it appears as Pointing-and-Calling.`,
         `<i>Gate. Water. Watch. Buddy. <b>Check, check, check, check.</b></i>`,
         `<div class="sec">The Point</div>`,
-        `A thing that is explained by the person who is living it is worth more than a thing that is explained by a book. So come in at six. Find Matt. Sit down. Ask.`,
-        `<div class="short">Ask Matt. Not Brodie. Be on time.</div>`,
+        `A thing that is explained by the person who is living it is worth more than a thing that is explained by a book.`,
+        `<b>Ask Matt. Not Brodie. Be on time.</b>`,
         `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`
       ],
       see:["door","matt","late"] },
