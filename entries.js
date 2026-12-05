@@ -4570,7 +4570,7 @@ window.GUIDE = {
       text:[
         `<div class="short"><a href="#" data-open="lifesabeach">Life's a Beach</a>, the entry about the Omaha Beach landings in 1944, says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything, Mind Garden and otherwise, that is still on the way, not done yet, and being worked on anyway, written down where everyone can see it.</div>`,
         `<div class="sec">Not Done Yet</div>`,
-        `<ul><li>Mind Garden. Until I fucking die.</li><li>Build the Mind Garden simulation, with the characters in it, all written off the people and stories Brodie weaves through the ever-evolving Guide, like <a href="#" data-open="arachnid">The Arachnid Gatekeeper of Knowledge</a>.</li><li>Put up the first unplugged video on the Mind Garden YouTube.</li><li>Get better at not giving a single fuck, with MN8 Industries first in line.</li><li>Keep this Guide growing, one entry at a time.</li></ul>`,
+        `<ul><li>Mind Garden. Until I fucking die.</li><li>Build the Mind Garden simulation, with the characters in it, all written off the people and stories Brodie weaves through the ever-evolving Guide, like <a href="#" data-open="arachnid">The Arachnid Gatekeeper of Knowledge</a>.</li><li>Build the Mind Garden YouTube channel: an Unplugged section with Brodie playing live, and live ASMR videos of all the insane parts of the property he has found.</li><li>Get better at not giving a single fuck, with MN8 Industries first in line.</li><li>Keep this Guide growing, one entry at a time.</li></ul>`,
         `<div class="sec">MN8 Industries</div>`,
         `Brodie's mountain-bike apparel brand, MN8 Industries, out of Bairnsdale, started in 2023. He has been at it for years, and its only focus was to do one thing, and that was to hold myself accountable in public and fail. The whole thing was for me to test myself and see how good my art actually was, and learn a bunch, including some Chinese, which thanks to my FND I now can't speak properly. And he says it is great.`,
         `The thing he says he needs to get better at is not giving a single fuck anymore. In his own words, that means leaning on <i>the strings of the universe</i>. That is a Brodie quote, and the Guide is leaving it exactly as he said it.`,
@@ -4590,6 +4590,8 @@ window.GUIDE = {
         `<div class="short">Mind Garden has a new thing. The Mind Garden YouTube is Brodie, an acoustic guitar, and nothing plugged in, somewhere quiet. That's the whole channel.</div>`,
         `<div class="sec">The Rule</div>`,
         `Unplugged. No amp, no pedals, no cables. Just a guitar, a person and whatever the place sounds like around them. Brodie always wears a hunting hat and mirrored archery-style glasses, so you never see his eyes. And he never speaks in the clips, ever. No intro, no chat, no "smash that like button". He plays, and the video ends.`,
+        `<div class="sec">The Other Half</div>`,
+        `The channel also gets live ASMR videos of the insane parts of the property Brodie has found. Same rules of the house: the place does the talking.`,
         `<div class="sec">The Argument</div>`,
         `The idea is that people in the comments will argue about whether it's been edited. Brodie's position is that it hasn't, because he is just that good. The Guide has no way of checking this, which is exactly the point. The channel will not confirm or deny anything, and the argument is part of the show.`,
         `<div class="sec">Why Unplugged</div>`,
