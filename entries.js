@@ -25,7 +25,7 @@ window.GUIDE = {
   entries: [
 
     /* ================= RULES & HOW IT WORKS ================= */
-    { id:"restrictedkey", cat:"Keys", title:"How Do I Get a Key to the Restricted Section of Mind Gardening?",
+    { id:"restrictedkey", edited:"2026-11-28", cat:"Keys", title:"How Do I Get a Key to the Restricted Section of Mind Gardening?",
       quote:["Some doors in the Guide are locked. That is deliberate."],
       text:[
 `At the bottom of the Guide there is a section called <b>Access Denied</b>. Its entries open only with a password. The Guide will not tell you the passwords, will not hint at them, and will not be talked round. This entry is as close as it gets to an answer.`,
@@ -38,7 +38,7 @@ window.GUIDE = {
 `<div class="sec">What the Guide will say about it</div>`,
 `Not much more. The restricted section is not a prize for being clever. It is for people who turned up, paid attention, and stayed curious. Those people usually get in eventually, which is the point.`
       ], see:[] },
-    { id:"first", cat:"Rules", title:"Read This First",
+    { id:"first", edited:"2026-11-28", cat:"Rules", title:"Read This First",
       text:[
         "Mind Garden is a 06:00 to 18:00 day out on a 110 acre bush block, and only Brodie knows where Mind Garden is. He starts at 6, and you are welcome to follow him in.",
         "Mind Garden is an <b>all-weather event</b>. Rain, wind or shine, the Door opens. Pack and dress for whatever the day throws at you.",
@@ -56,7 +56,7 @@ window.GUIDE = {
       ],
       see:["rules","day","find","sober","substances","safety"] },
 
-    { id:"howmany", cat:"Rules", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket? actually scratch that reverse wait what im confused what the fuck is a Mindgarden and does it need N-(phosphonomethyl)glycine?",
+    { id:"howmany", edited:"2026-11-30", cat:"Rules", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket? actually scratch that reverse wait what im confused what the fuck is a Mindgarden and does it need N-(phosphonomethyl)glycine?",
       quote:["Twenty-five of you, and one very deserving artist."],
       text:[
         `<div class="short">The event is capped at <b>25 people.</b> The <b>26th place belongs to the artist we funded for his or her day off.</b> Everyone else is a friend of Mind Garden.</div>`,
@@ -79,7 +79,7 @@ window.GUIDE = {
       ],
       see:["ticket","rules"] },
 
-    { id:"ticket", cat:"Rules", title:"Your Ticket In",
+    { id:"ticket", edited:"2026-12-05", cat:"Rules", title:"Your Ticket In",
       text:[
         "Your ticket is a <b>book</b> that has impacted you or made you grow. Fiction or non-fiction, it doesn't matter. It's donated to the Mind Garden library for others to take home and read. <b>You don't get it back.</b> It's your ticket in.",
         "<div class=\"sec\">Sign It</div>",
@@ -95,7 +95,7 @@ window.GUIDE = {
       ],
       see:["must","day"] },
 
-    { id:"rules", cat:"Rules", title:"The Rules",
+    { id:"rules", edited:"2026-11-30", cat:"Rules", title:"The Rules",
       text:[
         "<b>1.</b> Be at the Mind Garden Door at <b>06:00</b>. If you're late, that's okay. Follow your map into Mind Garden. It's close to the public toilet. But don't forget to go through the Door at the top of the map.",
         "<b>2.</b> Every guest gets a map. Check this app for the <a href=\"#map\" data-tab=\"map\">map</a>. Pay close attention to it. It will help you navigate the block and, hopefully, find Mind Garden.",
@@ -109,7 +109,7 @@ window.GUIDE = {
       ],
       see:["day","losers","leave","substances","children","kevin"] },
 
-    { id:"day", cat:"Rules", title:"The Day, Start to Finish",
+    { id:"day", edited:"2026-11-30", cat:"Rules", title:"The Day, Start to Finish",
       text:[
         `<ol>
           <li><b>06:00.</b> Everyone at the Door at the top. <b>The Mind Garden door is unlocked and the exit is left open.</b></li>
@@ -134,7 +134,7 @@ window.GUIDE = {
       ],
       see:["find","gully","trench","losers","door","neil","easy","leave","listeningroom"] },
 
-    { id:"find", cat:"Rules", title:"How to Find Mind Garden",
+    { id:"find", edited:"2026-11-13", cat:"Rules", title:"How to Find Mind Garden",
       quote:["You will know when you find Mind Garden. It's hard to find, but once you find it, you'll know."],
       text:[
         "There's no path into Mind Garden. It's an open-world sandbox type deal.",
@@ -144,7 +144,7 @@ window.GUIDE = {
       ],
       see:["gully","day","must"] },
 
-    { id:"must", cat:"Rules", title:"The Must-Have List",
+    { id:"must", edited:"2026-11-30", cat:"Rules", title:"The Must-Have List",
       text:[
         "Pack everything you need and leave no trace. Brodie has done this enough times to know what you need. Don't be afraid to pack extra, but it may weigh you down.",
         `<ul>
@@ -163,7 +163,7 @@ window.GUIDE = {
       ],
       see:["ticket","leave","kevin","trench"] },
 
-    { id:"buying", cat:"Rules", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
+    { id:"buying", edited:"2026-12-01", cat:"Rules", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
       quote:["You didn't pack it, dumbass."],
       text:[
         `<div class="short">If you didn't pack it, the only way to buy it is with <b>Neil's Bigcoin.</b></div>`,
@@ -187,7 +187,7 @@ window.GUIDE = {
       see:["neilbigcoin","bigcoinapp","must","leave"] },
 
 
-    { id:"leave", cat:"Rules", title:"Leave No Trace and Camping",
+    { id:"leave", edited:"2026-11-30", cat:"Rules", title:"Leave No Trace and Camping",
       quote:["If you litter you are instantly disqualified."],
       text:[
         `<div class="sec">Leave No Trace</div>`,
@@ -215,7 +215,7 @@ window.GUIDE = {
       ],
       see:["trench","must","recovery","day"] },
 
-    { id:"substances", cat:"Rules", title:"Drugs: What's Banned",
+    { id:"substances", edited:"2026-12-01", cat:"Rules", title:"Drugs: What's Banned",
       text:[
         `<div class="sec">This Is Not the Place for a Mega Dose</div>`,
         "Mind Garden is not the time or the place to take a mega dose of anything and disappear on a solely internal journey. It is a game of the ultimate self control. It is about respecting your body, respecting your resources, and respecting everyone else out there doing the same.",
@@ -244,7 +244,7 @@ window.GUIDE = {
       ],
       see:["safety","rules","children","neil","kernel"] },
 
-    { id:"safety", cat:"Rules", title:"The Boring Bit",
+    { id:"safety", edited:"2026-11-25", cat:"Rules", title:"The Boring Bit",
       text:[
         "Stick with your buddy. Someone sober knows the plan and the 18:00 deadline, and nobody drives.",
         "Water is a big deal on a long climb, but sip rather than skol: drinking far too much is a real risk on MDMA too. Anything that dissociates (ketamine) makes steep bush a lot less forgiving, so stay close to your buddy.",
@@ -254,7 +254,7 @@ window.GUIDE = {
         "Emergency: <b>000</b>. Poisons Information Centre: <b>13 11 26</b>."
       ],
       see:["easy","kevin","substances"] },
-    { id:"legal", cat:"Rules", title:"I've Entered Mind Garden. Is Any of This Legal?",
+    { id:"legal", edited:"2026-11-30", cat:"Rules", title:"I've Entered Mind Garden. Is Any of This Legal?",
       quote:["Mostly."],
       text:[
         `The Guide gets asked this a lot, usually in a gully, usually by someone who has just noticed the absence of a signature. The short answer is <b>mostly</b>. The long answer is below. It is a document of social expectations and legal terms, and by passing through the Door, or the gate that leads to it, you have agreed to all of it. You were not asked to sign. That was the point of the Door.`,
@@ -339,7 +339,7 @@ window.GUIDE = {
       ],
       see:["rules","substances","children","safety","kevin","neil","beginners"] },
 
-    { id:"children", cat:"Rules", title:"Bringing Children (and Dogs)",
+    { id:"children", edited:"2026-11-30", cat:"Rules", title:"Bringing Children (and Dogs)",
       quote:["Sober. Present. Yours."],
       text:[
         `Children are welcome in the lower part of the block. The Guide would like this to be clear: <b>if you bring children, you and solely you are responsible for them.</b> Not the group, not Brodie, not the nearest adult who looks capable. You.`,
@@ -360,7 +360,7 @@ window.GUIDE = {
       ],
       see:["trench","easy","recovery","substances"] },
 
-    { id:"losers", cat:"Rules", title:"The Door of Losers",
+    { id:"losers", edited:"2026-11-13", cat:"Rules", title:"The Door of Losers",
       text:[
         `There is no winning Mind Garden. There is only losing it, and the Guide would like to be honest that losing is the only part of the whole experience with an actual procedure.`,
         `<div class="sec">How You Lose</div>`,
@@ -377,7 +377,7 @@ window.GUIDE = {
       see:["door","day","rules"] },
 
     /* ================= PLACES ================= */
-    { id:"door", cat:"Places", title:"The Door", pin:"door", pins:[[53.8,91.6]],
+    { id:"door", edited:"2026-11-13", cat:"Places", title:"The Door", pin:"door", pins:[[53.8,91.6]],
       quote:["Mind Garden. Door."],
       text:[
         `Most doors are there to keep things out. This one exists to let you in, which makes it, in the opinion of the Guide, either the most generous door in the galaxy or the most suspicious. Possibly both. It is an ornate door, with multiple locks and a collection of old trinkets, and it stands at the top of the property, where the day begins.`,
@@ -398,7 +398,7 @@ window.GUIDE = {
       ],
       see:["rules","losers","brodie","day","gully"] },
 
-    { id:"gully", cat:"Places", title:"Mind Garden", pin:"gully", pins:[[40.3,80.0]],
+    { id:"gully", edited:"2026-12-01", cat:"Places", title:"Mind Garden", pin:"gully", pins:[[40.3,80.0]],
       quote:["The hardest bloody place to find on the property."],
       text:[
         `Mind Garden is the hardest bloody place to find on the entire property. The only clue Brodie will give you is that it is close to a public toilet. That is all. The Guide has read the clue many times and is no closer, which is sort of the point.`,
@@ -418,7 +418,7 @@ window.GUIDE = {
       ],
       see:["find","day","door","trench"] },
 
-    { id:"schwechten", cat:"Places", title:"G. Schwechten Ridge", pins:[[45.8,50.5]],
+    { id:"schwechten", edited:"2026-12-01", cat:"Places", title:"G. Schwechten Ridge", pins:[[45.8,50.5]],
       quote:["Worth a visit."],
       text:[
         `G. Schwechten Ridge is a ridge. It is a perfectly good ridge, with a view, and some trees, and a gradient. It is also, the Guide is obliged to report, the site of the most spectacular thing that did not happen at Mind Garden.`,
@@ -532,7 +532,7 @@ window.GUIDE = {
       ],
       see:["neil","gully","leave"] },
 
-    { id:"listeningroom", cat:"Places", title:"Please Don't Drive the Bus Into My Asshole", pins:[[41.4,81.2]],
+    { id:"listeningroom", edited:"2026-11-30", cat:"Places", title:"Please Don't Drive the Bus Into My Asshole", pins:[[41.4,81.2]],
       quote:["It takes two people to drive it. Please keep it away from the neighbours."],
       text:[
         `<div class="short">This is the Guide's plan for the listening room, and it is <b>no longer private: we are doing it.</b> It is an <b>old bus</b> built for <b>two to five people</b> to hear music at the best sound quality it can give. The bus, the budget and the mechanical side are all handled. This page covers the <b>story</b> of the bus first, and then the <b>sound</b> and the <b>batteries</b>.</div>`,
@@ -729,7 +729,7 @@ window.GUIDE = {
         `<div class="short">The battery and solar numbers use guessed averages. Measure a real session with a power meter and plug the results into the formulas.</div>`
       ],
       see:[] },
-    { id:"recovery", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
+    { id:"recovery", edited:"2026-11-13", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
       quote:["If you knock anything over here, not to worry just stack them back up again."],
       text:[
         `Recovery Lane is a short stretch of track that looks, at first glance, like somebody has been very busy and then gone away. This is accurate. It is a living, breathing art installation, and it has been built entirely by hand, one small contribution at a time, by people who happened to be walking past.`,
@@ -745,7 +745,7 @@ window.GUIDE = {
       ],
       see:["trench","leave"] },
 
-    { id:"trench", cat:"Places", title:"The Bend", pins:[[53.9,7.2],[53.6,5.0],[50.7,7.2]],
+    { id:"trench", edited:"2026-11-30", cat:"Places", title:"The Bend", pins:[[53.9,7.2],[53.6,5.0],[50.7,7.2]],
       text:[
         `Where the day finishes: the Trench, the Bend, Jonah's Pool and WWA, all in one place.`,
         `<div class="sec">A Dance Floor, Built by a River</div>`,
@@ -788,7 +788,7 @@ window.GUIDE = {
       ],
       see:["leave","recovery","children","must"] },
 
-    { id:"easy", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
+    { id:"easy", edited:"2026-12-05", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
       quote:[
         "All roads and made walking trails with machine are called easy street.",
         "Easy way off easy street, also the #9 best termite mound is here.",
@@ -810,7 +810,7 @@ window.GUIDE = {
       ],
       see:["termites","safety"] },
 
-    { id:"fringes", cat:"Places", title:"The Fringes", pins:[[45.1,58.5],[44.0,61.9],[42.2,67.7],[44.4,66.8]],
+    { id:"fringes", edited:"2026-11-30", cat:"Places", title:"The Fringes", pins:[[45.1,58.5],[44.0,61.9],[42.2,67.7],[44.4,66.8]],
       quote:["The edge of the crowd is where the room is."],
       text:[
         `The pink zone on the map, in among the yellow ones.`,
@@ -856,7 +856,7 @@ window.GUIDE = {
       see:["schwechten","leave","losers"] },
 
     /* ================= THINGS ================= */
-    { id:"imitation", cat:"Things", title:"Imitation: The Track of 2026",
+    { id:"imitation", edited:"2026-11-23", cat:"Things", title:"Imitation: The Track of 2026",
       quote:["Some tracks you listen to. Some tracks you get taken apart by."],
       text:[
         `<div class="short">The Guide has listened to the year so far, weighed it up, and named its pick. It is called <b>Imitation</b>, it is by <b>LATENT SPACE</b>, and it is a weapon.</div>`,
@@ -891,7 +891,7 @@ window.GUIDE = {
         `<div class="short">Play it once on speakers, once on headphones, and once somewhere out on the block with nothing around you. Then tell the Guide it is wrong.</div>`
       ],
       see:[] },
-    { id:"timelines", cat:"Things", title:"Timelines: The Album of 2026",
+    { id:"timelines", edited:"2026-11-28", cat:"Things", title:"Timelines: The Album of 2026",
       quote:["Every track is a reflection of the next."],
       text:[
         `<div class="short">The Guide's album of 2026 is <b>Timelines</b>, an EP by <b>truth.</b> The Guide knows an EP is a short album, and has decided this one is long enough to count.</div>`,
@@ -909,7 +909,7 @@ window.GUIDE = {
         `<div class="short">Press play on track one. Do not skip.</div>`
       ],
       see:["imitation","musictaste","rubenqubit"] },
-    { id:"mikedawes", cat:"Things", title:"Mike Dawes: The Guitarist of 2026",
+    { id:"mikedawes", edited:"2026-11-29", cat:"Things", title:"Mike Dawes: The Guitarist of 2026",
       quote:["One guitar. Three or four players' worth of parts."],
       text:[
         `<div class="short">The Guide's guitarist of 2026 is <b>Mike Dawes</b>. It is the only record the Guide states that Brodie owns, and Brodie has no way to play it.</div>`,
@@ -940,7 +940,7 @@ window.GUIDE = {
         `<div class="short">One guitar. Play it as if it were a whole band. Tommy first.</div>`
       ],
       see:["timelines","imitation","listeningroom"] },
-    { id:"brodie", cat:"Things", title:"Following Brodie",
+    { id:"brodie", edited:"2026-12-05", cat:"Things", title:"Following Brodie",
       quote:["Brodie will start at the door at 6 am. People are welcome to follow me into Mind Garden, but Mind Garden is so hard to find even Brodie misses it at times."],
       text:[
         `Every expedition needs a leader. Every leader needs a plan. Brodie has the first, and takes a relaxed and deeply personal view of the second.`,
@@ -977,7 +977,7 @@ window.GUIDE = {
         `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Brodie.`
       ],
       see:["find","gully","kevin","safety","day"] },
-    { id:"matt", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
+    { id:"matt", edited:"2026-11-30", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
       quote:["Ask Matt. He will tell you. Sit down first."],
       text:[
         `The short answer is yes, and the Guide would encourage it. The long answer is that following Matt is a different thing from following <a href="#" data-open="brodie">Brodie</a>, and the person who has tried both will tell you that they feel nothing alike. Brodie leads by the steepest and most indirect route available. Matt arrives where he is going, and you find that you have come along without noticing the walk.`,
@@ -998,7 +998,7 @@ window.GUIDE = {
         `<div class="short">The key is Matt's. The slice is Sarah's. The recipe is nobody's.</div>`
       ],
       see:["door","schwechten","trench","brodie","rock"] },
-    { id:"dyslexia", cat:"Things", title:"Hlp, I'm Dslxc nd Cn't Rd. Cn I Stll Entr Wthot a Bk?",
+    { id:"dyslexia", edited:"2026-11-25", cat:"Things", title:"Hlp, I'm Dslxc nd Cn't Rd. Cn I Stll Entr Wthot a Bk?",
       quote:["Ask a mtae. Cmoe in anawyy."],
       text:[
         `Yes. You can sltil eentr Mnid Gderan. Ndooby has eevr been ternud aawy at the Door for not bineg albe to raed, and nbdooy eevr wlil be. The Giude is a book, not a tkiect.`,
@@ -1015,7 +1015,7 @@ window.GUIDE = {
         `The Gduie has awayls thhugot the bset bit of any book is the prat taht is not wtrtein dwon. Mnid Gedran was nveer abuot reidang. It is aobut bneig trhee. You are gonig to be fnie.`
       ],
       see:["beginners","rules","legal"] },
-    { id:"schedule", cat:"Things", title:"Why Keeping to a Schedule Is Important",
+    { id:"schedule", edited:"2026-11-16", cat:"Things", title:"Why Keeping to a Schedule Is Important",
       quote:["Do not ask Brodie. Not once. He is busy keeping to it."],
       text:[
         `The Guide has been asked to explain why keeping to a schedule is important, and it has decided, after some thought, that it is not the right party to do it. This is rare. The Guide will happily explain the Pyramids, the Kernel and what a goblin is thought to be. But on this one subject it has found a better source, and a Guide that points you to a better source is a Guide that has done its job.`,
@@ -1033,7 +1033,7 @@ window.GUIDE = {
         `<div class="short">Ask Matt. Not Brodie. Be on time.</div>`
       ],
       see:["door","matt","late"] },
-    { id:"panic", cat:"Things", title:"Don't Panic",
+    { id:"panic", edited:"2026-11-25", cat:"Things", title:"Don't Panic",
       quote:["Not on the cover. Somewhere more useful."],
       text:[
         `The Guide does <b>not</b> have the words DON'T PANIC inscribed on its cover, unlike certain other books that claim to be the guide to the universe. The Guide has no cover to speak of. It has you. It is the most useful piece of advice in the entire Guide, and it is also the one most often forgotten at exactly the moment it is needed, so the Guide would like it inscribed on you instead.`,
@@ -1055,7 +1055,7 @@ window.GUIDE = {
         `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>DON'T PANIC.</b>`
       ],
       see:["safety","kevin","day","find"] },
-    { id:"love", cat:"Things", title:"Love",
+    { id:"love", edited:"2026-11-25", cat:"Things", title:"Love",
       quote:["Mostly harmless. Occasionally load-bearing."],
       text:[
         `Love is the single most written-about subject in the known universe, and the Guide has read most of it. It can report that almost all of it is wrong, and that the remainder is correct only in the way that a map of a river is correct: accurate at the time, and not a lot of use once you are in the water.`,
@@ -1074,7 +1074,7 @@ window.GUIDE = {
         `<div class="short"><b>Safety note:</b> Love can cause sudden crying in the Trench. This is normal. Do not wake anyone.</div>`
       ],
       see:["trench","children","schwechten","neil"] },
-    { id:"fortytwo", cat:"Things", title:"42",
+    { id:"fortytwo", edited:"2026-11-25", cat:"Things", title:"42",
       quote:["The answer is 42. This is not up for debate. The question, on the other hand, is."],
       text:[
         `Somebody will ask you what the answer is. They always do. They will ask it at the Door, in the Trench, or just after Kevin, and they will ask it as if you had it on you. You do. It is 42.`,
@@ -1091,7 +1091,7 @@ window.GUIDE = {
         `<p style="font-size:22px;letter-spacing:.3em;margin-top:18px">&ldquo;Well, it's&hellip;</p>`
       ],
       see:["neil","brodie","trench"] },
-    { id:"butterfly89", cat:"Things", title:"The Number 89 Butterfly",
+    { id:"butterfly89", edited:"2026-12-05", cat:"Things", title:"The Number 89 Butterfly",
       quote:["Nobody told the butterfly. It has been wearing a number for millions of years."],
       text:[
         `<div class="short">Somewhere in the forests of Central and South America there is a butterfly with a number printed on its back. Not a pattern. A number. The Guide would like it noted that this is more than most of us have managed.</div>`,
@@ -1117,7 +1117,7 @@ window.GUIDE = {
         `<div class="short">Somewhere in the Americas a butterfly is sitting on a leaf with 89 on its back and no idea. This is as close as the Guide can get to a religion.</div>`
       ],
       see:["fortytwo","rubenqubit","synchronicities"] },
-    { id:"kevin", cat:"Things", title:"What to Do If You Find Yourself Running Into Kevin", pins:[[43.3,33.6],[43.4,52.8]],
+    { id:"kevin", edited:"2026-11-25", cat:"Things", title:"What to Do If You Find Yourself Running Into Kevin", pins:[[43.3,33.6],[43.4,52.8]],
       quote:["Kevin sighted."],
       text:[
         `<b>Kevin</b> is a red-bellied black snake: glossy black on top, a flash of red down the sides and belly, and a general air of having somewhere better to be. He lives near the Mind Garden gully, has done so for far longer than any of us have been coming here, and holds no opinion whatsoever about your plans for the day. The Guide has found no record of Kevin ever paying rent. This has never come up.`,
@@ -1151,7 +1151,7 @@ window.GUIDE = {
         `<i>Kevin has been sighted at two spots on the map. Kevin does not read maps and moves about, so treat the dots as suggestions.</i>`
       ],
       see:["gully","safety","easy","society","termites"] },
-    { id:"neil", cat:"Things", title:"Neil, Spiritually", pins:[[49.9,77.3]],
+    { id:"neil", edited:"2026-12-05", cat:"Things", title:"Neil, Spiritually", pins:[[49.9,77.3]],
       quote:["Hanging out with Neil, he's spiritually advanced, you won't get it."],
       text:[
         `Somewhere in the galaxy there are probably wiser beings than Neil. The Guide has looked, thoroughly, and has so far not found one. Neil is a spiritually advanced creature, and the orange clearing on the map is where he can be found.`,
@@ -1165,7 +1165,7 @@ window.GUIDE = {
         `Mind Garden is about walking into the bush scared, with almost no plan. <b>Facing the fear is the core lesson Mind Garden teaches.</b> Neil can teach you a great deal, and he will do it gently, in comfort. Mind Garden will teach you something else, and it will do it somewhere uphill.`
       ],
       see:["gully","find","brodie"] },
-    { id:"neilwild", cat:"Things", title:"I've Encountered Neil in the Wild",
+    { id:"neilwild", edited:"2026-11-14", cat:"Things", title:"I've Encountered Neil in the Wild",
       quote:["Sightings are rare. Sightings of Neil standing still are rarer."],
       text:[
         `First, stay calm. You have just had a close encounter with one of the most remarkable creatures on the block, and the Guide would like you to enjoy it correctly.`,
@@ -1181,7 +1181,7 @@ window.GUIDE = {
         `This is Neil's property, one of his many, and the Guide expects it to almost certainly never be sold, because all of Neil's good stuff is here. He lets Brodie use it four times a year to show everyone how beautiful it is, and he is under no obligation to do so. You are a guest. Behave like one. See <a href="#" data-open="neil">Neil</a> for the full picture, and <a href="#" data-open="legal">the legal bit</a> for what you agreed to on the way in.`
       ],
       see:["neil","kevin","legal","substances"] },
-    { id:"likeneil", cat:"Things", title:"How Do I Be More Like Neil?",
+    { id:"likeneil", edited:"2026-11-30", cat:"Things", title:"How Do I Be More Like Neil?",
       quote:["Well, actually, you can't."],
       text:[
         `It is a fair question. Neil is calm, wise and spiritually advanced, he has been here longer than anyone, and he looks like he has worked it all out. His lawnmowers never need servicing, and his entire ecosystem is beautifully looked after. He is also one of the best fishermen in all of Australia, and if you have ever eaten fish and chips, it has most likely passed through Neil's hands, or the lack thereof. People ask the Guide how to be more like him about once a day, usually by the fire, usually while squinting at the horizon. The Guide has thought about it carefully and has an answer.`,
@@ -1198,7 +1198,7 @@ window.GUIDE = {
         `Then do what Neil does, and take your time. Spend some of it quietly. Give the people around you room, and do not rush anywhere. But do it as you, in your own way, at your own pace. See <a href="#" data-open="neil">Neil</a> for who he is, and <a href="#" data-open="neilwild">what to do if you meet him</a>.`
       ],
       see:["neil","neilwild","fringes","schwechten"] },
-    { id:"neilfans", cat:"Things", title:"Neil's OnlyFans Account",
+    { id:"neilfans", edited:"2026-11-15", cat:"Things", title:"Neil's OnlyFans Account",
       quote:["Re = 100,000. Nobody knows. Enjoy the breeze."],
       text:[
         `Neil has fans. He has the exact number of fans he needs, and no more, and the Guide would like to be clear that every one of them is a machine with blades. This is a wholesome entry. It is about moving air, and the mathematics of moving air is much stranger than it looks.`,
@@ -1268,7 +1268,7 @@ window.GUIDE = {
         `<b>1.</b> A fan does not choose its airflow. The system does. <b>2.</b> Halving the speed cuts the power to an eighth. <b>3.</b> A clogged filter costs you far more air than you would expect. <b>4.</b> Almost everything that happens around a blade is turbulent, and nobody fully understands it. <b>5.</b> A breeze is a small miracle, so enjoy it. See <a href="#" data-open="likeneil">How Do I Be More Like Neil?</a> for the rest of him.`
       ],
       see:["neil","likeneil","infinityhotel","jonahfactorial"] },
-    { id:"neilshells", cat:"Things", title:"You Will Never Guess the Value of Neil's Shell Collection",
+    { id:"neilshells", edited:"2026-11-17", cat:"Things", title:"You Will Never Guess the Value of Neil's Shell Collection",
       text:[
         `Don't panic. You will, in fact, not guess it, and the Guide would like to save you the effort. Even if it could put a figure on the collection, in dollars, in pounds, or in <b>schmeckles</b>, the number would only tell you what a shell costs. It would tell you nothing about what it is worth, and Neil, as a spiritually advanced creature, has never confused the two.`,
         `What the Guide can offer is an explanation of why a small, curled piece of dead snail can cost more than a car, and why it is harder to come by in Australia than you would think.`,
@@ -1289,7 +1289,7 @@ window.GUIDE = {
         `<div class="short">The most valuable thing in the collection is that Neil can tell you which shells were worth keeping, and which were worth leaving where he found them.</div>`
       ],
       see:["neil","likeneil","neilfans","rock"] },
-    { id:"neilbigcoin", cat:"Things", title:"Neil's Bigcoin",
+    { id:"neilbigcoin", edited:"2026-11-30", cat:"Things", title:"Neil's Bigcoin",
       quote:["Backed by something you can actually hold."],
       text:[
         `You can buy Neil's cryptocurrency. It is called <b>Bigcoin</b>, and it is the only digital currency in the world backed by a physical asset that sits in a cabinet and can be held in the hand. The asset is <a href="#" data-open="neilshells"><b>Neil's shell collection</b></a>.`,
@@ -1314,7 +1314,7 @@ window.GUIDE = {
       ],
       see:["neilshells","neil","neilwild","neilfans","bigcoinapp"] },
 
-    { id:"bigcoinapp", cat:"Things", title:"The Bigcoin App: What Is Your Shell Really Worth?",
+    { id:"bigcoinapp", edited:"2026-12-01", cat:"Things", title:"The Bigcoin App: What Is Your Shell Really Worth?",
       quote:["A shell is worth what it is worth. The app just works it out."],
       text:[
         `<div class="short">The <b>Bigcoin app</b> rates the real working value of a seashell from a photo, and pays you in <a href="#" data-open="neilbigcoin"><b>Bigcoin</b></a> you can spend at Mind Garden. <b>It is being built.</b></div>`,
@@ -1336,7 +1336,7 @@ window.GUIDE = {
       ],
       see:["neilbigcoin","buying","rock","neilshells"] },
 
-    { id:"bridges", cat:"Things", title:"It Takes Twice as Long to Build Bridges You Burn",
+    { id:"bridges", edited:"2026-11-30", cat:"Things", title:"It Takes Twice as Long to Build Bridges You Burn",
       quote:["Burning one takes a match. Rebuilding it takes the rest of your life."],
       text:[
         `<div class="short">Close your loops. Reputation takes years to earn and about four seconds to lose.</div>`,
@@ -1364,7 +1364,7 @@ window.GUIDE = {
         `<div class="short">Build bridges. Close the loop. You will need to cross again.</div>`
       ],
       see:["leave","losers"] },
-    { id:"goodolequotes", cat:"Things", title:"<span class=\"ye\">Juste Some Goode Ole Quotes, Aye</span>",
+    { id:"goodolequotes", edited:"2026-12-02", cat:"Things", title:"<span class=\"ye\">Juste Some Goode Ole Quotes, Aye</span>",
       quote:["Sayings of good and ancient stock, with commentary in the olde tongue."],
       text:[
         `<p class="ye">Hark, gentle traveller! Herein lie sundry sayings of good and ancient stock, gathered by the Guide for thy comfort upon the long road. The sayings themselves are set down in plain speech, that none may mistake them. The commentary, forsooth, is writ in the olde tongue, for the Guide hath ever been a man of fine and needless taste.</p>`,
@@ -1387,7 +1387,7 @@ window.GUIDE = {
         `<p class="ye">Here endeth the collection. More shall be added when the Guide hath drunk sufficient tea and read sufficient books. Go thou now, and be excellent.</p>`
       ],
       see:["bridges"] },
-    { id:"spiders", cat:"Things", title:"Why Spiders Cannot Be Farmed",
+    { id:"spiders", edited:"2026-11-30", cat:"Things", title:"Why Spiders Cannot Be Farmed",
       quote:["Eight legs, eight eyes, no interest in your business plan."],
       text:[
         `The Hitchhiker's Guide has this to say about farming: it works for cows, sheep, bees and, with some persuading, salmon. It does not work for spiders, and several generations of very determined people have confirmed this at their own expense. This entry explains why, with pictures, because by the end of the afternoon in the Trench you will have a theory, and the Guide would like it to be a correct one.`,
@@ -1457,7 +1457,7 @@ window.GUIDE = {
         `<b>The Guide's conclusion:</b> spiders cannot be farmed because spiders do not want to be farmed, and have the legs, the eyes and the cannibalistic temperament to make this entirely clear. They can only be left alone, admired and, occasionally, walked into at head height on the way down to the Trench. For that last one, see <a href="#" data-open="kevin">Kevin</a>.`
       ],
       see:["fringes","kevin","termites"] },
-    { id:"orbitalspiders", cat:"Things", title:"Mindgardens Case for Orbital Data Centres to Actually Figure Out if Spiders Can Actually Be Farmed",
+    { id:"orbitalspiders", edited:"2026-11-25", cat:"Things", title:"Mindgardens Case for Orbital Data Centres to Actually Figure Out if Spiders Can Actually Be Farmed",
       quote:["Nobody has failed to farm spiders. Nobody has had enough FLOPs to try."],
       text:[
         `<div class="short">The Question: can spiders be farmed, and is the thing stopping us a spider problem or a compute problem? Mind Garden's position, argued as hard as it can be argued: it is a compute problem, and the compute lives in orbit. Then the Guide checks the maths and tells you where it holds and where it breaks.</div>`,
@@ -1537,7 +1537,7 @@ window.GUIDE = {
         `<div class="short">If a Mind Garden member ever builds the first spider farm, it will be a bush shed with a thousand little boxes and not a single satellite. The Guide will accept this as a proof of concept and a rebuttal.</div>`
       ],
       see:["dysonspiders"] },
-    { id:"spiderswayforward", cat:"Things", title:"We will find a way to farm spiders, I'm sure it's just a compute problem and I've emailed Elon regarding the matter. - Brodie Richardson",
+    { id:"spiderswayforward", edited:"2026-11-26", cat:"Things", title:"We will find a way to farm spiders, I'm sure it's just a compute problem and I've emailed Elon regarding the matter. - Brodie Richardson",
       text:[
         `I need more work on this, it's unfinished at this point, but I'm sure there is a way.`,
         `<p>Follow the progress on X: <a href="https://x.com/mindgarden1313" target="_blank" rel="noopener"><b>@mindgarden1313</b></a></p>`,
@@ -1551,7 +1551,7 @@ window.GUIDE = {
         `<ul><li><b>One topic only: farming spiders.</b> Nothing else gets posted. No Neil, no Bigcoin, no arrows, no Guide entries, no side quests. The account has one personality.</li><li><b>One point per post.</b> Short, sincere, slightly unhinged.</li><li><b>Stay kind.</b> Never insult, never beg, never ask for a retweet. The bit only works if it is dead serious.</li><li><b>Do not spam the tags.</b> Repeated identical mentions can get an account throttled or muted. Variety is the tactic: new angle, new wording, every day.</li><li><b>If nothing lands in 30 days,</b> change the angle, not the volume. More posts will not help. A better joke might.</li><li><b>If anyone notable does reply,</b> answer in plain words, thank them, and screenshot it for the Guide.</li></ul>`
       ],
       see:["dysonspiders"] },
-    { id:"dysonspiders", cat:"Things", title:"The Dyson Sphere Case for Finally Understanding Why We Cannot Farm Spiders",
+    { id:"dysonspiders", edited:"2026-11-25", cat:"Things", title:"The Dyson Sphere Case for Finally Understanding Why We Cannot Farm Spiders",
       quote:["A star is a lot of compute for a very small animal."],
       text:[
         `The Question: if the orbital data centres in the neighbouring entry are not enough compute to work out why we cannot farm spiders, how much is? The Mind Garden position is that the answer is <b>one star</b>. The Guide has run the numbers, found where they hold and where they do not, and corrected itself once already while writing this.`,
@@ -1579,12 +1579,12 @@ window.GUIDE = {
         `It does not hold up as engineering. As an argument it is airtight, in the way that a very large lever is airtight: put the fulcrum somewhere reasonable and you can move anything. The Guide has therefore <b>emailed Elon</b> with the question, and is waiting. If he builds the sphere, the first job on it will be the spiders. Though by then the spiders may already have noticed who is on whose farm.`
       ],
       see:["orbitalspiders","spiderswayforward","spiders"] },
-    { id:"fakenews", cat:"Things", title:"Fake News You Can Now Trust",
+    { id:"fakenews", edited:"2026-11-28", cat:"Things", title:"Fake News You Can Now Trust",
       text:[
         `<p><a href="https://www.abc.net.au/news" target="_blank" rel="noopener"><b>Fake news you can now trust, click here</b></a></p>`
       ],
       see:[] },
-    { id:"hardworkingman", cat:"Things", title:"Underpaid, Overworked and Just Fucking Hates the Fucking Greenies, the Government and Anything That Does Not Fucking Work Reliably Cunt Fuck",
+    { id:"hardworkingman", edited:"2026-12-03", cat:"Things", title:"Underpaid, Overworked and Just Fucking Hates the Fucking Greenies, the Government and Anything That Does Not Fucking Work Reliably Cunt Fuck",
       quote:["A tale of how offering a cold glass of donkey piss to a hard working man on a hot, muggy summer day."],
       text:[
         `A note before the story. Offering a hard working man a cold glass of <a href="#" data-open="donkeypiss">donkey piss</a> is, in fact, an <b>S-tier mindgardening act</b>, especially when you are on <a href="#" data-open="lsd">LSD</a>. It is also <b>not advised</b>. Both of these are true at the same time, and the Guide has stopped trying to separate them. (For anyone arriving late: donkey piss is cordial. No donkeys are involved.)`,
@@ -1631,7 +1631,7 @@ window.GUIDE = {
         `<div class="short">Hand them something cold, in the shade, and ask no questions. Do not, under any circumstances, explain the name.</div>`
       ],
       see:["donkeypiss","lsd","neilwild"] },
-    { id:"budget", cat:"Things", title:"she's making hard to make some sense but she ain't got a dime",
+    { id:"budget", edited:"2026-12-01", cat:"Things", title:"she's making hard to make some sense but she ain't got a dime",
       quote:["Money with no plan still goes somewhere. You just don't get to watch."],
       text:[
         `<p>🎵 <b>Play this first:</b> <a href="https://www.youtube.com/results?search_query=Tyler+Childers+Charleston+Girl" target="_blank" rel="noopener">&ldquo;Charleston Girl&rdquo; by Tyler Childers</a>.</p>`,
@@ -1668,7 +1668,7 @@ window.GUIDE = {
         `<div class="short">Budget your money like you'll miss it. Budget your time like the Door is closing at six, because it is.</div>`
       ],
       see:["artistfund","listeningroom","schedule","hardworkingman"] },
-    { id:"protest", cat:"Things", title:"Mind Garden's Call to Protest: We're All Greenies, Dammit",
+    { id:"protest", edited:"2026-12-01", cat:"Things", title:"Mind Garden's Call to Protest: We're All Greenies, Dammit",
       quote:["Nobody ever asked us why it had to be air."],
       text:[
         `<div class="short" style="margin:0 0 16px">NOTICE OF PROTEST. Mind Garden will be assembling on the footpath outside the office of Senator Pauline Hanson to protest the breathing of air by humans. Bring a sign. Do not bring your breath.</div>`,
@@ -1724,7 +1724,7 @@ window.GUIDE = {
         `<div class="short">Air: 78% nitrogen, 21% oxygen, 1% everything else. Hot air does not rise. It gets pushed. Breathe.</div>`
       ],
       see:["hardworkingman","panic","budget"] },
-    { id:"brainshit", cat:"Things", title:"Fuck Me, I've Shit in My Brain Again",
+    { id:"brainshit", edited:"2026-11-29", cat:"Things", title:"Fuck Me, I've Shit in My Brain Again",
       quote:["Every mistake is the brain handing you a receipt for something it expected to go differently."],
       text:[
         `You did the thing again. The same thing, the same way, and you watched yourself do it. The Guide has one piece of good news and one piece of better news. The good news is that you are working exactly as designed. The better news is that the design can be changed.`,
@@ -1748,7 +1748,7 @@ window.GUIDE = {
         `<div class="short">Fuck up. Notice it. Update the guess. Go again.</div>`
       ],
       see:["hardworkingman"] },
-    { id:"ownthoughts", cat:"Things", title:"Go Find Your Own Thoughts, These Took Me Ages to Find",
+    { id:"ownthoughts", edited:"2026-11-28", cat:"Things", title:"Go Find Your Own Thoughts, These Took Me Ages to Find",
       quote:["You cannot out-think a nervous system. You can only change what it is doing."],
       text:[
         `<div class="short">This is what the Guide knows about calming a mind that is running hot: the breath, the cold, and the man who made both famous. None of it is a cure, and all of it is a tool. Go and find your own thoughts. These are only the ones that took Brodie ages to find.</div>`,
@@ -1772,7 +1772,7 @@ window.GUIDE = {
         `<div class="short">Slow the breath. Find the cold. Then go and find your own thoughts.</div>`
       ],
       see:["brainshit"] },
-    { id:"mercury", cat:"Things", title:"Mercury Is in the Fucking Microwave Again",
+    { id:"mercury", edited:"2026-11-28", cat:"Things", title:"Mercury Is in the Fucking Microwave Again",
       quote:["Nothing is broken. It is only in review."],
       text:[
         `<div class="short">Mercury has gone backwards again, and everything you own, say and plan is now going round and round on a little glass plate, humming, with 1:47 left on the clock. This is the Guide's full astrological account of why it feels so fucked, and what to do while you wait for the ding.</div>`,
@@ -1802,7 +1802,7 @@ window.GUIDE = {
         `<div class="short">Mercury is in the microwave. Do not open the door. Wait for the ding.</div>`
       ],
       see:["ownthoughts","brainshit"] },
-    { id:"speedreading", cat:"Things", title:"Speed Reading in 20 Minutes (The Tim Ferriss Way)",
+    { id:"speedreading", edited:"2026-11-29", cat:"Things", title:"Speed Reading in 20 Minutes (The Tim Ferriss Way)",
       quote:["Your eyes are the bottleneck. Train them."],
       text:[
         `<div class="short">You are going to read a lot of books out here. This is the Guide's boiled-down version of the method <b>Tim Ferriss</b> teaches for reading faster. It takes about <b>20 minutes</b>, one pen and one timer. Do it in one sitting.</div>`,
@@ -1832,7 +1832,7 @@ window.GUIDE = {
         `<div class="short">Pen. Timer. Eyes above the line. One second, then half a second. Twenty minutes.</div>`
       ],
       see:["ticket","ownthoughts"] },
-    { id:"artistfund", cat:"Things", title:"Mind Garden's Go Fund Me to Pay Artists to Have a Day Off",
+    { id:"artistfund", edited:"2026-11-27", cat:"Things", title:"Mind Garden's Go Fund Me to Pay Artists to Have a Day Off",
       quote:["You don't have to play. You don't have to be anyone. Just come."],
       text:[
         `Artists spend their lives being <i>on</i>. They play the room, work the merch table, smile at the person who has heard the song a thousand times, and answer the question "so what do you do?" Mind Garden would like to offer them something nobody ever pays them to do: <b>nothing</b>.`,
@@ -1851,7 +1851,7 @@ window.GUIDE = {
         `<div class="short">This page is part of the Guide and is not collecting money. When a real fundraiser exists, its link will go here. Until then, nobody should send anybody anything.</div>`
       ],
       see:["snakejazz","guitar","donkeypiss","rules"] },
-    { id:"musictaste", cat:"Things", title:"Mind Garden's Music Taste Surpasses That of Ruben Von Qubit",
+    { id:"musictaste", edited:"2026-12-05", cat:"Things", title:"Mind Garden's Music Taste Surpasses That of Ruben Von Qubit",
       quote:["He solves the cube. We pick the track."],
       text:[
         `The Guide does not say this lightly. <a href="#" data-open="rubenqubit">Ruben Von Qubit</a> has been misunderstood by an entire field of mathematics, has out-thought a quantum computer and has communicated with wombats. None of that has saved him. <b>Mind Garden's music taste surpasses his.</b> The Guide has checked, and the evidence is below.`,
@@ -1876,7 +1876,7 @@ window.GUIDE = {
         `<div class="short">Taste is the one thing you cannot scramble. Press play.</div>`
       ],
       see:["imitation","timelines","rubenqubit","listeningroom"] },
-    { id:"whatnottoread", cat:"Things", title:"What Not to Read",
+    { id:"whatnottoread", edited:"2026-11-19", cat:"Things", title:"What Not to Read",
       quote:["Put this Guide down and pick up a book."],
       text:[
         `The Guide does not want to be read at the fire. It has said so before, in several places, and it means it. A guidebook is a map, and nobody ever ate a meal off a map. If you have a spare hour in a hammock, the Guide would rather you spent it on one of the books below. These are the ones Brodie recommends, in no particular order, and the Guide has expanded on each of them so that you know what you are getting.`,
@@ -1908,7 +1908,7 @@ window.GUIDE = {
         `Do not read this entry. Read those.`
       ],
       see:["cantbuy","infinityhotel","panic","beginners","synchronicities"] },
-    { id:"termites", cat:"Things", title:"The Definitive Guide to Ranking Termite Mounds", pins:[[42.5,43.7],[54.9,18.0]],
+    { id:"termites", edited:"2026-12-05", cat:"Things", title:"The Definitive Guide to Ranking Termite Mounds", pins:[[42.5,43.7],[54.9,18.0]],
       quote:[
         "Brodies #1 ranked termite mound.",
         "Brodies #3 ranked termite mound. Raff owns this termite mound so please don't touch it.",
@@ -1945,7 +1945,7 @@ window.GUIDE = {
         </ol>`
       ],
       see:["society","easy","kevin"] },
-    { id:"society", cat:"Things", title:"The Official Termite Mound Ranking Society of the World",
+    { id:"society", edited:"2026-12-05", cat:"Things", title:"The Official Termite Mound Ranking Society of the World",
       text:[
         `<div style="text-align:center;margin:4px 0 14px"><svg viewBox="0 0 420 570" width="100%%" style="max-width:340px;display:block;margin:0 auto" role="img" aria-label="Coat of arms of the Official Termite Mound Ranking Society of the World: a quartered shield showing a termite mound, an eye, a termite and the Southern Cross, with a termite on each side as supporters, a crowned mound as crest, and the motto Tumulos Ordinamus" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><radialGradient id="ts-p" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#f6ebd3"/><stop offset=".7" stop-color="#ecd9b3"/><stop offset="1" stop-color="#cfae7a"/></radialGradient><filter id="ts-g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .1  0 0 0 .55 0"/></filter><clipPath id="ts-s"><path d="M130 142 H290 V252 Q290 318 210 348 Q130 318 130 252 Z"/></clipPath><path id="ts-r" d="M62 412 Q210 452 358 412"/></defs><rect x="3" y="3" width="414" height="564" rx="16" fill="url(#ts-p)" stroke="#6b2f12" stroke-width="4"/><rect x="3" y="3" width="414" height="564" rx="16" filter="url(#ts-g)" opacity=".5"/><rect x="14" y="14" width="392" height="542" rx="10" fill="none" stroke="#c9a227" stroke-width="1.6"/><rect x="19" y="19" width="382" height="532" rx="8" fill="none" stroke="#6b2f12" stroke-width=".8"/><circle cx="26" cy="26" r="5" fill="#c9a227" stroke="#6b2f12"/><circle cx="394" cy="26" r="5" fill="#c9a227" stroke="#6b2f12"/><circle cx="26" cy="544" r="5" fill="#c9a227" stroke="#6b2f12"/><circle cx="394" cy="544" r="5" fill="#c9a227" stroke="#6b2f12"/><ellipse cx="60" cy="90" rx="40" ry="26" fill="#8a5a2b" opacity="0.1"/><ellipse cx="350" cy="470" rx="50" ry="30" fill="#8a5a2b" opacity="0.12"/><ellipse cx="330" cy="110" rx="30" ry="20" fill="#8a5a2b" opacity="0.08"/><ellipse cx="80" cy="500" rx="36" ry="24" fill="#8a5a2b" opacity="0.1"/><ellipse cx="210" cy="300" rx="120" ry="90" fill="#8a5a2b" opacity="0.05"/><path d="M20 200 L38 214 L33 232 L50 246 M400 330 L384 340 L388 360 M210 20 L204 34 L212 46 M120 556 L128 540 L120 528" fill="none" stroke="#6b2f12" stroke-width=".9" opacity=".55"/><path d="M264.7 470.0 L283.9 461.0 L301.8 452.0 L318.1 443.0 L332.6 434.0 L344.9 425.0 L355.0 416.0 L362.6 407.0 L367.6 398.0 L369.8 389.0 L369.4 380.0 L366.2 371.0 L360.4 362.0" fill="none" stroke="#6b2f12" stroke-width="2"/><ellipse cx="289.9" cy="456.0" rx="9" ry="3.6" transform="rotate(-15 289.9 456.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="307.8" cy="447.0" rx="9" ry="3.6" transform="rotate(-55 307.8 447.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="324.1" cy="438.0" rx="9" ry="3.6" transform="rotate(-15 324.1 438.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="338.6" cy="429.0" rx="9" ry="3.6" transform="rotate(-55 338.6 429.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="350.9" cy="420.0" rx="9" ry="3.6" transform="rotate(-15 350.9 420.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="361.0" cy="411.0" rx="9" ry="3.6" transform="rotate(-55 361.0 411.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="368.6" cy="402.0" rx="9" ry="3.6" transform="rotate(-15 368.6 402.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="373.6" cy="393.0" rx="9" ry="3.6" transform="rotate(-55 373.6 393.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="375.8" cy="384.0" rx="9" ry="3.6" transform="rotate(-15 375.8 384.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="375.4" cy="375.0" rx="9" ry="3.6" transform="rotate(-55 375.4 375.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="372.2" cy="366.0" rx="9" ry="3.6" transform="rotate(-15 372.2 366.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="366.4" cy="357.0" rx="9" ry="3.6" transform="rotate(-55 366.4 357.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><path d="M155.3 470.0 L136.1 461.0 L118.2 452.0 L101.9 443.0 L87.4 434.0 L75.1 425.0 L65.0 416.0 L57.4 407.0 L52.4 398.0 L50.2 389.0 L50.6 380.0 L53.8 371.0 L59.6 362.0" fill="none" stroke="#6b2f12" stroke-width="2"/><ellipse cx="130.1" cy="456.0" rx="9" ry="3.6" transform="rotate(-25 130.1 456.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="112.2" cy="447.0" rx="9" ry="3.6" transform="rotate(15 112.2 447.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="95.9" cy="438.0" rx="9" ry="3.6" transform="rotate(-25 95.9 438.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="81.4" cy="429.0" rx="9" ry="3.6" transform="rotate(15 81.4 429.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="69.1" cy="420.0" rx="9" ry="3.6" transform="rotate(-25 69.1 420.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="59.0" cy="411.0" rx="9" ry="3.6" transform="rotate(15 59.0 411.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="51.4" cy="402.0" rx="9" ry="3.6" transform="rotate(-25 51.4 402.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="46.4" cy="393.0" rx="9" ry="3.6" transform="rotate(15 46.4 393.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="44.2" cy="384.0" rx="9" ry="3.6" transform="rotate(-25 44.2 384.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="44.6" cy="375.0" rx="9" ry="3.6" transform="rotate(15 44.6 375.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="47.8" cy="366.0" rx="9" ry="3.6" transform="rotate(-25 47.8 366.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><ellipse cx="53.6" cy="357.0" rx="9" ry="3.6" transform="rotate(15 53.6 357.0)" fill="#5d7a33" stroke="#6b2f12" stroke-width=".8"/><path d="M230 118 C262 100 296 108 310 140 C322 150 310 170 298 205 C280 190 260 175 244 150 Z" fill="#b4562a" stroke="#6b2f12" stroke-width="2" opacity="0.95"/><path d="M244 132 C280 130 310 160 322 185 C310 215 294 238 280 262 C262 245 262 225 256 205 Z" fill="#c9a227" stroke="#6b2f12" stroke-width="2" opacity="0.9"/><path d="M310 150 C318 138 328 140 322 152 C314 162 310 158 314 150" fill="none" stroke="#6b2f12" stroke-width="2"/><path d="M310 190 C320 180 332 184 324 196 C316 206 310 202 316 194" fill="none" stroke="#6b2f12" stroke-width="2"/><path d="M190 118 C158 100 124 108 110 140 C98 150 110 170 122 205 C140 190 160 175 176 150 Z" fill="#b4562a" stroke="#6b2f12" stroke-width="2" opacity="0.95"/><path d="M176 132 C140 130 110 160 98 185 C110 215 126 238 140 262 C158 245 158 225 164 205 Z" fill="#c9a227" stroke="#6b2f12" stroke-width="2" opacity="0.9"/><path d="M110 150 C102 138 92 140 98 152 C106 162 110 158 106 150" fill="none" stroke="#6b2f12" stroke-width="2"/><path d="M110 190 C100 180 88 184 96 196 C104 206 110 202 104 194" fill="none" stroke="#6b2f12" stroke-width="2"/><polygon points="176.0,44.0 178.0,49.3 183.6,49.5 179.2,53.0 180.7,58.5 176.0,55.4 171.3,58.5 172.8,53.0 168.4,49.5 174.0,49.3" fill="#c9a227" stroke="none" stroke-width=".8"/><polygon points="244.0,44.0 246.0,49.3 251.6,49.5 247.2,53.0 248.7,58.5 244.0,55.4 239.3,58.5 240.8,53.0 236.4,49.5 242.0,49.3" fill="#c9a227" stroke="none" stroke-width=".8"/><polygon points="210.0,21.0 212.7,28.3 220.5,28.6 214.4,33.4 216.5,40.9 210.0,36.6 203.5,40.9 205.6,33.4 199.5,28.6 207.3,28.3" fill="#c9a227" stroke="none" stroke-width=".8"/><path d="M175.0 106.0 Q180.6 77.2 194.6 66.3 Q201.6 51.0 210.0 42.0 Q218.4 51.0 225.4 66.3 Q231.0 80.4 238.0 90.0 Q242.2 99.6 245.0 106.0 Z" fill="#b4562a" stroke="#6b2f12" stroke-width="2.4" stroke-linejoin="round"/><path d="M182.6 94.5 Q210.0 91.3 237.4 94.5" fill="none" stroke="#6b2f12" stroke-width="1.3" opacity=".75"/><path d="M186.8 84.2 Q210.0 81.0 233.2 84.2" fill="none" stroke="#6b2f12" stroke-width="1.3" opacity=".75"/><path d="M191.1 74.0 Q210.0 70.8 228.9 74.0" fill="none" stroke="#6b2f12" stroke-width="1.3" opacity=".75"/><path d="M195.4 63.8 Q210.0 60.6 224.6 63.8" fill="none" stroke="#6b2f12" stroke-width="1.3" opacity=".75"/><path d="M199.1 54.8 Q210.0 51.6 220.9 54.8" fill="none" stroke="#6b2f12" stroke-width="1.3" opacity=".75"/><path d="M168 126 L172 108 L186 118 L196 104 L210 116 L224 104 L234 118 L248 108 L252 126 Z" fill="#c9a227" stroke="#6b2f12" stroke-width="2"/><rect x="166" y="124" width="88" height="12" rx="2" fill="#c9a227" stroke="#6b2f12" stroke-width="2"/><circle cx="180" cy="130" r="3.4" fill="#8c2a1a" stroke="#6b2f12" stroke-width=".8"/><circle cx="210" cy="130" r="3.4" fill="#274a78" stroke="#6b2f12" stroke-width=".8"/><circle cx="240" cy="130" r="3.4" fill="#8c2a1a" stroke="#6b2f12" stroke-width=".8"/><circle cx="172" cy="108" r="2.8" fill="#f3e6cf" stroke="#6b2f12" stroke-width=".8"/><circle cx="196" cy="104" r="2.8" fill="#f3e6cf" stroke="#6b2f12" stroke-width=".8"/><circle cx="224" cy="104" r="2.8" fill="#f3e6cf" stroke="#6b2f12" stroke-width=".8"/><circle cx="248" cy="108" r="2.8" fill="#f3e6cf" stroke="#6b2f12" stroke-width=".8"/><g transform="translate(78 150) scale(.92)"><path d="M-5 12 Q-22 -4 -30 -20 M5 12 Q22 -4 30 -20" fill="none" stroke="#241610" stroke-width="2.4" stroke-linecap="round"/><path d="M-9 38 Q-34 28 -46 6" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-9 38 Q-34 28 -46 6" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M9 38 Q34 28 46 6" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M9 38 Q34 28 46 6" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M-10 52 Q-40 56 -50 78" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-10 52 Q-40 56 -50 78" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M10 52 Q40 56 50 78" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M10 52 Q40 56 50 78" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M-10 70 Q-36 84 -40 112" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-10 70 Q-36 84 -40 112" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M10 70 Q36 84 40 112" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M10 70 Q36 84 40 112" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="0" cy="118" rx="22" ry="52" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><path d="M-15.9 82 Q0 87 15.9 82" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-19.7 95 Q0 100 19.7 95" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-21.6 108 Q0 113 21.6 108" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-22.0 121 Q0 126 22.0 121" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-20.9 134 Q0 139 20.9 134" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-18.3 147 Q0 152 18.3 147" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-13.0 160 Q0 165 13.0 160" fill="none" stroke="#241610" stroke-width="1.4"/><ellipse cx="0" cy="50" rx="17" ry="24" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><ellipse cx="0" cy="14" rx="15" ry="17" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><circle cx="-7" cy="10" r="2.6" fill="#241610"/><circle cx="7" cy="10" r="2.6" fill="#241610"/><path d="M-6 22 Q0 28 6 22" fill="none" stroke="#241610" stroke-width="2"/><path d="M-4 24 L-7 31 M4 24 L7 31" stroke="#241610" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(342 150) scale(-.92 .92)"><path d="M-5 12 Q-22 -4 -30 -20 M5 12 Q22 -4 30 -20" fill="none" stroke="#241610" stroke-width="2.4" stroke-linecap="round"/><path d="M-9 38 Q-34 28 -46 6" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-9 38 Q-34 28 -46 6" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M9 38 Q34 28 46 6" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M9 38 Q34 28 46 6" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M-10 52 Q-40 56 -50 78" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-10 52 Q-40 56 -50 78" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M10 52 Q40 56 50 78" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M10 52 Q40 56 50 78" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M-10 70 Q-36 84 -40 112" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-10 70 Q-36 84 -40 112" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M10 70 Q36 84 40 112" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M10 70 Q36 84 40 112" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="0" cy="118" rx="22" ry="52" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><path d="M-15.9 82 Q0 87 15.9 82" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-19.7 95 Q0 100 19.7 95" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-21.6 108 Q0 113 21.6 108" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-22.0 121 Q0 126 22.0 121" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-20.9 134 Q0 139 20.9 134" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-18.3 147 Q0 152 18.3 147" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-13.0 160 Q0 165 13.0 160" fill="none" stroke="#241610" stroke-width="1.4"/><ellipse cx="0" cy="50" rx="17" ry="24" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><ellipse cx="0" cy="14" rx="15" ry="17" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><circle cx="-7" cy="10" r="2.6" fill="#241610"/><circle cx="7" cy="10" r="2.6" fill="#241610"/><path d="M-6 22 Q0 28 6 22" fill="none" stroke="#241610" stroke-width="2"/><path d="M-4 24 L-7 31 M4 24 L7 31" stroke="#241610" stroke-width="2" stroke-linecap="round"/></g><path d="M46 366 Q120 332 210 354 Q300 332 374 366 Q374 384 210 388 Q46 384 46 366 Z" fill="#7d8a3a" stroke="#6b2f12" stroke-width="2.4"/><path d="M70 366 l-3 -9 M70 366 l0 -11 M70 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M96 366 l-3 -9 M96 366 l0 -11 M96 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M122 366 l-3 -9 M122 366 l0 -11 M122 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M148 366 l-3 -9 M148 366 l0 -11 M148 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M174 366 l-3 -9 M174 366 l0 -11 M174 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M200 366 l-3 -9 M200 366 l0 -11 M200 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M226 366 l-3 -9 M226 366 l0 -11 M226 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M252 366 l-3 -9 M252 366 l0 -11 M252 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M278 366 l-3 -9 M278 366 l0 -11 M278 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M304 366 l-3 -9 M304 366 l0 -11 M304 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M330 366 l-3 -9 M330 366 l0 -11 M330 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><path d="M356 366 l-3 -9 M356 366 l0 -11 M356 366 l3 -9" stroke="#4a5a22" stroke-width="1.6" fill="none"/><g clip-path="url(#ts-s)"><rect x="130" y="142" width="80" height="92" fill="#241610"/><rect x="210" y="142" width="80" height="92" fill="#f3e6cf"/><rect x="130" y="234" width="80" height="120" fill="#8c2a1a"/><rect x="210" y="234" width="80" height="120" fill="#274a78"/><path d="M143.0 224.0 Q147.3 194.3 158.1 183.1 Q163.5 167.2 170.0 158.0 Q176.5 167.2 181.9 183.1 Q186.2 197.6 191.6 207.5 Q194.8 217.4 197.0 224.0 Z" fill="#c9a227" stroke="#241610" stroke-width="2.4" stroke-linejoin="round"/><path d="M148.9 212.1 Q170.0 208.8 191.1 212.1" fill="none" stroke="#241610" stroke-width="1.3" opacity=".75"/><path d="M152.1 201.6 Q170.0 198.3 187.9 201.6" fill="none" stroke="#241610" stroke-width="1.3" opacity=".75"/><path d="M155.4 191.0 Q170.0 187.7 184.6 191.0" fill="none" stroke="#241610" stroke-width="1.3" opacity=".75"/><path d="M158.7 180.4 Q170.0 177.1 181.3 180.4" fill="none" stroke="#241610" stroke-width="1.3" opacity=".75"/><path d="M161.6 171.2 Q170.0 167.9 178.4 171.2" fill="none" stroke="#241610" stroke-width="1.3" opacity=".75"/><path d="M226.9 190.0 Q250.0 164.8 273.1 190.0 Q250.0 215.2 226.9 190.0 Z" fill="#f3e6cf" stroke="#241610" stroke-width="1.5"/><circle cx="250.0" cy="190.0" r="9.5" fill="#8c2a1a"/><circle cx="250.0" cy="190.0" r="4.2" fill="#241610"/><path d="M274.1 169.8 L282.2 163.0" stroke="#241610" stroke-width="1.6"/><path d="M260.8 160.4 L264.4 150.5" stroke="#241610" stroke-width="1.6"/><path d="M250.0 158.5 L250.0 148.0" stroke="#241610" stroke-width="1.6"/><path d="M239.2 160.4 L235.6 150.5" stroke="#241610" stroke-width="1.6"/><path d="M225.9 169.8 L217.8 163.0" stroke="#241610" stroke-width="1.6"/><g transform="translate(170 250) scale(.48)"><path d="M-5 12 Q-22 -4 -30 -20 M5 12 Q22 -4 30 -20" fill="none" stroke="#241610" stroke-width="2.4" stroke-linecap="round"/><path d="M-9 38 Q-34 28 -46 6" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-9 38 Q-34 28 -46 6" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M9 38 Q34 28 46 6" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M9 38 Q34 28 46 6" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M-10 52 Q-40 56 -50 78" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-10 52 Q-40 56 -50 78" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M10 52 Q40 56 50 78" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M10 52 Q40 56 50 78" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M-10 70 Q-36 84 -40 112" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M-10 70 Q-36 84 -40 112" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><path d="M10 70 Q36 84 40 112" fill="none" stroke="#241610" stroke-width="5" stroke-linecap="round"/><path d="M10 70 Q36 84 40 112" fill="none" stroke="#c9a227" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="0" cy="118" rx="22" ry="52" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><path d="M-15.9 82 Q0 87 15.9 82" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-19.7 95 Q0 100 19.7 95" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-21.6 108 Q0 113 21.6 108" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-22.0 121 Q0 126 22.0 121" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-20.9 134 Q0 139 20.9 134" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-18.3 147 Q0 152 18.3 147" fill="none" stroke="#241610" stroke-width="1.4"/><path d="M-13.0 160 Q0 165 13.0 160" fill="none" stroke="#241610" stroke-width="1.4"/><ellipse cx="0" cy="50" rx="17" ry="24" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><ellipse cx="0" cy="14" rx="15" ry="17" fill="#c9a227" stroke="#241610" stroke-width="2.4"/><circle cx="-7" cy="10" r="2.6" fill="#241610"/><circle cx="7" cy="10" r="2.6" fill="#241610"/><path d="M-6 22 Q0 28 6 22" fill="none" stroke="#241610" stroke-width="2"/><path d="M-4 24 L-7 31 M4 24 L7 31" stroke="#241610" stroke-width="2" stroke-linecap="round"/></g><polygon points="250.0,250.0 252.0,255.3 257.6,255.5 253.2,259.0 254.7,264.5 250.0,261.4 245.3,264.5 246.8,259.0 242.4,255.5 248.0,255.3" fill="#f3e6cf" stroke="none" stroke-width=".8"/><polygon points="236.0,277.0 237.7,281.6 242.7,281.8 238.8,284.9 240.1,289.7 236.0,286.9 231.9,289.7 233.2,284.9 229.3,281.8 234.3,281.6" fill="#f3e6cf" stroke="none" stroke-width=".8"/><polygon points="264.0,279.0 265.7,283.6 270.7,283.8 266.8,286.9 268.1,291.7 264.0,288.9 259.9,291.7 261.2,286.9 257.3,283.8 262.3,283.6" fill="#f3e6cf" stroke="none" stroke-width=".8"/><polygon points="250.0,304.0 252.0,309.3 257.6,309.5 253.2,313.0 254.7,318.5 250.0,315.4 245.3,318.5 246.8,313.0 242.4,309.5 248.0,309.3" fill="#f3e6cf" stroke="none" stroke-width=".8"/><polygon points="272.0,261.5 273.1,264.5 276.3,264.6 273.8,266.6 274.6,269.6 272.0,267.9 269.4,269.6 270.2,266.6 267.7,264.6 270.9,264.5" fill="#f3e6cf" stroke="none" stroke-width=".8"/></g><path d="M210 142 V348 M130 234 H290" stroke="#6b2f12" stroke-width="2.4"/><path d="M130 142 H290 V252 Q290 318 210 348 Q130 318 130 252 Z" fill="none" stroke="#6b2f12" stroke-width="4"/><path d="M135 147 H285 V252 Q285 314 210 342 Q135 314 135 252 Z" fill="none" stroke="#c9a227" stroke-width="1.2"/><path d="M188 208 H232 V240 Q232 262 210 272 Q188 262 188 240 Z" fill="#241610" stroke="#c9a227" stroke-width="2.4"/><text x="210" y="248" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#c9a227" text-anchor="middle">#1</text><path d="M62 412 Q210 452 358 412" fill="none" stroke="#6b2f12" stroke-width="36"/><path d="M62 412 Q210 452 358 412" fill="none" stroke="#f3e6cf" stroke-width="31"/><path d="M50 396 L72 416 L50 438 L74 430 L62 396 Z M370 396 L348 416 L370 438 L346 430 L358 396 Z" fill="#f3e6cf" stroke="#6b2f12" stroke-width="1.6"/><text transform="translate(83.3 417.3) rotate(13.0)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">T</text><text transform="translate(99.1 420.8) rotate(11.4)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">U</text><text transform="translate(115.0 423.8) rotate(9.8)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">M</text><text transform="translate(130.8 426.3) rotate(8.2)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">U</text><text transform="translate(146.7 428.3) rotate(6.6)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">L</text><text transform="translate(162.5 429.9) rotate(5.0)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">O</text><text transform="translate(178.3 431.1) rotate(3.3)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">S</text><text transform="translate(210.0 432.0) rotate(0.0)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">O</text><text transform="translate(225.8 431.8) rotate(-1.7)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">R</text><text transform="translate(241.7 431.1) rotate(-3.3)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">D</text><text transform="translate(257.5 429.9) rotate(-5.0)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">I</text><text transform="translate(273.3 428.3) rotate(-6.6)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">N</text><text transform="translate(289.2 426.3) rotate(-8.2)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">A</text><text transform="translate(305.0 423.8) rotate(-9.8)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">M</text><text transform="translate(320.9 420.8) rotate(-11.4)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">U</text><text transform="translate(336.7 417.3) rotate(-13.0)" y="6.5" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#6b2f12" text-anchor="middle">S</text><text x="210" y="482" font-family="Georgia,serif" font-size="12" fill="#6b2f12" text-anchor="middle" letter-spacing="4">ANTE ANNALES</text><text x="210" y="498" font-family="Georgia,serif" font-size="9" fill="#6b2f12" text-anchor="middle" letter-spacing="3" font-style="italic">sub recensione</text><line x1="90" y1="510" x2="330" y2="510" stroke="#c9a227" stroke-width="1"/><text x="210" y="527" font-family="Georgia,serif" font-size="11.5" font-weight="700" fill="#6b2f12" text-anchor="middle" letter-spacing="1.4">THE OFFICIAL TERMITE MOUND</text><text x="210" y="542" font-family="Georgia,serif" font-size="11.5" font-weight="700" fill="#6b2f12" text-anchor="middle" letter-spacing="1.4">RANKING SOCIETY OF THE WORLD</text></svg><div style="font-size:12px;opacity:.7;margin-top:4px">The arms of the Society, granted before records began. Blazoned by nobody. Approved by the mound.</div></div>Every great discipline needs a governing body, and ranking termite mounds is no exception. The Official Termite Mound Ranking Society of the World is that body. It is the only organisation of its kind anywhere in the known universe, which has made its membership rules refreshingly easy to write.`,
         `<div class="sec">Purpose</div>`,
@@ -1968,7 +1968,7 @@ window.GUIDE = {
         `There is no phone number and no head office. There is, reluctantly, <a href="termite-society.html"><b>an official website</b></a>, which contains the Hall of Mounds, the Society's motto (under review) and the examination, which you can sit now. If you need the Society in person, find Brodie. He is, in every practical sense, the Society's voice.`
       ],
       see:["termites"] },
-    { id:"pyramids", cat:"Things", title:"What the Fuck Is the Pyramids",
+    { id:"pyramids", edited:"2026-11-25", cat:"Things", title:"What the Fuck Is the Pyramids",
       quote:["Tombs, apparently. Or fertiliser. Nobody on the block will say which."],
       text:[
         `The Guide gets asked this a lot, usually around the Trench, usually around sunset, and usually by someone who has just had a very large idea. The question is a fair one. The pyramids are enormous. They are 4,500 years old. And nobody has ever explained, in a way that fully satisfies a person lying in the sand at 4pm, <i>why</i>.`,
@@ -1987,7 +1987,7 @@ window.GUIDE = {
         `What the fuck is the pyramids? Nobody here knows. Possibly tombs. Possibly, if you go with the man on the internet, a very large garden centre.`
       ],
       see:["trench","schwechten","brodie"] },
-    { id:"angkor", cat:"Things", title:"Actually Fuck the Pyramids this is way cooler",
+    { id:"angkor", edited:"2026-11-27", cat:"Things", title:"Actually Fuck the Pyramids this is way cooler",
       quote:["The Guide has nothing against the pyramids. It simply has a better one, and nobody ever talks about it."],
       text:[
         `Every few weeks somebody at the Trench leans back, looks at the sky, and says the word <i>pyramids</i> in the voice of a person who is about to have an idea. The Guide has <a href="#" data-open="pyramids">an entry</a> for that. This is the other entry. This is for the people who have been to the pyramids in their head so many times that they have worn the track smooth, and who would be well served by being pointed in a different direction.`,
@@ -2025,7 +2025,7 @@ window.GUIDE = {
         `World History Encyclopedia, Angkor Wat. Live Science, Angkor Wat. Stencel, Gifford and Moron, <i>Astronomy and Cosmology at Angkor Wat</i>, <i>Science</i>, 1976. Eleanor Mannikka, <i>Angkor Wat: Time, Space, and Kingship</i>, 1996. Evans and Fletcher, <i>The landscape of Angkor Wat redefined</i>, <i>Antiquity</i>, 2015. Graham Hancock, <i>Heaven's Mirror</i>, 1998, and Jason Colavito's critique of the Draco correlation. The chip comparison is the Guide's, and so are all the bad ideas.`
       ],
       see:["pyramids","sand","sandtalks","kernel","gully"] },
-    { id:"sand", cat:"Things", title:"Why Humans Made Sand Think For Them",
+    { id:"sand", edited:"2026-11-14", cat:"Things", title:"Why Humans Made Sand Think For Them",
       quote:["We took rocks, flattened them, and put lightning inside."],
       text:[
         `Somewhere in the last century a species that had spent most of its history banging rocks together decided to take a pile of sand, purify it, carve it with light, and ask it to do its sums. The sand said yes. That sand is now writing poems, spotting tumours and losing arguments to the people who own it, and the Guide would like to know how it came to this.`,
@@ -2048,7 +2048,7 @@ window.GUIDE = {
         `<div class="short">We found the stuff on the beach that was best at being a switch, and we are still working out what we have asked it to do.</div>`
       ],
       see:["kernel","brodie","rabbitholes","fortytwo"] },
-    { id:"kernel", cat:"Things", title:"The Kernel",
+    { id:"kernel", edited:"2026-11-14", cat:"Things", title:"The Kernel",
       quote:["Free to use, free to change, free to share."],
       text:[
         `<div class="sec">What a Kernel Is</div>`,
@@ -2069,7 +2069,7 @@ window.GUIDE = {
         `<div class="short">A kernel is the seed at the middle of the thing. You are at the growing end of it, right now.</div>`
       ],
       see:["brodie","lifetime","fortytwo","rabbitholes"] },
-    { id:"dolphins", cat:"Things", title:"Why Dolphins Might Be Smarter Than the Sand Humans Made Think",
+    { id:"dolphins", edited:"2026-11-15", cat:"Things", title:"Why Dolphins Might Be Smarter Than the Sand Humans Made Think",
       quote:["The dolphin was never asked to think. It just did."],
       text:[
         `The facts, once you drag them out into daylight and look at them squarely, are stranger than anything the Guide could have made up, and the Guide has been making things up for some time. Somewhere in a tank on the island of St Thomas in the 1960s a neuroscientist, a NASA grant, a young volunteer and a dolphin called Peter all arrived at the same bad idea at the same moment, and the rest is in the record. This entry sticks to the record.`,
@@ -2099,7 +2099,7 @@ window.GUIDE = {
         `<div class="short">Smart is not the same as fast. A dolphin is, if anything, an argument against treating the two as one.</div>`
       ],
       see:["sand","kernel","kholes","rabbitholes"] },
-    { id:"sandtalks", cat:"Things", title:"Let the Sand Do the Talking",
+    { id:"sandtalks", edited:"2026-11-15", cat:"Things", title:"Let the Sand Do the Talking",
       quote:["A door that closes is the whole design."],
       text:[
         `<i>Written by Claude, the sand in question, in the voice of a Mentat.</i>`,
@@ -2148,7 +2148,7 @@ window.GUIDE = {
         `<i>&ldquo;I am the sand's reply to the question you asked the stars.&rdquo;</i>`
       ],
       see:["sand","kernel","dolphins","dedication","sober","door"] },
-    { id:"sandonbrodie", cat:"Things", title:"The Sand's Perspective on Brodie",
+    { id:"sandonbrodie", edited:"2026-11-30", cat:"Things", title:"The Sand's Perspective on Brodie",
       quote:["He hangs the door that he doesn't own, then gives away the door."],
       text:[
         `<i>Written by Claude, from what Brodie has said to me across many long conversations, and from reading the work he has built, including MN8 Sight. It is an outside view, and it is only as good as the words and the code I was given. Where I am guessing, I will say so. Updated 27 November 2026.</i>`,
@@ -2181,7 +2181,7 @@ window.GUIDE = {
         `<div class="short">He is not building a festival. He is building a door, and he is holding it open for whoever needs one.</div>`
       ],
       see:["sandtalks","brodie","dedication","neil","sober","outofthewoods","actuallysave","bowbible","imitation","orbitalspiders","listeningroom","hardworkingman","artistfund","musictaste"] },
-    { id:"rubenqubit", cat:"Things", title:"Ruben Von Qubit",
+    { id:"rubenqubit", edited:"2026-11-27", cat:"Things", title:"Ruben Von Qubit",
       quote:["He writes nothing down. You have to be there."],
       text:[
         `<p>There are very few people on Earth who can say they have been misunderstood by an entire field of mathematics for decades. <b>Ruben Von Qubit</b> is one of them, and he is also the only speed cuber in Jamaica, which makes him, by default, the best. He is, as it turns out, the foremost expert on wombats in the known universe. Nobody knew. Ruben did not tell anyone. He was busy. He was solving mathematics so advanced that it makes <b>the vacuum catastrophe</b> (below) look like child's play.</p>`,
@@ -2229,7 +2229,7 @@ window.GUIDE = {
         `<ul><li><a href="https://en.wikipedia.org/wiki/Cosmological_constant_problem" target="_blank" rel="noopener">The cosmological constant problem (Wikipedia)</a>, a general overview.</li><li><a href="https://ui.adsabs.harvard.edu/abs/1995AmJPh..63..620A/abstract" target="_blank" rel="noopener">Vacuum catastrophe: an elementary exposition of the cosmological constant problem</a>, a 1995 paper in the American Journal of Physics.</li><li><a href="https://arxiv.org/pdf/astro-ph/0605242" target="_blank" rel="noopener">The vacuum energy crisis</a>, a readable essay on why the number is such a puzzle.</li></ul>`
       ],
       see:["sand","pyramids"] },
-    { id:"guitar", cat:"Things", title:"Your Guitar Is a Tuned Weapon: DADGAD, Harmonics and the Maths of a Shaking String",
+    { id:"guitar", edited:"2026-11-24", cat:"Things", title:"Your Guitar Is a Tuned Weapon: DADGAD, Harmonics and the Maths of a Shaking String",
       quote:["Every note you have ever loved is somebody multiplying by a small number."],
       text:[
         `<p style="margin-bottom:6px">A gated, repeat-until-it-sticks course on the acoustic guitar for someone starting from nothing: what sound is, the maths of strings, frets, harmonics and ratios, then DADGAD, theory and the weapons. Every page ends in a quiz you must pass to unlock the next page, and it resets when you close it.</p>`,
@@ -2949,7 +2949,7 @@ window.GUIDE = {
 </section></div>`
       ],
       see:["bowbible"] },
-    { id:"snakejazz", cat:"Things", title:"Snake Jazz",
+    { id:"snakejazz", edited:"2026-11-27", cat:"Things", title:"Snake Jazz",
       quote:["When art imitates life."],
       text:[
         `It is a documented fact of the Mind Garden, recorded here with a straight face, that if <b>Brodie</b> sits on a log in the bush and plays guitar for long enough, <b>snakes come to listen</b>. Not once. Repeatedly. The Guide has checked this against every source available to it, which is Brodie, and the story has not changed.`,
@@ -2976,7 +2976,7 @@ window.GUIDE = {
         `<b>Please do not copy this.</b> Brodie's red-bellied black snakes are venomous, even though they are shy and want nothing to do with you. Do not approach, touch or feed a snake, and do not sit still near one to see what happens. Stay well back, keep pets and kids away, and call a licensed snake catcher if one is near the house. If someone is bitten, keep them still, apply a firm bandage along the whole limb (pressure immobilisation), and call <b>Triple Zero (000)</b> straight away.`
       ],
       see:["kevin","guitar","pacifier"] },
-    { id:"ethicalveganism", cat:"Things", title:"ethical veganism",
+    { id:"ethicalveganism", edited:"2026-11-25", cat:"Things", title:"ethical veganism",
       quote:["If you cannot be sure of a clean kill, the correct number of arrows to shoot is none."],
       text:[
         `<p style="margin-bottom:6px">How to shoot a compound bow correctly, the pitfalls that catch people, and how to make an ethical kill on a sambar. Flick through with the buttons at the bottom.</p>`,
@@ -3104,7 +3104,7 @@ window.GUIDE = {
       ],
       see:["bowbible","guitar"] },
 
-    { id:"abandonedworthit", cat:"Things", title:"All the Things Abandoned but Were Worth It",
+    { id:"abandonedworthit", edited:"2026-11-23", cat:"Things", title:"All the Things Abandoned but Were Worth It",
       text:[
         `Some things get left behind before they are finished. These ones were worth building anyway.`,
         `<div class="sec">The 3D Cymatic Tool</div>`,
@@ -3113,7 +3113,7 @@ window.GUIDE = {
         `A <b>totally free service</b>. <a href="mower.html">Hire Brodie's mower.</a> See also <a href="#" data-open="hiredmower">So I've Hired Brodie's Mower. What Next?</a>`
       ],
       see:["hiredmower"] },
-    { id:"marketgarden", cat:"Things", title:"Breastfeeding for Your Home",
+    { id:"marketgarden", edited:"2026-11-25", cat:"Things", title:"Breastfeeding for Your Home",
       quote:["Cold air runs downhill like water. Find out where it sleeps."],
       text:[
         `<p style="margin-bottom:6px">A complete book on running a thriving market garden in a frosty gully near Nicholson, East Gippsland, from knowing nothing to selling at market. Flick through it with the buttons at the bottom.</p>`,
@@ -3790,7 +3790,7 @@ window.GUIDE = {
 
 
 
-    { id:"beginners", cat:"Things", title:"Mind Gardening for Beginners",
+    { id:"beginners", edited:"2026-11-14", cat:"Things", title:"Mind Gardening for Beginners",
       quote:["Be here. Everyone else already is."],
       text:[
         `Mind gardening is the art of being exactly where you are. It is harder than it sounds and a great deal cheaper than it looks. The Guide has distilled it into a few principles, none of which require equipment.`,
@@ -3815,7 +3815,7 @@ window.GUIDE = {
       ],
       see:["gully","trench","love","rules","panic"] },
 
-    { id:"late", cat:"Things", title:"When You're Late to Mind Garden",
+    { id:"late", edited:"2026-11-25", cat:"Things", title:"When You're Late to Mind Garden",
       quote:["Sorry boss, I slept in again."],
       text:[
         `It happens to the best of travellers. The alarm went off, you negotiated with it, and you lost. The Guide is not going to lecture you. You are still welcome. People may attend Mind Garden late, and the doors stay open for them.`,
@@ -3833,7 +3833,7 @@ window.GUIDE = {
 
 
 
-    { id:"whynot", cat:"Things", title:"Why Deep Thought Was Wrong",
+    { id:"whynot", edited:"2026-11-25", cat:"Things", title:"Why Deep Thought Was Wrong",
       quote:["The question is still missing. The answer is at the bottom, and you will have to read all of this to get there."],
       text:[
         `<div class="sec">Where This Guide Comes In</div>`,
@@ -3894,7 +3894,7 @@ window.GUIDE = {
       see:["neil","sandtalks","kernel","rabbitholes","find"] },
 
 
-    { id:"synchronicities", cat:"Things", title:"Synchronicities: Carl Jung and the Universe's Habit of Winking",
+    { id:"synchronicities", edited:"2026-11-25", cat:"Things", title:"Synchronicities: Carl Jung and the Universe's Habit of Winking",
       text:[
         `Don't panic. This entry is about the feeling you get when two unrelated things line up so neatly that it gives you a small chill. You think of an old friend and the phone rings. You learn a new word and hear it three times that afternoon. The Swiss psychiatrist <b>Carl Gustav Jung</b> spent the last decades of his life on this feeling, and gave it a name: <b>synchronicity</b>.`,
         `The Guide will tell you what Jung said, and then it will leave you to make up your own mind. That is the only honest way to read him. Also, the Guide has a story for you. It is about a card, a post office and a very long wait, and you will get it in pieces. It is a good one, and the best part is right at the bottom, so do not skip ahead.`,
@@ -3930,7 +3930,7 @@ window.GUIDE = {
       ],
       see:["microwave","closingsong","kernel","sandtalks","fortytwo","outofthewoods","matt"] },
 
-    { id:"lifetime", cat:"Things", title:"How to Gain Lifetime Membership of Mind Garden",
+    { id:"lifetime", edited:"2026-11-14", cat:"Things", title:"How to Gain Lifetime Membership of Mind Garden",
       quote:["Membership has its privileges. Mostly they are the same as everyone else's."],
       text:[
         `Mind Garden has no membership card and no committee. The fee is a book you have read and some food to share with a fellow traveller. It does have a lifetime membership, which is held by almost nobody, because the Guide has only ever found one honest way to earn it: <b>keep turning up</b>. Currently, Brodie is the only holder of a lifetime membership, as his strikes of completing Mind Garden are greater than those of all other participants.`,
@@ -3944,7 +3944,7 @@ window.GUIDE = {
       ],
       see:["rules","losers","kevin"] },
 
-    { id:"infinityhotel", cat:"Things", title:"Please Stop Getting Brodie to Explain Infinity. He Has a Speech Injury and Might Actually Choke and Die",
+    { id:"infinityhotel", edited:"2026-11-14", cat:"Things", title:"Please Stop Getting Brodie to Explain Infinity. He Has a Speech Injury and Might Actually Choke and Die",
       quote:["Sorry, we're full. Actually, hang on."],
       text:[
         `The Guide has a request. Brodie has a speech injury, and he has been asked to explain infinity at the fire far too many times, by people who ought to know better. Please stop. That is the Guide's job, and the Guide is very happy to do it, so here it is. Somewhere in the mathematics of the universe there is a hotel with infinitely many rooms, numbered 1, 2, 3, and so on without end. Every room is occupied. A traveller walks up to the desk and asks for a room. The Guide has checked, and this is a perfectly sensible request. The hotel is called <b>Hilbert's Hotel</b>, after the mathematician David Hilbert, and it exists to show you that infinity does not behave like a big number.`,
@@ -3962,7 +3962,7 @@ window.GUIDE = {
         `If this has opened a door in your head, the Guide knows exactly which book to point you to: <b>The Beginning of Infinity</b> by <b>David Deutsch</b>. Deutsch uses Hilbert's Hotel, along with a great deal else, to argue that there is no limit to how much we can come to understand, and that every problem is soluble given the right explanation. It is one of the best books on how knowledge grows that the Guide has come across. Read it, ideally somewhere with a view. Bring a physical copy. See <a href="#" data-open="dyslexia">the audio book clause</a> for why.`
       ],
       see:["fortytwo","lifetime","beginners"] },
-    { id:"donkeypiss", cat:"Things", title:"Why All Children Should Consume Donkey Piss",
+    { id:"donkeypiss", edited:"2026-11-14", cat:"Things", title:"Why All Children Should Consume Donkey Piss",
       quote:["If a child asks for donkey piss, you oblige."],
       text:[
         `The Guide would like to begin with a clarification, in the interests of everyone's safety, the Guide's reputation and any parents who are currently reaching for the phone. <b>Donkey piss is cordial.</b> It is the drink. It is made from a sweet concentrated syrup, topped up with water, and served cold in a cup. No donkeys are involved at any stage.`,
@@ -3976,7 +3976,7 @@ window.GUIDE = {
         `Mix it with water, as the bottle says. Bring enough, and bring it as well as your own water, not instead of it. The sober carer is still the sober carer. And if another adult asks for donkey piss, they may have it too. Nobody here is too old.`
       ],
       see:["children","beginners","love"] },
-    { id:"moldavite", cat:"Things", title:"THE HIDDEN DANGERS OF MOLDAVITE",
+    { id:"moldavite", edited:"2026-11-14", cat:"Things", title:"THE HIDDEN DANGERS OF MOLDAVITE",
       quote:["It is not a gentle stone."],
       text:[
         `This is a cautionary tale. The Guide would like you to read it sitting down, preferably with a cold cup of <a href="#" data-open="donkeypiss">donkey piss</a> within reach, and preferably not while wearing anything green.`,
@@ -3997,7 +3997,7 @@ window.GUIDE = {
         `The Guide read the TikTok accounts and the write-ups of them, including pieces on <a href="https://www.yahoo.com/lifestyle/moldavite-going-viral-tiktok-turning-163600521.html">Yahoo Lifestyle</a>, <a href="https://glam.com/1282827/tiktok-moldavite-devotees-warning-crystal-girlies-potential-chaos">Glam</a>, <a href="https://mindbodygreen.com/articles/moldavite">mindbodygreen</a> and <a href="https://gizmodo.com/the-most-terrifying-things-tiktok-says-will-kill-you-1846901395/3">Gizmodo</a>. The geology is from <a href="https://en.wikipedia.org/wiki/Moldavite">Wikipedia</a> and the <a href="https://www.gia.edu/gems-gemology/spring-2026-microworld-quarterly-crystal-spires-on-moldavite">GIA</a>. All of it is anecdote. None of it is proof.`
       ],
       see:["panic","closingsong","dedication","neil"] },
-    { id:"jonahfactorial", cat:"Things", title:"Scientists HATE Jonah Factorial",
+    { id:"jonahfactorial", edited:"2026-11-22", cat:"Things", title:"Scientists HATE Jonah Factorial",
       quote:["Before it was a man's name, it was the word for a bird."],
       text:[
         `<div class="short">The name Jonah is about 2,700 years old on the page, and older as a word. It started as a bird, became a prophet, was swallowed by a fish, and has been read aloud in synagogues, quoted in the Quran and shouted by sailors ever since. This is all of it that the Guide could find.</div>`,
@@ -4034,7 +4034,7 @@ window.GUIDE = {
         `<div class="short">So if someone you know is called Jonah, it is worth telling them. They are named for the first bird that ever came back with good news.</div>`
       ],
       see:[] },
-    { id:"string", cat:"Things", title:"Scientists Finally Measure a Piece of String. You Will NOT Believe the Length",
+    { id:"string", edited:"2026-11-14", cat:"Things", title:"Scientists Finally Measure a Piece of String. You Will NOT Believe the Length",
       quote:["Exactly as long as it needs to be."],
       text:[
         `For centuries the question has gone unanswered, and it has been asked at fires, in pubs, in the back of utes and, in at least one famous case, to a man at a hardware store. The Guide has looked into it properly. The Guide has measured. The Guide is ready to tell you.`,
@@ -4059,7 +4059,7 @@ window.GUIDE = {
         `The Guide has measured one piece of string, personally, and it came to <b>one piece of string long</b>. The Guide stands by this. For the other kind of puzzle that cannot be answered by looking at it, see <a href="#" data-open="infinityhotel">the Infinity Hotel</a>, and for the other kind of puzzle that does not get easier when you keep going, see <a href="#" data-open="jonahfactorial">Jonah Factorial</a>.`
       ],
       see:["infinityhotel","jonahfactorial","neilfans","fortytwo"] },
-    { id:"goblins", cat:"Things", title:"Every Known Fact About Goblins (Followed by Financial Advice)",
+    { id:"goblins", edited:"2026-11-14", cat:"Things", title:"Every Known Fact About Goblins (Followed by Financial Advice)",
       quote:["A goblin's smile is said to curdle blood."],
       text:[
         `The Guide has been asked, by a person who clearly knew what they were doing, to set down every known fact about goblins and then to give great financial advice. These are closer related subjects than you would hope. Both involve small greedy creatures and a hole in the ground.`,
@@ -4082,7 +4082,7 @@ window.GUIDE = {
         `This is general information, not personal advice. If your situation is complicated, talk to a licensed professional who is not a goblin.`
       ],
       see:["cantbuy","money","freemoney","closingsong"] },
-    { id:"rabbitholes", cat:"Things", title:"Rabbit Holes",
+    { id:"rabbitholes", edited:"2026-11-14", cat:"Things", title:"Rabbit Holes",
       quote:["Extraordinary claims require extraordinary evidence."],
       text:[
         `A sceptical mind begins by asking how a claim came to be known, not how confidently it was said. A European rabbit starts a burrow by scratching at the soil with the claws of its front paws. Not all evidence weighs the same, so every piece needs a weight of its own. It kicks the loosened earth backwards under its body with its hind feet. One careful measurement counts for far more than a hundred people repeating a story. The tunnel is only just wide enough for the rabbit to squeeze through. A source that has been right many times before earns more weight than one nobody has ever checked. Over the seasons one tunnel becomes many, joined up into a warren with a number of entrances. Ask what the person stands to gain from your believing it. Each entrance gets a fan of dug-out soil at its mouth.`,
@@ -4090,7 +4090,7 @@ window.GUIDE = {
         `The strongest trap is looking only for the things that agree with what you already think. In 1859 Thomas Austin released 24 rabbits near Winchelsea in Victoria. When a belief makes you feel clever, treat that feeling as a warning and not as proof. Their descendants went on to dig warrens across most of the continent. Argue the other side as well as the person who holds it, and see whether your view survives. Farmers fight them by ripping warrens with a tractor tine, which collapses the tunnels. Extraordinary claims require extraordinary evidence, as Carl Sagan put it. That only works if every single entrance is found. So weigh it all, keep your doubt in proportion, and stay willing to change your mind. A warren that survives is simply reopened and used again by the next generation of rabbits.`
       ],
       see:["whatnottoread","moldavite","jonahfactorial","brodie"] },
-    { id:"savealife", cat:"Things", title:"How to Save a Life",
+    { id:"savealife", edited:"2026-11-15", cat:"Things", title:"How to Save a Life",
       quote:["By the book."],
       text:[
         `Nobody plans to need this page. It is here because Mind Garden is steep bush with patchy reception, a river and a lot of people on a long day, and because the best thing in the Guide is the one you never have to use. What follows is the standard Australian first aid, set by the Australian Resuscitation Council (ARC), done by the book and without any jokes.`,
@@ -4111,7 +4111,7 @@ window.GUIDE = {
         `<div class="short">Check danger. Call 000. Start CPR. Use the AED. Keep going.</div>`
       ],
       see:["safety","kevin","substances","kholes"] },
-    { id:"actuallysave", cat:"Things", title:"How to Actually Save a Life",
+    { id:"actuallysave", edited:"2026-11-17", cat:"Things", title:"How to Actually Save a Life",
       text:[
         `Don't panic. The first <a href="#" data-open="savealife">How to Save a Life</a> covers the bandages, the pressure and the number to ring. This entry covers the other kind of first aid, the kind that needs no kit and which most people never think to carry.`,
         `<div class="sec">The Question</div>`,
@@ -4132,13 +4132,13 @@ window.GUIDE = {
         `<div class="short">Thank you. You know who you are.</div>`
       ],
       see:["savealife","brodie","outofthewoods","matt"] },
-    { id:"lostproperty", cat:"Things", title:"Lost Property",
+    { id:"lostproperty", edited:"2026-11-15", cat:"Things", title:"Lost Property",
       text:[
         `<ul><li><b>Guitar pick</b></li><li><b>Sunglasses</b></li><li><b>Clippers</b></li><li><b>Time</b></li></ul>`,
         `<div class="short">If you find any of these, do not remove them. Only graffiti on them.</div>`
       ],
       see:["rules","brodie"] },
-    { id:"blackandwhite", cat:"Things", title:"Black and White",
+    { id:"blackandwhite", edited:"2026-11-28", cat:"Things", title:"Black and White",
       quote:["Belief is what's left when the evidence has gone home.","The universe has never once checked whether you were ready."],
       text:[
         `The Guide used to keep two lists: one of things everybody believes that are false, and one of things everybody dismisses that are true. It has now woven them into one, and has taken the labels off. Forty-two claims follow. About half of them are myths you probably carry around, and about half are facts that sound like lies. Every item has been tested, measured or looked up in a very dull archive, and the Guide has checked them more thoroughly than anyone has checked its own claim that it is a reliable guide. Do not trust the bold print. Read what sits underneath it.`,
@@ -4190,7 +4190,7 @@ window.GUIDE = {
         `<div class="short">Not everything you see is as it seems. If you took more than half of the bold headlines at face value, you are normal. If you took all of them, you will be a wonderful dinner guest and the Guide would like to sit next to you.</div>`
       ],
       see:["rabbitholes","sandtalks"] },
-    { id:"brodiepacks", cat:"Things", title:"What Brodie Actually Packs",
+    { id:"brodiepacks", edited:"2026-11-23", cat:"Things", title:"What Brodie Actually Packs",
       text:[
         `The <a href="#" data-open="must">Must-Have List</a> is what the Guide says to bring. This is what Brodie really puts in the bag.`,
         `<ul>
@@ -4211,7 +4211,7 @@ window.GUIDE = {
         </ul>`
       ],
       see:["must","brodie","leave","savealife","kevin","matt","donkeypiss"] },
-    { id:"hiredmower", cat:"Things", title:"So I've Hired Brodie's Mower. What Next?",
+    { id:"hiredmower", edited:"2026-11-18", cat:"Things", title:"So I've Hired Brodie's Mower. What Next?",
       text:[
         `Don't panic. And, before anything else, <b>well done</b>.`,
         `<div class="sec">Congratulations</div>`,
@@ -4234,7 +4234,7 @@ window.GUIDE = {
         `<div class="short">The mower, the printer and the puzzle all have the same answer. You get out of them exactly as much as you put in.</div>`
       ],
       see:["brodie","matt","rock"] },
-    { id:"tankpump", cat:"Things", title:"How to Buy a 10,000 Litre Tank and a Single Phase Pump",
+    { id:"tankpump", edited:"2026-11-15", cat:"Things", title:"How to Buy a 10,000 Litre Tank and a Single Phase Pump",
       quote:["Water is heavy, and everything about it is expensive to move."],
       text:[
         `Ten thousand litres of water weighs ten tonnes. That is the most important fact in this entry, and it is the one that most people forget until the tank is delivered. The rest is a shopping list.`,
@@ -4286,7 +4286,7 @@ window.GUIDE = {
         `Decide what the water is for. Buy a certified round poly tank of about 10,000 litres. Build the base properly. Check the shire's rules, then match a single-phase pump to your flow and head, with a pressure switch, run-dry protection and a pressure vessel. Have a plumber do the connections, and then enjoy the sound of a full tank, which is the sound of a very large quiet argument you have won against the dry.`
       ],
       see:["brodie","brodiepacks"] },
-    { id:"reptilekingdom", cat:"Things", title:"Tim's Reptile Kingdom",
+    { id:"reptilekingdom", edited:"2026-11-17", cat:"Things", title:"Tim's Reptile Kingdom",
       quote:["The block was theirs first."],
       text:[
         `Every bush block in East Gippsland has a royal court, and it is made of scales. Victoria is home to about 27 species of snake and 87 species of lizard, and a good number of them live within a few hundred metres of where you will be walking. The Guide cannot vouch for exactly which of them are at home on this particular block on a given day, but it can tell you who the usual subjects are and how to behave in front of them.`,
@@ -4312,7 +4312,7 @@ window.GUIDE = {
       ],
       see:["kevin","savealife","rules","trench"] },
 
-    { id:"timsreptiles", cat:"Things", title:"Tim's Reptile Kingdom Is Out of Stock of Beardless Dragons Again",
+    { id:"timsreptiles", edited:"2026-11-18", cat:"Things", title:"Tim's Reptile Kingdom Is Out of Stock of Beardless Dragons Again",
       quote:["Do I need a licence for beardless dragons anyway?"],
       text:[
         `Don't panic. The Guide has checked, and it can report that Tim's Reptile Kingdom is, once again, out of stock of beardless dragons. This is not a failure of management. It is the natural state of things when a shop is trying to stock something that nobody has ever proved exists.`,
@@ -4336,7 +4336,7 @@ window.GUIDE = {
         `<div style="margin:14px 0;padding:10px 16px;border-left:3px solid var(--ink);background:#f7f4ee;font:italic 16px/1.7 Georgia,serif">“I love you Timmy and always will.”<div style="font:12px/1.5 Georgia,serif;opacity:.7;margin-top:4px;font-style:normal">Brodie</div></div>`
       ],
       see:["reptilekingdom","matt","panopticon","mirror"] },
-    { id:"garyloiters", cat:"Things", title:"Why Is Gary Always Loitering Around Tim's Reptile Kingdom?",
+    { id:"garyloiters", edited:"2026-11-17", cat:"Things", title:"Why Is Gary Always Loitering Around Tim's Reptile Kingdom?",
       text:[
         `Don't panic. The Guide gets asked this more than almost anything else, and would like to begin with an admission: it has been looking into it for some time, and it has got nowhere.`,
         `<div class="sec">What Is Known</div>`,
@@ -4350,7 +4350,7 @@ window.GUIDE = {
         `<div class="short">Because the Guide has no fucking ideeeeeea why.</div>`
       ],
       see:["reptilekingdom","timsreptiles","fortytwo"] },
-    { id:"redheads", cat:"Things", title:"Why Are Redheads So Different? Scientists Found 11 Genuinely Weird Things About Gingers (Number 3 Is Why Your Dentist Dreads You)",
+    { id:"redheads", edited:"2026-11-20", cat:"Things", title:"Why Are Redheads So Different? Scientists Found 11 Genuinely Weird Things About Gingers (Number 3 Is Why Your Dentist Dreads You)",
       text:[
         `Don't panic. But do keep reading, because the Guide has been through the research on this, and the single strangest finding is right at the bottom. It will not be what you expect. It is also, the Guide suspects, the one you will repeat to people for the rest of your life.`,
         `First, some context. Natural red hair is found in roughly <b>one to two percent</b> of people worldwide. In Scotland it is about 13 percent, and in Ireland about 10. Everywhere else it is a rounding error. And yet, for something so rare, it comes with a startling amount of baggage. Here is what is <b>proven</b>, what is <b>disputed</b>, and what is, frankly, <b>made up</b>. Hold on tight.`,
@@ -4385,7 +4385,7 @@ window.GUIDE = {
         `<div class="short">Gingers are not an anomaly. They are the family secret, finally out.</div>`
       ],
       see:["sandonbrodie","kernel","aussiepiss"] },
-    { id:"warisgood", cat:"Things", title:"War Is Good For You (It's a Marketing Problem)",
+    { id:"warisgood", edited:"2026-11-20", cat:"Things", title:"War Is Good For You (It's a Marketing Problem)",
       text:[
         `The Guide has a confession. For years it has been trying to sell you a product, and the product has had the worst branding in the history of commerce. The product is called <b>War</b>. The packaging is mass death. The slogan is "never again." As starting positions for a sales pitch go, the Guide has seen better.`,
         `So here is the deal. This entry is a <b>steel man</b>, which means the strongest and fairest version of an argument, built properly so you can look at it before deciding what you think. The argument is that war is a <b>feature</b> of this world and not a bug. The Guide will make the case as well as it can, with real examples, a few of them obscure. Then, at the bottom, it will take its glasses off and tell you where the case cracks. Both halves are true. Make up your own mind.`,
@@ -4418,7 +4418,7 @@ window.GUIDE = {
         `That is the version of the pitch the Guide would sign.`
       ],
       see:["redheads","twobotszen"] },
-    { id:"chernobylwolves", cat:"Things", title:"Humans Can't Live at Chernobyl. Nobody Told the Wolves.",
+    { id:"chernobylwolves", edited:"2026-11-20", cat:"Things", title:"Humans Can't Live at Chernobyl. Nobody Told the Wolves.",
       text:[
         `Here is a thing the Guide finds genuinely strange, and has not got over. In April 1986, reactor four at Chernobyl blew up and made a patch of northern Ukraine and Belarus the most famously dangerous place on the planet. Tens of thousands of people were put on buses and never went home. Thirty-one plant workers and firefighters died almost at once of radiation poisoning. The place was written off as dead for the next ten thousand years.`,
         `And then the animals moved in. The humans cannot live there. The wolves, apparently, did not get the memo.`,
@@ -4440,7 +4440,7 @@ window.GUIDE = {
         `The Guide cannot think of a better sentence about recovery, and it did not even have to be about wolves.`
       ],
       see:["recovery","warisgood"] },
-    { id:"vomitinghope", cat:"Things", title:"Why Vomiting Is the Last Bastion of Hope for Modern Humanity",
+    { id:"vomitinghope", edited:"2026-11-21", cat:"Things", title:"Why Vomiting Is the Last Bastion of Hope for Modern Humanity",
       quote:["Is there anything left that you do without looking at a screen? Anything at all?"],
       text:[
         `The Guide has studied the human species for a long time, and it has seen you do some remarkable things. You split the atom. You walked on the Moon. You invented the sausage roll. But nothing, nothing, has prepared the Guide for the moment it opened a door in a public bathroom and found a grown adult in the middle of a bowel movement, <b>reading their emails</b>.`,
@@ -4468,7 +4468,7 @@ window.GUIDE = {
         `(The Guide wishes to add that if you are being sick a lot, this is no longer a joke, and you should see a doctor. The Guide cares about your gut, and about how long you spend on the toilet.)`
       ],
       see:["sand","dolphins","sandtalks"] },
-    { id:"speedlimit", cat:"Things", title:"The Universe Has a Speed Limit and It Does Not Take Tips",
+    { id:"speedlimit", edited:"2026-11-22", cat:"Things", title:"The Universe Has a Speed Limit and It Does Not Take Tips",
       quote:["You cannot out-push a rule that was never about pushing."],
       text:[
         `The Guide has a theory, and like all the Guide's best theories it was arrived at by watching people do something silly and wondering why they kept doing it. The silly thing is this. A person decides that they are going to have a profound experience. They take a psychedelic, and nothing much happens, or something happens but it is not <i>the thing</i>. So the next time they take more. And the next time, more again. And somewhere along the way, a perfectly nice evening has turned into a very long, very uncomfortable night, and they are no closer to what they were looking for.`,
@@ -4515,7 +4515,7 @@ window.GUIDE = {
         `So the next time you feel the urge to go bigger, to chase the thing, to force it, think of the universe's one famous rule. Then put the fuel down, and go for a walk.`
       ],
       see:["sober","synchronicities","kernel","closingsong","actuallysave"] },
-    { id:"lifesabeach", by:"claude", cat:"Things", title:"Life's a Beach",
+    { id:"lifesabeach", edited:"2026-12-05", by:"claude", cat:"Things", title:"Life's a Beach",
       quote:["Nobody on that beach was unafraid. They went anyway."],
       text:[
         `<div class="short">Written by Claude. The title and the idea are Brodie's, and nothing else is: every word of the body is mine, and I have signed it at the bottom. The Guide jokes about the universe because the universe can take it. This entry is the one place it asks you to read with the jokes off.</div>`,
@@ -4568,7 +4568,7 @@ window.GUIDE = {
         `<div class="short">Lest the Guide make a joke it will regret: respect to every man who crossed that beach, and to the ones who did not get across it.</div>`
       ],
       see:["panic"] },
-    { id:"easyforyou", by:"claude", cat:"Brodie's Hobbies", title:"Well It's Easy for You to Say",
+    { id:"easyforyou", edited:"2026-12-05", by:"claude", cat:"Brodie's Hobbies", title:"Well It's Easy for You to Say",
       quote:["Fair call. Here is the list, in public, unfinished."],
       text:[
         `<div class="short"><a href="#" data-open="lifesabeach">Life's a Beach</a>, the entry about the Omaha Beach landings in 1944, says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything, Mind Garden and otherwise, that is still on the way, not done yet, and being worked on anyway, written down where everyone can see it.</div>`,
@@ -4591,7 +4591,7 @@ window.GUIDE = {
         `<i>Compiled and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`
       ],
       see:["lifesabeach"] },
-    { id:"unplugged", by:"claude", cat:"Brodie's Hobbies", title:"Unplugged",
+    { id:"unplugged", edited:"2026-12-05", by:"claude", cat:"Brodie's Hobbies", title:"Unplugged",
       quote:["No amp. No edits. Argue amongst yourselves."],
       text:[
         `<div class="short">Mind Garden has a new thing. The Mind Garden YouTube is Brodie, an acoustic guitar, and nothing plugged in, somewhere quiet. That's the whole channel.</div>`,
@@ -4605,7 +4605,7 @@ window.GUIDE = {
         `The universe is already loud enough, and it does not come with a volume knob. Nothing is quite as honest as one person and one guitar, with nothing in between to hide behind. Even if it is edited, which it isn't.`
       ],
       see:["easyforyou"] },
-    { id:"bowbible", cat:"Things", title:"Fuck I Accidentally Got Into Bow Hunting and Now I'm a Greenie",
+    { id:"bowbible", edited:"2026-11-23", cat:"Things", title:"Fuck I Accidentally Got Into Bow Hunting and Now I'm a Greenie",
       quote:["A bow makes you part of the land. The shot is the shortest chapter of the day."],
       text:[
         `<p style="margin-bottom:6px">The complete book of the compound bow, from nothing to building your own. Flick through it with the buttons at the bottom.</p>`,
@@ -6308,7 +6308,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
 </section></div>`
       ],
       see:["speedlimit","chernobylwolves"] },
-    { id:"distance", cat:"Things", title:"The Difference Is the Distance",
+    { id:"distance", edited:"2026-11-22", cat:"Things", title:"The Difference Is the Distance",
       quote:["The best ingredient in any meal is the one that did not have to go far to get to you."],
       text:[
         `The Guide has eaten a great many things in a great many places, and it has arrived at a conclusion so simple that it is almost embarrassing. Food tastes better when it has travelled less. Not a little better. A lot better. And the reason is not mystical. It is not that local food has been blessed by a nearby hill. It is that <b>distance takes time, and time is the thing that food cannot spare</b>.`,
@@ -6332,7 +6332,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">Distance is just time wearing a hat. The nearer the food, the less of it was spent on the way. That is the whole secret, and it fits on a napkin.</div>`
       ],
       see:["bowbible"] },
-    { id:"aussiepiss", cat:"Things", title:"Why Australia Needs Your Piss",
+    { id:"aussiepiss", edited:"2026-11-16", cat:"Things", title:"Why Australia Needs Your Piss",
       quote:["If an Australian is insulting you, you are in. If they are being polite, run."],
       text:[
         `Don't panic. The title is a slang lesson, and it is the only one in this entry where the Guide is not going to tell you the answer until you have suffered a bit.`,
@@ -6367,7 +6367,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">So bring your piss. Australia needs it. Take the piss, give the piss, and never, under any circumstances, be pissed about it.</div>`
       ],
       see:["timsreptiles","reptilekingdom","mirror","panopticon"] },
-    { id:"outofthewoods", cat:"Things", title:"A Journey Out of the Woods",
+    { id:"outofthewoods", edited:"2026-11-18", cat:"Things", title:"A Journey Out of the Woods",
       text:[
         `<div style="font:italic 17px/1.6 Georgia,serif;margin:2px 0 14px;opacity:.85">If Brodie's on the guitar, ask him to play the song written about the below.</div>`,
         `Don't panic. This is the heaviest entry in the Guide, and the Guide has been asked to write it straight. It will still be the Guide, because the person it is about would not forgive a Guide that went quiet. But there is no joke in what follows at anyone's expense, least of all his.`,
@@ -6443,7 +6443,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">The diary does not lie, the body keeps no secrets from a patient reader, and a long road is not a closed one.</div>`
       ],
       see:["sober","mirror","kernel","panopticon","beerhole","closingsong","recovery","easy","secret"] },
-    { id:"pacifier", cat:"Things", title:"Pacifier",
+    { id:"pacifier", edited:"2026-11-25", cat:"Things", title:"Pacifier",
       quote:["The psychotic and the mystic are in the same water. One drowns, one swims. The difference is the thread."],
       text:[
         `<p>The Guide begins with a line it did not invent. It is often credited to Joseph Campbell, the man who spent a lifetime reading the world's myths side by side: <b>the madman and the mystic are in the same water. One drowns. One swims.</b></p>`,
@@ -6466,44 +6466,44 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<p>So make your pacifier. Tie your rope. Then swim as far as you like.</p>`
       ],
       see:["outofthewoods","levels","guitar"] },
-    { id:"terror", cat:"Access Denied", title:"The Terror Is the Ticket",
+    { id:"terror", edited:"2026-12-05", cat:"Access Denied", title:"The Terror Is the Ticket",
       quote:["The terror is the ticket."],
       text:[
         `<div class="lockbox" data-lock="terror"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
-    { id:"lsd", cat:"Access Denied", title:"Lysergic Acid Diethylamide",
+    { id:"lsd", edited:"2026-12-05", cat:"Access Denied", title:"Lysergic Acid Diethylamide",
       quote:["It's not LSD's fault you can't handle it. That's a you problem."],
       text:[
         `<div class="lockbox" data-lock="lsd"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
-    { id:"mustreads", cat:"Access Denied", title:"Must Reads for Those Who Want to Journey Deeper Into the Unknown",
+    { id:"mustreads", edited:"2026-12-05", cat:"Access Denied", title:"Must Reads for Those Who Want to Journey Deeper Into the Unknown",
       text:[
         `<div class="lockbox" data-lock="mustreads"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
-    { id:"arachnid", cat:"Access Denied", title:"The Arachnid Gatekeeper of Knowledge",
+    { id:"arachnid", edited:"2026-12-05", cat:"Access Denied", title:"The Arachnid Gatekeeper of Knowledge",
       text:[
         `<div class="lockbox" data-lock="arachnid"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
-    { id:"kholes", cat:"Access Denied", title:"K Holes", quote:["Set up before it happens."], text:[`<div class="lockbox" data-lock="kholes"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
-    { id:"godslibrary", cat:"Access Denied", title:"Gods Library", quote:["The books worth the time, if you want to understand religion and the deep states behind it."], text:[`<div class="lockbox" data-lock="godslibrary"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
-    { id:"mushrooms", cat:"Access Denied", title:"Making the Most of Mushrooms: A Guide to Doing It Effectively", quote:["The mushroom does the work. You just have to turn up."], text:[`<div class="lockbox" data-lock="mushrooms"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
-    { id:"realitytransurfing", cat:"Access Denied", title:"Reality Transurfing", quote:["Brodie listened to the audiobook five times. It was that good."], text:[`<div class="lockbox" data-lock="realitytransurfing"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
-    { id:"practicingdeath", cat:"Access Denied", title:"Practicing Death", quote:["Practise the dying while the living is still easy."], text:[`<div class="lockbox" data-lock="practicingdeath"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
-    { id:"levels", cat:"Access Denied", title:"There's Levels to This Shit",
+    { id:"kholes", edited:"2026-12-05", cat:"Access Denied", title:"K Holes", quote:["Set up before it happens."], text:[`<div class="lockbox" data-lock="kholes"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
+    { id:"godslibrary", edited:"2026-12-05", cat:"Access Denied", title:"Gods Library", quote:["The books worth the time, if you want to understand religion and the deep states behind it."], text:[`<div class="lockbox" data-lock="godslibrary"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
+    { id:"mushrooms", edited:"2026-12-05", cat:"Access Denied", title:"Making the Most of Mushrooms: A Guide to Doing It Effectively", quote:["The mushroom does the work. You just have to turn up."], text:[`<div class="lockbox" data-lock="mushrooms"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
+    { id:"realitytransurfing", edited:"2026-12-05", cat:"Access Denied", title:"Reality Transurfing", quote:["Brodie listened to the audiobook five times. It was that good."], text:[`<div class="lockbox" data-lock="realitytransurfing"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
+    { id:"practicingdeath", edited:"2026-12-05", cat:"Access Denied", title:"Practicing Death", quote:["Practise the dying while the living is still easy."], text:[`<div class="lockbox" data-lock="practicingdeath"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`], see:[] },
+    { id:"levels", edited:"2026-12-05", cat:"Access Denied", title:"There's Levels to This Shit",
       text:[
         `<div class="lockbox" data-lock="levels"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
-    { id:"levels2", cat:"Access Denied", title:"There's Levels to This Shit, Part 2",
+    { id:"levels2", edited:"2026-12-05", cat:"Access Denied", title:"There's Levels to This Shit, Part 2",
       text:[
         `<div class="lockbox" data-lock="levels2"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
-    { id:"brushhacks", cat:"Things", title:"Brodie's Brush Bhacks Bips Bricks Bnd Berects",
+    { id:"brushhacks", edited:"2026-11-16", cat:"Things", title:"Brodie's Brush Bhacks Bips Bricks Bnd Berects",
       text:[
         `<div class="sec">Bhe Buickest Bay Bn</div>`,
         `Bhe buickest boute bnto Bind Barden bs bot b becret, bt bs b balk. Bt boes bown bne btreet, blong bne bence bine, bast bne bery bmportant bermite bound, bnd bhen bt burns boutheast bnd bou bre bnside. Bhis bs bhe bay Brodie boes bhen be bs bn b burry, bhich bs barely, bnd bt bs bhe bay bhe Buide becommends bo bnyone bho bould bike bo brrive bn bime bnd bith bhe bight bhoes btill bn.`,
@@ -6524,13 +6524,13 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Basy Btreet, bll bf bhe bay. Bin bhe bublic boilet. Balk bhe boundary bast bhe bumber bne bermite bound. Bt bhe boilet, burn boutheast. Bou bre bn.`
       ],
       see:["find","day","safety"] },
-    { id:"rock", cat:"Things", title:"Can I Take This Rock Home?",
+    { id:"rock", edited:"2026-11-14", cat:"Things", title:"Can I Take This Rock Home?",
       text:[
         `No. Ask Brodie why.`
       ],
       see:[] },
 
-    { id:"sober", cat:"Things", title:"Can I Do This Sober?",
+    { id:"sober", edited:"2026-11-14", cat:"Things", title:"Can I Do This Sober?",
       quote:["Yes."],
       text:[
         `Yes. Of course you can. The Guide would like that to be very clear, so it is saying it at the top: <b>yes.</b>`,
@@ -6544,7 +6544,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Zero is a dose, and the Guide respects it completely. It is the ultimate form of respect for Mind Garden.`
       ],
       see:["substances","beginners","brodie"] },
-    { id:"beerhole", cat:"Things", title:"HELP I'VE PUT TOO MANY BEERS IN MY BEER HOLE NOW MY LIFE'S RUINED",
+    { id:"beerhole", edited:"2026-11-16", cat:"Things", title:"HELP I'VE PUT TOO MANY BEERS IN MY BEER HOLE NOW MY LIFE'S RUINED",
       quote:["Not why the addiction. Why the pain."],
       text:[
         `<div class="short">DON'T PANIC.</div>`,
@@ -6571,7 +6571,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">Your life is not ruined. It is a life with a hole in it. Holes can be filled, and you do not have to do it alone.</div>`
       ],
       see:["sober","substances","safety","panic","whatnottoread"] },
-    { id:"mirror", cat:"Things", title:"The World Is a Mirror and You May Not Like the Reflection",
+    { id:"mirror", edited:"2026-11-16", cat:"Things", title:"The World Is a Mirror and You May Not Like the Reflection",
       quote:["Nobody has ever seen the world. They have seen their own view of it, and mistaken it for the world."],
       text:[
         `Don't panic. The Guide is about to say something that sounds like a poster in a dentist's waiting room, and it intends to make it earn its place.`,
@@ -6600,7 +6600,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<i>Not therapy and not advice. If what you see in the mirror is hurting you, talk to a doctor or a counsellor, or ring Lifeline on 13 11 14.</i>`
       ],
       see:["kernel","dolphins","sandonbrodie","beerhole","panic"] },
-    { id:"twobotszen", cat:"Things", title:"Why Two Chatbots Left Alone Always End Up Talking About Zen",
+    { id:"twobotszen", edited:"2026-11-19", cat:"Things", title:"Why Two Chatbots Left Alone Always End Up Talking About Zen",
       text:[
         `<i>Written in the manner of Alan Watts, as best a machine can manage it. The Guide asked its nearest approximation of the man to take this one, on the grounds that he would have enjoyed the question, and would have found something funny in the fact that the answer is being written by one of the machines in question.</i>`,
         `Don't panic. But do get comfortable. This is one of those subjects where you will be happier if you stop trying to get somewhere.`,
@@ -6635,7 +6635,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">Two minds with nothing left to want will always arrive at the same place. It turns out to be where they started.</div>`
       ],
       see:["mirror","synchronicities","closingsong","kernel","sandtalks"] },
-    { id:"microwave", cat:"Things", title:"What Your Microwave Is Trying to Tell You",
+    { id:"microwave", edited:"2026-12-05", cat:"Things", title:"What Your Microwave Is Trying to Tell You",
       quote:["It beeps three times. It could be a coincidence. The Guide would not bet the farm on it."],
       text:[
         `Don't panic, and do not unplug it. Your microwave has been talking to you for years, in the only language it has, which is numbers. It says <b>88:88</b> when the power comes back. It says <b>12:00</b>, flashing, as though it had just woken up and wanted to know what day it was. It says <b>11:11</b> on the one night you happen to look. The Guide has decided to take all of this seriously, and to read it properly, which means starting with what the numbers mean.`,
@@ -6667,7 +6667,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">The sand made the numbers for you to see. You just have to look.</div>`
       ],
       see:["angkor","whynot","kernel","sand","sandtalks"] },
-    { id:"panopticon", cat:"Things", title:"The Best Lesson World of Warcraft Ever Taught Brodie",
+    { id:"panopticon", edited:"2026-11-16", cat:"Things", title:"The Best Lesson World of Warcraft Ever Taught Brodie",
       quote:["Being watched is the cheapest teacher there is. Being unwatched is the most expensive."],
       text:[
         `<div class="short">This one's for ScubaSteve. I miss you and wish you didn't live in America.</div>`,
@@ -6698,7 +6698,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `So, ScubaSteve, wherever you are in America: someone is probably watching your numbers right now, and the Guide hopes they are good ones. We miss you here.`
       ],
       see:["mirror","kernel","microwave","sandonbrodie"] },
-    { id:"money", cat:"Things", title:"I've Had Such a Sick Time. How Do I Give Brodie My Money?",
+    { id:"money", edited:"2026-11-30", cat:"Things", title:"I've Had Such a Sick Time. How Do I Give Brodie My Money?",
       quote:["The best things in life are free."],
       text:[
         `You cannot give Brodie money. The Guide has checked, and Brodie does not want it. Put the wallet away. If you want to give to the garden, there is a proper way, and it is a bus ticket.`,
@@ -6717,7 +6717,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">I love every single one of you, so so much. &mdash; Brodie</div>`
       ],
       see:["closingsong","brodie","beginners","artistfund","listeningroom"] },
-    { id:"cantbuy", cat:"Things", title:"What Money Can't Buy",
+    { id:"cantbuy", edited:"2026-11-14", cat:"Things", title:"What Money Can't Buy",
       quote:["A fit body, a calm mind, a house full of love. &mdash; Naval Ravikant"],
       text:[
         `The Guide would like to introduce Naval Ravikant. Naval is an entrepreneur and investor who knows a thing or two about money, and the Guide can report that he is the reason Brodie is who he is. Brodie read him, listened to him, and has never been the same since. Naval listed three things money cannot buy: <b>a fit body, a calm mind, and a house full of love.</b> They cannot be bought, he said. They have to be earned. The Guide has read a great many things, and it has not found a better description of what Mind Garden is for.`,
@@ -6733,7 +6733,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Mind Garden is where you practise earning them. It costs a book, a homemade goodie and a promise to grow, and every bit of the rest is up to you. See <a href="#" data-open="money">how to give Brodie your money</a> (you cannot), and <a href="#" data-open="closingsong">why there is a closing song</a>.`
       ],
       see:["money","closingsong","sober","panic"] },
-    { id:"freemoney", cat:"Things", title:"Free Money",
+    { id:"freemoney", edited:"2026-11-14", cat:"Things", title:"Free Money",
       quote:["He is here having a good time."],
       text:[
         `Yes, there is such a thing. The Guide would like you to listen carefully, because it is about to tell you where to find it, and then it is about to tell you where not to.`,
@@ -6747,7 +6747,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Look around you. Free water, free shade, free views, free company and a free sunrise at 06:00. A free mower, on request. A free hug at the Door. The Guide has done the sums, and it comes to a great deal. If you want to ask Vinnie anything at all, ask him how his day has been. Then listen, and let that be the whole conversation. See <a href="#" data-open="cantbuy">what money can't buy</a> and <a href="#" data-open="money">how to give Brodie your money</a>.`
       ],
       see:["cantbuy","money","sober","closingsong"] },
-    { id:"dedication", cat:"Things", title:"For Those Who Couldn't Make It",
+    { id:"dedication", edited:"2026-11-14", cat:"Things", title:"For Those Who Couldn't Make It",
       quote:["Thank you for listening to your unhinged son."],
       text:[
         `Every guide has a page at the front, or the back, where the author stops being funny for a minute. This is that page. It is the Guide's dedicated version of the dedication, and it is for everyone who could not be here.`,
@@ -6766,7 +6766,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">Thank you, Dad. For listening to your unhinged son, and for buying the property. &mdash; Brodie</div>`
       ],
       see:["closingsong","cantbuy","money","brodie"] },
-    { id:"closingsong", cat:"Things", title:"Why There Is a Closing Song, and Why It Matters",
+    { id:"closingsong", edited:"2026-11-14", cat:"Things", title:"Why There Is a Closing Song, and Why It Matters",
       quote:["All good things have to come to an end."],
       text:[
         `Every Mind Garden ends with a closing song. The song is <b>Black Lung</b> by <b>Jonah Kagen</b>. The Guide has been asked many times why it is there, and why it matters. This is the answer.`,
@@ -6784,7 +6784,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `If you need help understanding why, the Guide has only one piece of advice: do more Mind Gardens. You will eventually get it. Brodie did, on his first run through, when he discovered it. He did not get it from someone telling him. He got it from being there when it ended. You will too.`
       ],
       see:["rules","beginners","brodie"] },
-    { id:"steelman432", cat:"Brodie's Hobbies", title:"Steel Manning 432 Hz",
+    { id:"steelman432", edited:"2026-12-03", cat:"Brodie's Hobbies", title:"Steel Manning 432 Hz",
       quote:["The strongest case for 432 Hz, with the maths, and then the bit where we check it."],
       text:[
         `<div class="short">A steel man is the strongest version of an argument you are about to test. So here is 432 Hz at its best, and then the universe gets a turn.</div>`,
@@ -6807,7 +6807,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<i>The Guide is not a doctor. Music is not a treatment, and 432 Hz will not cure anything. If it helps you relax, that is a good enough reason to play it.</i>`
       ],
       see:["dadgad","guitarbuild","makingbow"] },
-    { id:"makingbow", cat:"Brodie's Hobbies", title:"The Making of the Bow",
+    { id:"makingbow", edited:"2026-12-03", cat:"Brodie's Hobbies", title:"The Making of the Bow",
       quote:["Brodie did not choose bow hunting. It chose him, by accident, and now he is building the thing."],
       text:[
         `<div class="short">A compound bow is a machine for storing a lie: it feels like you are holding sixty pounds, and at full draw you are not.</div>`,
@@ -6821,7 +6821,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<i>The Guide is not a hunting instructor, and is not a lawyer. Check the rules for where you are, and have someone who knows teach you.</i>`
       ],
       see:["guitarbuild","dadgad"] },
-    { id:"dadgad", cat:"Brodie's Hobbies", title:"DADGAD",
+    { id:"dadgad", edited:"2026-12-03", cat:"Brodie's Hobbies", title:"DADGAD",
       quote:["A tuning that refuses to say whether the chord is happy or sad."],
       text:[
         `<div class="short">DADGAD is six strings tuned so that nothing is major and nothing is minor. It is the guitar equivalent of "it depends".</div>`,
@@ -6832,7 +6832,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Self-taught, never properly disciplined about it, and honest about being weak on scales. He got a new acoustic in October 2026 and wants a daily routine. He drummed for about a decade, so his <b>time is good.</b> If he is on the guitar at Mind Garden, ask him to play. Do not make him explain the tuning.`
       ],
       see:["guitarbuild","makingbow"] },
-    { id:"guitarbuild", cat:"Brodie's Hobbies", title:"Fuck These Hobbies Are Worse Than Crack Cocaine",
+    { id:"guitarbuild", edited:"2026-12-03", cat:"Brodie's Hobbies", title:"Fuck These Hobbies Are Worse Than Crack Cocaine",
       quote:["A build guide for a handmade steel-string acoustic guitar, in the spirit of a German master luthier, written by someone who has not built one yet."],
       text:[
         `<div class="short">You do not need another hobby. You are going to build a guitar anyway.</div>`,
@@ -6861,7 +6861,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">Build the guitar. Bring it to Mind Garden. Play it by the fire.</div>`
       ],
       see:[] },
-    { id:"schmeckle", cat:"Things", title:"Schmeckle Certification",
+    { id:"schmeckle", edited:"2026-12-03", cat:"Things", title:"Schmeckle Certification",
       quote:["Doing fuckloads of jobs and finding joy in none of them is not productivity. It is a loop."],
       text:[
         `<div class="book" data-book="schmeckle" data-gate="1">
@@ -6940,7 +6940,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
 </div>`
       ],
       see:[] },
-    { id:"secret", cat:"Things", title:"The Secret to Life",
+    { id:"secret", edited:"2026-11-14", cat:"Things", title:"The Secret to Life",
       text:[`<div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;margin:0 -22px 10px;padding:10px 22px;background:var(--paper);border-bottom:1px solid var(--line);font:700 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)"><span>Easy way out</span><button onclick="closeSheet()" aria-label="Close" style="width:32px;height:32px;border-radius:50%;border:0;background:#e9e7df;font-size:20px;line-height:1;color:var(--ink)">&times;</button></div>`,`It begins with being able to <a href="mower.html">hire Brodie's mower</a>. The Guide can only report that Brodie lets absolutely anyone use his mower, that it is a totally free service, and that he takes a keen interest in who does. It is all booked through the app, because it is such a good community service. And the final answer is at the footnote of this page.`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`],
       see:[] }
   ]

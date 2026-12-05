@@ -401,7 +401,7 @@ function openEntry(id){
   (e.see||[]).filter(s=>E[s]).forEach(s=>chips.push(`<button data-open="${s}">${E[s].title}</button>`));
   if(chips.length) h+=`<div class="chips">${chips.join('')}</div>`;
   if(e.cat==='Things'||e.cat==="Brodie's Hobbies"||e.cat==='Access Denied') h+=`<div class="share"><button data-share="${e.id}">Copy link to share</button><span class="sh-msg" role="status"></span></div>`;
-  h+=`<div class="credit">${e.by==='claude'?'Written by Claude, Apprentice Mindgardener (an AI made by Anthropic). Title and idea: Brodie Richardson.':'Made by Brodie, with Claude, an AI made by Anthropic.'}</div>`;
+  h+=`<div class="credit">${e.by==='claude'?'Written by Claude, Apprentice Mindgardener (an AI made by Anthropic). Title and idea: Brodie Richardson.':'Made by Brodie, with Claude, an AI made by Anthropic.'}${e.edited?' Last edited '+new Date(e.edited+'T00:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'})+'.':''}</div>`;
   $('#sheet').innerHTML=h; $('#sheet').classList.toggle('nobar',e.id==='secret'); $('#sheet').scrollTop=0; (function(){const sh=$('#sheet');sh.onscroll=null;if(e.id!=='secret')return;sh.onscroll=()=>{const L=sh.querySelector('.loop');if(!L)return;const H=L.offsetHeight,st=L.offsetTop;if(sh.scrollTop>st+2*H)sh.scrollTop-=H}})(); [...$('#sheet').children].forEach((c,i)=>c.style.animationDelay=(i*70)+'ms');
   initBooks(); rqInit();
   $('#sheet').classList.add('on'); $('#back').classList.add('on'); try{$('main').inert=true;$('#nav').inert=true}catch(e){}
