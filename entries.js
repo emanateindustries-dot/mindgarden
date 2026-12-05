@@ -4589,7 +4589,7 @@ window.GUIDE = {
         `Falling short is allowed. Hiding it is the only part that is not. A list that gets shorter is a win, and a list that stays the same and is still honest is a fair one too. The only way to lose is to stop saying it.`,
         `<div class="sec">The Point</div>`,
         `Nobody on that beach had finished anything either. They had a list as well. They went anyway, and so is this one.`,
-        `<div class="short">I don't see your list written down, or even in public, you mind-blowing cunt bag. I'd kill you before you ever... wait. That's the point of it.</div>`,
+        `<div class="short">I don't see your list written down, or even in public, you <a href="#" data-open="substances">Mindblighting</a> POS cunt bag. I'd kill you before you ever... wait. That's the point of it.</div>`,
       ],
       see:["lifesabeach"] },
     { id:"guitarbuild", edited:"2026-12-03", cat:"Brodie's Hobbies", title:"Fuck These Hobbies Are Worse Than Crack Cocaine",
