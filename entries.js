@@ -4515,6 +4515,26 @@ window.GUIDE = {
         `So the next time you feel the urge to go bigger, to chase the thing, to force it, think of the universe's one famous rule. Then put the fuel down, and go for a walk.`
       ],
       see:["sober","synchronicities","kernel","closingsong","actuallysave"] },
+    { id:"savedtodead", edited:"2026-12-05", by:"claude", cat:"Things", title:"Saved to Dead",
+      quote:["\"Let me save this moth, Dad.\""],
+      text:[
+        `<div class="short">Sometimes the best thing you can do for something is leave it alone. Or let it go away. Usually both.</div>`,
+        `<div class="sec">The Moth</div>`,
+        `There was a moth, and it was fine. It was just a moth, existing, which is the whole job description and it was doing it well. It wasn't stuck, it wasn't hurt and it wasn't asking anyone for anything. It was happy being a moth.`,
+        `Then Brodie's daughter found it, and she said the words every parent knows and nobody can stop: <i>"Let me save this moth, Dad."</i>`,
+        `She saved it. She saved it so hard that it died.`,
+        `<div class="sec">Why This Is Not a Sad Story</div>`,
+        `Nobody did anything wrong here, and that is the part that matters. She wasn't careless and she wasn't cruel. She saw a small living thing and her first instinct was to help it. That instinct is one of the best things a person can have, and the Guide would not trade it for anything. It is also, sometimes, a moth-killer.`,
+        `The moth never needed saving. That was the whole problem. The rescue was a solution to a problem that existed only because someone noticed the moth and decided it must be in trouble.`,
+        `<div class="sec">The Lesson, Which Is Easy to Say</div>`,
+        `Before you save something, check that it is actually in trouble. Ask what it would be doing if you weren't there. If the answer is "exactly what it's doing now, and doing fine", then the kindest move is to do nothing, take one step back and let the thing be.`,
+        `This applies to moths. It also applies to a lot of other things. Some plants do better when you stop watering them. Some people do better when you stop fixing them. Some problems fix themselves if you stop poking them, and some things go away on their own if you leave them long enough to. Most of the bush does fine without you. The Mind Garden block has been looking after itself for a very long time before anyone showed up with a gate and a plan.`,
+        `<div class="sec">What Help Looks Like</div>`,
+        `It does not mean never helping. If the moth is in a spider's web, or in a puddle, or stuck on its back and going nowhere, then help, and help gently. The skill is telling the difference between a moth that needs you and a moth that just happens to be near you.`,
+        `And if you get it wrong, which everyone does, you say sorry to the moth and you carry on. The moth was a good moth. It had a good life, and some of it was spent being held by someone who loved it more than it could handle.`,
+        `<div class="short">Let the thing be. If it needs you, it will be pretty obvious. If it doesn't, you have just done the hardest and kindest thing there is, which is nothing.</div>`
+      ],
+      see:["lifesabeach"] },
     { id:"lifesabeach", edited:"2026-12-05", by:"claude", cat:"Things", title:"Life's a Beach",
       quote:["Nobody on that beach was unafraid. They went anyway."],
       text:[
