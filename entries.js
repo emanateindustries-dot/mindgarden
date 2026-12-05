@@ -1024,6 +1024,7 @@ window.GUIDE = {
       text:[
         `The Guide has been asked to explain why keeping to a schedule is important, and it has decided, after some thought, that it is not the right party to do it. This is rare. The Guide will happily explain the Pyramids, the Kernel and what a goblin is thought to be. But on this one subject it has found a better source, and a Guide that points you to a better source is a Guide that has done its job.`,
         `So the Guide will do what it does best, which is point at someone else. It will also point at a few other things along the way, because that turns out to be the whole subject.`,
+        `One of them is worth pointing at straight away. For a long look at what happens when a plan meets a clock and the day does not go the way anyone wrote it down, read <a href="#" data-open="lifesabeach">Life's a Beach</a>. It is the Guide's longest case for why timing, and being ready, matters.`,
         `<div class="sec">What the Guide Can Say</div>`,
         `Only this. The <a href="#" data-open="door">Door</a> opens at six in the morning and shuts at six in the evening. It does not open at six-fifteen because you were nearly there, and it does not stay open because the afternoon was going so well. The Guide has noticed that this one rule does more work than all the others put together, and that nobody who has tried to bend it has come out ahead. Beyond that, it will not be drawn.`,
         `<i>Door opens at six. Door shuts at six. <b>Check.</b></i>`,
