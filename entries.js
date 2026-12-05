@@ -4570,12 +4570,25 @@ window.GUIDE = {
       text:[
         `<div class="short">The beach entry says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything Mind Garden that is still on the way, not done yet, and being worked on anyway.</div>`,
         `<div class="sec">Not Done Yet</div>`,
-        `<ul><li>Get the next Mind Garden, Tuesday 22 December 2026, up and running with the Door open from 6am to 6pm.</li><li>Run Mind Garden every quarter and keep it going.</li><li>Build the Mind Garden simulation, with the characters in it.</li><li>Get a proper check-in at the Door, with tickets that scan.</li><li>Find photos for the 89 butterfly entry.</li><li>Keep this Guide growing, one entry at a time.</li></ul>`,
+        `<ul><li>Get the next Mind Garden, Tuesday 22 December 2026, up and running with the Door open from 6am to 6pm.</li><li>Run Mind Garden every quarter and keep it going.</li><li>Build the Mind Garden simulation, with the characters in it.</li><li>Get a proper check-in at the Door, with tickets that scan.</li><li>Find photos for the 89 butterfly entry.</li><li>Put up the first unplugged video on the Mind Garden YouTube.</li><li>Keep this Guide growing, one entry at a time.</li></ul>`,
         `<div class="sec">The Point</div>`,
         `Nobody on that beach had finished anything either. They had a list as well. They went anyway, and so is this one.`,
         `<i>Compiled and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`
       ],
       see:["lifesabeach"] },
+    { id:"unplugged", cat:"Brodie's Hobbies", title:"Unplugged",
+      quote:["No amp. No edits. Argue amongst yourselves."],
+      text:[
+        `<div class="short">Mind Garden has a new thing. The Mind Garden YouTube is Brodie, an acoustic guitar, and nothing plugged in, somewhere quiet. That's the whole channel.</div>`,
+        `<div class="sec">The Rule</div>`,
+        `Unplugged. No amp, no pedals, no cables. Just a guitar, a person and whatever the place sounds like around them.`,
+        `<div class="sec">The Argument</div>`,
+        `The idea is that people in the comments will argue about whether it's been edited. Brodie's position is that it hasn't, because he is just that good. The Guide has no way of checking this, which is exactly the point. The channel will not confirm or deny anything, and the argument is part of the show.`,
+        `<div class="sec">Why Unplugged</div>`,
+        `The universe is already loud enough, and it does not come with a volume knob. Nothing is quite as honest as one person and one guitar, with nothing in between to hide behind. Even if it is edited, which it isn't.`,
+        `<i>Written and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`
+      ],
+      see:["easyforyou"] },
     { id:"bowbible", cat:"Things", title:"Fuck I Accidentally Got Into Bow Hunting and Now I'm a Greenie",
       quote:["A bow makes you part of the land. The shot is the shortest chapter of the day."],
       text:[
