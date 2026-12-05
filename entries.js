@@ -1039,10 +1039,11 @@ window.GUIDE = {
         `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`
       ],
       see:["door","matt","late"] },
-    { id:"panic", edited:"2026-11-25", cat:"Things", title:"Don't Panic",
+    { id:"panic", edited:"2026-12-05", cat:"Things", title:"Maybe We Should Panic",
       quote:["Not on the cover. Somewhere more useful."],
       text:[
-        `The Guide does <b>not</b> have the words DON'T PANIC inscribed on its cover, unlike certain other books that claim to be the guide to the universe. The Guide has no cover to speak of. It has you. It is the most useful piece of advice in the entire Guide, and it is also the one most often forgotten at exactly the moment it is needed, so the Guide would like it inscribed on you instead.`,
+        `The Guide does <b>not</b> have the words DON'T PANIC inscribed on its cover, unlike certain other books that claim to be the guide to the universe. The Guide has no cover to speak of. It has you. And the Guide has changed its mind, because Brodie flipped it. Actually, <b>maybe we should panic.</b>`,
+        `Panic is a message. Something in you has noticed that something is wrong, and it is shouting. Telling yourself not to panic is telling yourself to ignore the one alarm you own. So the Guide's new advice is to let it happen, and say out loud, <i>"okay, I'm panicking."</i> Then, once you have admitted it, there are things to do.`,
         `<div class="sec">If You Find Yourself Having a Bad Time</div>`,
         `It happens to the best of travellers. The gully looks wrong, the trees look too interested, and a thought has arrived that will not leave. The Guide's advice is simple, and it comes in order.`,
         `<div><blockquote>&ldquo;Every tree was a snake, and every branch was barbed wire, and every rock a spider.&rdquo;<br><span style="font-style:normal;font-size:13px;color:var(--mute)">Brodie, on his second Mind Garden</span></blockquote></div>`,
@@ -1055,10 +1056,10 @@ window.GUIDE = {
         `<div class="sec">There Are No Bad Trips, Only Experiences</div>`,
         `This is not a slogan. Some of Brodie's most horrific solo Mind Gardens taught him that there is only the experience, and that when it turns hard, it is because you have started asking yourself the great question of the age: <i>&ldquo;But what does it all mean, Basil?&rdquo;</i> as Austin Powers once put it.`,
         `The Guide has examined the evidence and found that the answer is nearly always the same. The problem was never the meaning. The problem is that you stopped being present with the experience, and went looking for the meaning somewhere else. Come back. Feel your feet and your breath. The experience is not trying to tell you anything. It is just happening, and you are in it.`,
-        `<div class="sec">But Remember: Don't Panic</div>`,
+        `<div class="sec">But Remember: Panic, Then Breathe</div>`,
         `If you find yourself having a bad trip, help is never far away. The block is large, but the people on it are close. And if you respected your dose, which the Guide has asked you to do several times, the chances of any of this are very, very slim.`,
         `<b>The one exception:</b> a medical emergency is not an experience. If someone is hurt, unresponsive, having a seizure, overheating or injured, <b>that is the one time to act quickly.</b> Stay calm, get to the Door for signal and call <b>000</b>. See <a href="#" data-open="safety">The Boring Bit</a>.`,
-        `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>DON'T PANIC.</b>`
+        `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>Maybe we should panic. Then breathe, and have a snack.</b>`
       ],
       see:["safety","kevin","day","find"] },
     { id:"love", edited:"2026-11-25", cat:"Things", title:"Love",
@@ -1674,7 +1675,7 @@ window.GUIDE = {
         `<div class="short">Budget your money like you'll miss it. Budget your time like the Door is closing at six, because it is.</div>`
       ],
       see:["artistfund","listeningroom","schedule","hardworkingman"] },
-    { id:"protest", edited:"2026-12-01", cat:"Things", title:"Mind Garden's Call to Protest: We're All Greenies, Dammit",
+    { id:"protest", edited:"2026-12-05", cat:"Things", title:"Mind Garden's Call to Protest: We're All Greenies, Dammit",
       quote:["Nobody ever asked us why it had to be air."],
       text:[
         `<div class="short" style="margin:0 0 16px">NOTICE OF PROTEST. Mind Garden will be assembling on the footpath outside the office of Senator Pauline Hanson to protest the breathing of air by humans. Bring a sign. Do not bring your breath.</div>`,
@@ -1726,7 +1727,7 @@ window.GUIDE = {
         `<div class="sec">The Plan</div>`,
         `<ol><li><b>Stand on the footpath.</b> Peacefully, and within the law. Nobody takes a breath they do not need to.</li><li><b>Hold up your sign.</b> Suggested slogans: <i>&ldquo;WE NEVER CONSENTED TO AIR&rdquo;</i>, <i>&ldquo;ARGON FOR ALL&rdquo;</i>, and <i>&ldquo;HOT AIR DOES NOT RISE, YOU ABSOLUTE LEGEND.&rdquo;</i></li><li><b>Do not hold your breath.</b> The Guide ran this idea past a committee. The committee did not last a minute and a half.</li><li><b>Go home.</b> Preferably before six, because the Door is not the only thing that shuts.</li></ol>`,
         `<div class="sec">What the Guide Actually Thinks</div>`,
-        `Breathe. It is, in fact, the Guide's advice in <a href="#" data-open="panic">Don't Panic</a>, and it is the one piece of advice in the whole Guide that works every time. The air is a thin, strange, accidental blanket, 78% nothing much and 21% reason to be alive, and there is only the one of it. Look after it. Be a Greenie. Dammit.`,
+        `Breathe. It is, in fact, the Guide's advice in <a href="#" data-open="panic">Maybe We Should Panic</a>, and it is the one piece of advice in the whole Guide that works every time. The air is a thin, strange, accidental blanket, 78% nothing much and 21% reason to be alive, and there is only the one of it. Look after it. Be a Greenie. Dammit.`,
         `<div class="short">Air: 78% nitrogen, 21% oxygen, 1% everything else. Hot air does not rise. It gets pushed. Breathe.</div>`
       ],
       see:["hardworkingman","panic","budget"] },
