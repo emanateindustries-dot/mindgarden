@@ -3822,7 +3822,7 @@ window.GUIDE = {
         `So the next time you feel the urge to go bigger, to chase the thing, to force it, think of the universe's one famous rule. Then put the fuel down, and go for a walk.`
       ],
       see:["sober","synchronicities","kernel","closingsong","actuallysave"] },
-    { id:"savedtodead", edited:"2026-12-05", by:"claude", cat:"Things", title:"Saved to Dead",
+    { id:"savedtodead", edited:"2026-12-05", by:"claude", cat:"Things", title:"Saved to Death",
       quote:["\"Let me save this moth, Dad.\""],
       text:[
         `<div class="short">Sometimes the best thing you can do for something is leave it alone. Or let it go away. Usually both.</div>`,
