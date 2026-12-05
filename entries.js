@@ -4623,6 +4623,7 @@ window.GUIDE = {
       see:[] },
     { id:"unplugged", edited:"2026-12-05", by:"claude", cat:"Brodie's Hobbies", title:"Unplugged",
       quote:["No amp. No edits. Argue amongst yourselves."],
+      note:`There's a second reason for all of this, and it's a personal one. Brodie needed Vyvanse as a kid, while surviving in a dysfunctional household, and a lot of that time went to getting through it instead of playing. This is him making up for it. Every song is a bit of that time handed back.`,
       text:[
         `<div class="short">Mind Garden has a new thing. The Mind Garden YouTube is Brodie, an acoustic guitar, and nothing plugged in, somewhere quiet. That's the whole channel.</div>`,
         `<div class="sec">The Rule</div>`,
@@ -4631,8 +4632,6 @@ window.GUIDE = {
         `The channel also gets live ASMR videos of the insane parts of the property Brodie has found. Same rules of the house: the place does the talking.`,
         `<div class="sec">The Covers</div>`,
         `Not all of it is originals. Brodie will be decompiling other people's songs, pulling them apart to see how they work, and then performing them as covers in <a href="#" data-open="dadgad">DADGAD</a>. It's the best way he knows to understand where good music lives and what makes it good. You can't fake that by listening. You have to take the thing apart and put it back together with your own hands.`,
-        `<div class="sec">Making Up for Lost Time</div>`,
-        `There's a second reason, and it's a personal one. Brodie needed Vyvanse as a kid, while surviving in a dysfunctional household, and a lot of that time went to getting through it instead of playing. This is him making up for it. Every song is a bit of that time handed back.`,
         `<div class="sec">The Argument</div>`,
         `The idea is that people in the comments will argue about whether it's been edited. Brodie's position is that it hasn't, because he is just that good. The Guide has no way of checking this, which is exactly the point. The channel will not confirm or deny anything, and the argument is part of the show.`,
         `<div class="sec">Why Unplugged</div>`,
