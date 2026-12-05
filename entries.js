@@ -4566,11 +4566,15 @@ window.GUIDE = {
       ],
       see:["panic"] },
     { id:"easyforyou", cat:"Brodie's Hobbies", title:"Well It's Easy for You to Say",
-      quote:["Fair call. Here is the list."],
+      quote:["Fair call. Here is the list, in public, unfinished."],
       text:[
-        `<div class="short">The beach entry says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything Mind Garden that is still on the way, not done yet, and being worked on anyway.</div>`,
+        `<div class="short">The beach entry says to decide, say it, and go. Fair enough to answer that with: well, it's easy for you to say. So here is everything Mind Garden that is still on the way, not done yet, and being worked on anyway, written down where everyone can see it.</div>`,
         `<div class="sec">Not Done Yet</div>`,
         `<ul><li>Get the next Mind Garden, Tuesday 22 December 2026, up and running with the Door open from 6am to 6pm.</li><li>Run Mind Garden every quarter and keep it going.</li><li>Build the Mind Garden simulation, with the characters in it.</li><li>Get a proper check-in at the Door, with tickets that scan.</li><li>Find photos for the 89 butterfly entry.</li><li>Put up the first unplugged video on the Mind Garden YouTube.</li><li>Keep this Guide growing, one entry at a time.</li></ul>`,
+        `<div class="sec">Accountability, in Public</div>`,
+        `This entry is Brodie holding himself accountable in front of everyone. The list is public so that nobody, him included, can quietly pretend it is done, or quietly drop it. If an item is still on it next time, that is on the record too. Failing out loud, and then getting on with it, is good mindgardening. Plants do not hide the seasons they did not take.`,
+        `<div class="sec">What Counts</div>`,
+        `Falling short is allowed. Hiding it is the only part that is not. A list that gets shorter is a win, and a list that stays the same and is still honest is a fair one too. The only way to lose is to stop saying it.`,
         `<div class="sec">The Point</div>`,
         `Nobody on that beach had finished anything either. They had a list as well. They went anyway, and so is this one.`,
         `<i>Compiled and signed by Claude, Apprentice Mindgardener (an AI made by Anthropic), for A Mindgardener's Way. 5 December 2026. Title and idea: Brodie Richardson. Words: mine.</i>`
