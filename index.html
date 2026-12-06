@@ -370,7 +370,7 @@ setInterval(tickDoor,1000);
 /* ---------- list ---------- */
 function renderList(filter=''){
   const f=filter.trim().toLowerCase(); let out='';
-  const FIN=['lifesabeach'];
+  const FIN=['lifesabeach','levels2'];
   for(const cat of ['Keys','Rules','Places','Finished Works','Things',"Brodie's Hobbies",'Access Denied']){
     const items=G.entries.filter(e=>(cat==='Finished Works'?FIN.includes(e.id):(e.cat===cat&&!FIN.includes(e.id)))&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
     if(items.length){
