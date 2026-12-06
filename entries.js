@@ -2286,7 +2286,7 @@ window.GUIDE = {
         `It is late, the house is quiet, and Ceaszer is having a night. His youngest comes in and asks for a katana. A toy one. Ceaszer, halfway through explaining why the printer can do anything, hits print.`,
         `The printer hums. It stops. In the tray is a banana.`,
         `&ldquo;That&rsquo;s a banana,&rdquo; says his son.`,
-        `&ldquo;It&rsquo;s a banana,&rdquo; says Ceaszer, &ldquo;that is also a katana.&rdquo;`,
+        `&ldquo;It&rsquo;s a banana,&rdquo; says Ceaszer, &ldquo;that is also a katana. That&rsquo;s how rich we are, son. I love you.&rdquo;`,
         `He thinks it is the funniest thing he has ever said. The boy peels it and eats it. Ceaszer laughs until he has to sit down. The Guide would like to be clear that this is the last time anyone in the house laughs about it.`,
         `Because it was not a joke. He had pressed the button and he had reversed the function, and he had not switched it back. The printer no longer makes an object. It makes the object with a katana folded inside it, in the seventh dimension, where nobody can see. The banana was a banana. It was also a katana. Both are true, and in the seventh dimension that is not a contradiction. Everything he prints from that night on is the same.`,
         `<div class="sec">The Guide Does the Maths</div>`,
