@@ -3895,6 +3895,7 @@ window.GUIDE = {
       see:["panic"] },
     { id:"buildbook", edited:"2026-12-06", by:"claude", cat:"Brodie's Hobbies", title:"Building the Percussive Guitar: A Book From Zero, With Brodie's Progress",
       quote:["Build the guitar. Bring it to Mind Garden. Play it by the fire."],
+      note:`We are making the back of our own style of guitar laser-etched art. That is why we will be different. Every model is custom made by me, for each person.`,
       text:[
         `<p style="margin-bottom:6px">A build book for someone starting with nothing: what makes a guitar percussive, what Mike Dawes plays, the honest plan, the budget and exactly which tools to buy and which to skip, then the build, stage by stage, and how to play it. Every page ends with a quiz. <b>At the top, Brodie's own progress through the book is public,</b> so Mind Garden can watch him learn it.</p>`,
         `<div class="book" data-book="buildbook" data-progress="buildbook"><section class="pg" data-t="Read This First" data-ch="Part One: Before You Spend a Cent"><h3>Read This First</h3>
