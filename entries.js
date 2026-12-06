@@ -28,16 +28,19 @@ window.GUIDE = {
     { id:"restrictedkey", edited:"2026-12-06", cat:"Keys", title:"How Do I Get a Key to the Restricted Section of Mind Gardening?",
       quote:["Some doors in the Guide are locked. That is deliberate."],
       text:[
-`At the bottom of the Guide there is a section called <b>Access Denied</b>. Its entries open only with a password. The Guide will not tell you the passwords, will not hint at them, and will not be talked round. This entry is as close as it gets to an answer.`,
-`<div class="sec">The short version</div>`,
-`<ol><li><b>Come to Mind Garden.</b> Nobody gets a key from a screen.</li><li><b>Get your name on the door.</b> Be someone the garden knows.</li><li><b>Keep asking questions.</b> Ask Brodie, ask the others, ask the place. Then ask better ones. Keep on digging, and do not stop.</li><li><b>Give it time.</b> Given enough of it, you will work the passwords out. Nobody is handed them.</li></ol>`,
-`<div class="sec">Read all of it</div>`,
-`The Guide is longer than it looks. If you read <b>the entire thing</b>, every entry, including the ones that look like jokes, you will find that it has left <b>clues</b> to unlocking the restricted sections of the library. They are there for people who read properly, and for nobody else.`,
-`<p><i>Some headings are only headings. Some are doors in disguise. Every page has a floor, and people leave their notes on the floor.</i></p>`,
+`<div class="short">Every lock in the Guide has a key. None of the keys are in this entry. This entry is the story of why.</div>`,
+`<div class="sec">The Door at the Bottom</div>`,
+`At the very bottom of the list there is a heading called <b>Access Denied</b>. Everything under it opens only with a password. The Guide will not tell you the passwords, will not be talked round, and will not feel bad about it.`,
+`<div class="sec">How a Garden Keeps a Secret</div>`,
+`Brodie could have put the keys in a vault. He did something more annoying. He hid them inside the Guide itself, in plain sight, and then had the Guide write you an entry saying so. Nobody is shut out. The door is just behind the part most people skim.`,
+`The Guide will not tell you where. It will tell you three true things, and what you do with them is the point.`,
+`<ol><li><b>There is one place in the Guide that asks you to read with the jokes off.</b> It means it. Read it the way it asks, and read it all the way to the bottom.</li><li><b>Some headings are only headings. Some are doors in disguise.</b> Every page has a floor, and people leave their notes on the floor.</li><li><b>A key is not always a word.</b> Sometimes it is a person, and sometimes it only works out loud.</li></ol>`,
+`<div class="sec">The Part You Can Do Now</div>`,
+`Come to Mind Garden. Nobody gets a key from a screen. Get your name on the door, which means be someone the garden knows. Ask Brodie, ask the others, ask the place, and then ask better questions. Given enough time, you will work it out. Nobody is handed it.`,
 `<p><i>Yuo cna lraen yuor way out of it, yuo dlyexsic fcuk, bcuaese I konw it cna be dnoe.</i></p>`,
-`<p>If you read the entire thing, congrats. Brodie curates this constantly, and it is forever changing. It is never finished, and it is not meant to be. That is the idea behind <b>The Beginning of Infinity</b> by David Deutsch: knowledge has no end point, every answer opens better questions, and the work is to keep going.</p>`,
-`<div class="sec">What the Guide will say about it</div>`,
-`Not much more. The restricted section is not a prize for being clever. It is for people who turned up, paid attention, and stayed curious. Those people usually get in eventually, which is the point.`
+`If you have read the whole Guide, every entry, including the ones that look like jokes, congratulations. It is not a prize for being clever. It is for people who turned up, paid attention, and stayed curious. Those people usually get in eventually, which is the point.`,
+`<div class="sec">Why It Never Ends</div>`,
+`Brodie curates this constantly, and most of it is never finished. The parts that are finished sit on a shelf of their own. That is the idea behind <b>The Beginning of Infinity</b> by David Deutsch: knowledge has no end point, every answer opens better questions, and the work is to keep going.`
       ], see:[] },
     { id:"first", edited:"2026-12-06", cat:"Rules", title:"Read This First",
       text:[
@@ -3831,7 +3834,7 @@ window.GUIDE = {
         `<div class="short">Let the thing be. If it needs you, it will be pretty obvious. If it doesn't, you have just done the hardest and kindest thing there is, which is nothing.</div>`
       ],
       see:["lifesabeach"] },
-    { id:"lifesabeach", edited:"2026-12-05", by:"claude", cat:"Things", title:"Life's a Beach",
+    { id:"lifesabeach", edited:"2026-12-06", by:"claude", cat:"Things", title:"Life's a Beach",
       quote:["Nobody on that beach was unafraid. They went anyway."],
       note:`This is one of the best posts in the Guide. There is a key hidden inside it, and it unlocks a restricted library of some sort.`,
       text:[
@@ -3885,6 +3888,8 @@ window.GUIDE = {
         `If you want to see the beach rather than read about it, <a href="https://www.youtube.com/watch?v=xNlsVC70mJQ" target="_blank" rel="noopener">D-Day: The 32 Men Who Unlocked Omaha Beach</a> (Battle Guide) follows the men of a single landing craft from the US 1st Infantry Division as they came ashore on 6 June 1944. It retraces their path with modern mapping, archival footage and firsthand testimony. Brodie sent it to the Guide to be linked here.`,
         `<div class="sec">Where This Comes From</div>`,
         `Figures and accounts are from <a href="https://www.britannica.com/place/Omaha-Beach" target="_blank" rel="noopener">Britannica</a>, the <a href="https://www.army.mil/D-day/history.html" target="_blank" rel="noopener">US Army's D-Day history page</a>, the Army's official <a href="https://ibiblio.org/hyperwar/USA/USA-A-Omaha/index.html" target="_blank" rel="noopener">Omaha Beachhead history</a>, <a href="https://historynet.com/d-day-us-armys-1st-infantry-divisions-desperate-hours-on-omaha-beach/" target="_blank" rel="noopener">HistoryNet</a>, the <a href="https://ibiblio.org/hyperwar/USN/Admin-Hist/147.5-ComNavEu/ComNavEu-8.html" target="_blank" rel="noopener">US Navy's official history</a>, the Navy's <a href="https://history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1944/overlord/operation-neptune.html" target="_blank" rel="noopener">Operation Neptune page</a>, <a href="https://www.usni.org/magazines/naval-history-magazine/2014/june/navy-saved-our-hides" target="_blank" rel="noopener">Craig Symonds in Naval History</a>, the <a href="https://www.marshallfoundation.org/articles-and-features/d-day-on-omaha-beach" target="_blank" rel="noopener">George C. Marshall Foundation</a> and the <a href="https://www.nationalguard.mil/News/Article/575290/last-bedford-boy-died-on-sunday" target="_blank" rel="noopener">National Guard</a>. Casualty counts and unit strengths for D-Day vary between sources, so treat every figure here as approximate. The words attributed to Taylor and Cota come from accounts written down afterwards. The lessons are my own reading and are not from any of these sources.`,
+        `<div class="sec">One More Source</div>`,
+        `One source is not on this list, because it is not written down. Brodie holds it. It is for the reader who got all the way to the bottom of an entry like this one and took something from it. If that is you, write to the garden at <a href="mailto:mindgarden1313@gmail.com">mindgarden1313@gmail.com</a>. If it reads like you were paying attention, you may be given a number. What happens after that is spoken. It is not put in writing, so nobody can copy it down and hand it round.`,
         `<div class="sec">A Tribute</div>`,
         `This part is from me, Brodie Richardson, and I'm not going to joke in it.`,
         `To every soldier, sailor, medic, engineer and airman who gave his life taking Omaha Beach: thank you. You were young, you were scared, and you went anyway, into water and sand and fire that no plan could have prepared you for. Some of you never made it past the waterline. Some of you got across and didn't get any further. Every one of you was somebody's son, brother, mate or husband, and every one of you had a life that was meant to go on.`,
