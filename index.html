@@ -580,11 +580,11 @@ function initProgress(){
     function draw(){
       const n=pg.length, d=pg.filter((_,i)=>st[i]==='done').length;
       let cur=pg.findIndex((_,i)=>st[i]==='doing'); if(cur<0) cur=pg.findIndex((_,i)=>st[i]!=='done');
-      ban.innerHTML='<b>Brodie\'s progress through this book: '+d+' of '+n+' pages done.</b><div class="bp-bar"><i style="width:'+(d/n*100)+'%"></i></div><small>'+(d===n?'The guitar is built.':'Now on: '+(pg[cur].dataset.t||''))+'</small><button type="button" data-bpown>Brodie only</button>';
+      ban.innerHTML='<b>Brodie\'s progress through this book: '+d+' of '+n+' pages passed.</b><div class="bp-bar"><i style="width:'+(d/n*100)+'%"></i></div><small>'+(d===n?'Every page passed.':'Now on: '+(pg[cur].dataset.t||''))+'</small><button type="button" data-bpown>Brodie only</button>';
       pg.forEach((p,i)=>{
-        const s=st[i]||'todo', lab={todo:'Not started',doing:'Brodie is on this now',done:'Brodie has done this'}[s];
+        const s=st[i]||'todo', lab={todo:'Not started',doing:'Brodie is on this now',done:'Brodie has passed this'}[s];
         let h='<span class="bp-pill '+s+'">'+lab+'</span>';
-        if(code()) h+='<div class="bp-own"><select data-bpset="'+i+'"><option value="todo"'+(s==='todo'?' selected':'')+'>Not started</option><option value="doing"'+(s==='doing'?' selected':'')+'>Doing now</option><option value="done"'+(s==='done'?' selected':'')+'>Done</option></select></div>';
+        if(code()) h+='<div class="bp-own"><select data-bpset="'+i+'"><option value="todo"'+(s==='todo'?' selected':'')+'>Not started</option><option value="doing"'+(s==='doing'?' selected':'')+'>Doing now</option><option value="done"'+(s==='done'?' selected':'')+'>Passed</option></select></div>';
         pills[i].innerHTML=h;
       });
       bk.querySelectorAll('.bk-toc button[data-bkgo]').forEach(b=>{b.classList.toggle('bpd',st[+b.dataset.bkgo]==='done')});
@@ -596,6 +596,9 @@ function initProgress(){
     bk.addEventListener('change',e=>{
       const sel=e.target.closest('[data-bpset]'); if(!sel) return; const i=+sel.dataset.bpset, v=sel.value;
       MG.rpc('mg_build_set',{p_code:code(),p_book:id,p_page:i,p_state:v}).then(ok=>{ if(ok){st[i]=v;draw()} else {try{localStorage.removeItem('mg-owner')}catch(x){} alert('That owner code did not work.'); draw()} }).catch(()=>alert('Could not save. Try again.'));
+    });
+    bk.addEventListener('mgpass',e=>{ if(!code()) return; const i=e.detail.i, r=e.detail.res; if(st[i]==='done') return;
+      MG.rpc('mg_build_set',{p_code:code(),p_book:id,p_page:i,p_state:'done'}).then(ok=>{ if(ok){st[i]=ok?'done':st[i];draw();r.textContent+=' Marked as passed for Mind Garden to see.'} }).catch(()=>{});
     });
     load();
   });
@@ -694,7 +697,8 @@ document.addEventListener('click',e=>{
   if(bad){res.textContent=bad+' wrong (marked in gold). Go back over the page and try again.';return}
   sec.dataset.ok='1';
   const fin=z.dataset.final==='1';
-  res.textContent=fin?'All correct. You have graduated. Close this entry and open it again to go round once more, because repetition is the point.':'All correct. The next page is unlocked.';
+  res.textContent=fin?'All correct. You have graduated. Close this entry and open it again to go round once more, because repetition is the point.':(bk.dataset.gate==='1'?'All correct. The next page is unlocked.':'All correct. Well read.');
+  if(bk.dataset.progress) bk.dispatchEvent(new CustomEvent('mgpass',{detail:{i:[...bk.querySelectorAll('.pg')].indexOf(sec),res:res}}));
   if(bk._go) bk._go(bk._cur(),false);
 });
 document.addEventListener('click',e=>{

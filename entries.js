@@ -3985,14 +3985,35 @@ window.GUIDE = {
     { id:"buildbook", edited:"2026-12-06", by:"claude", cat:"Brodie's Hobbies", title:"Building the Percussive Guitar: A Book From Zero, With Brodie's Progress",
       quote:["Build the guitar. Bring it to Mind Garden. Play it by the fire."],
       text:[
-        `<p style="margin-bottom:6px">A build book for someone starting with nothing: what makes a guitar percussive, what Mike Dawes plays, the honest plan, the budget and exactly which tools to buy and which to skip, then the build, stage by stage, and how to play it. <b>At the top, Brodie's own progress through the book is public,</b> so Mind Garden can watch him learn it.</p>`,
+        `<p style="margin-bottom:6px">A build book for someone starting with nothing: what makes a guitar percussive, what Mike Dawes plays, the honest plan, the budget and exactly which tools to buy and which to skip, then the build, stage by stage, and how to play it. Every page ends with a quiz. <b>At the top, Brodie's own progress through the book is public,</b> so Mind Garden can watch him learn it.</p>`,
         `<div class="book" data-book="buildbook" data-progress="buildbook"><section class="pg" data-t="Read This First" data-ch="Part One: Before You Spend a Cent"><h3>Read This First</h3>
 <p>This is the build book. You said you have nothing and know nothing, and want to be told exactly what to buy so you do not waste money on gear you will never use. So the Guide did the reading first. <b>Everything here is aimed at one thing: a steel-string acoustic guitar built for percussive fingerstyle, in the family of the guitars Mike Dawes plays.</b></p>
 <div class="short">The short version: <b>build a kit, not a one-off from raw timber. Buy the kit, a bridge-plate pickup and a small set of tools. Skip everything else until the build itself tells you it is needed.</b></div>
 <p><b>How this book works.</b></p>
-<ul><li>Every page is one step of the journey, from "learn the words" to "play it by the fire".</li><li>At the top is <b>Brodie's progress bar.</b> It shows how many pages Brodie has finished, and each page shows whether he has not started it, is on it now, or is done. Everyone at Mind Garden can see it. It updates when Brodie ticks a page off, not when you read it.</li><li>Nothing here asks you to buy anything yet. The shopping starts on the budget page, and even there the Guide tells you what to leave on the shelf.</li></ul>
+<ul><li>Every page is one step of the journey, from "learn the words" to "play it by the fire".</li><li>At the top is <b>Brodie's progress bar.</b> It shows how many pages Brodie has passed, and each page shows whether he has not started it, is on it now, or has passed it. Everyone at Mind Garden can see it. <b>A page counts as passed when Brodie gets its quiz right.</b> Every page ends with a short quiz with a bit of the Guide's humour in it, and you can take them too, for fun. Only Brodie's pass moves the bar.</li><li>Nothing here asks you to buy anything yet. The shopping starts on the budget page, and even there the Guide tells you what to leave on the shelf.</li></ul>
 <p><b>What the Guide could not verify, and says so up front.</b> The exact brace layout inside Mike Dawes's guitar is not published. The Guide will not guess at it and will not pretend a kit copies it. What is public, and what this book uses, is described on the next two pages.</p>
 <i>The Guide is not a master luthier, and has never built a guitar. It read the makers, the kit instructions and the builders' forums, and it writes down what they agree on. Where this book says "ask a luthier", that is not a dodge: it is the step that saves a top from cracking.</i>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> What does Brodie&#x27;s progress bar count?</p>
+<label><input type="radio" name="b0_1" value="0"> Hours spent in the shed</label>
+<label><input type="radio" name="b0_1" value="1"> Pages whose quiz Brodie has passed</label>
+<label><input type="radio" name="b0_1" value="2"> How many clamps he owns</label>
+<label><input type="radio" name="b0_1" value="3"> How loud the neighbour is</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> What is the Guide&#x27;s one-line advice on how to start?</p>
+<label><input type="radio" name="b0_2" value="0"> Build a kit, a bridge-plate pickup and a small set of tools, and skip the rest</label>
+<label><input type="radio" name="b0_2" value="1"> Buy a lathe</label>
+<label><input type="radio" name="b0_2" value="2"> Copy Andreas Cuntz exactly</label>
+<label><input type="radio" name="b0_2" value="3"> Hire a wombat</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>3.</b> What can the Guide NOT verify about Mike Dawes&#x27;s guitar?</p>
+<label><input type="radio" name="b0_3" value="0"> Its colour</label>
+<label><input type="radio" name="b0_3" value="1"> Whether Mike owns it</label>
+<label><input type="radio" name="b0_3" value="2"> The exact brace layout inside it</label>
+<label><input type="radio" name="b0_3" value="3"> Whether it has strings</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="What Makes a Guitar Percussive"><h3>What Makes a Guitar Percussive</h3>
 <p>A percussive guitar is a normal steel-string with a few changes so that you can hit it without wrecking it, and so that the hits come out loud and clean. That is all. The mystery is mostly in the details.</p>
@@ -4001,6 +4022,27 @@ window.GUIDE = {
 <div class="short">The honest secret: a percussive guitar is a strong top, a pickup that hears knocks, and a player who practises. You can build the first two. The Guide cannot build the third.</div>
 <p><b>The trade-off nobody puts on the box.</b> A stiffer top can sound less lively. Guitarist magazine's builder says too much bracing in the wrong place adds mass and limits how well the top vibrates, so he only strengthens the area under the bridge. Fylde does extra bracing around the soundhole to keep the guitar strong. Both are the same lesson: <b>reinforce only where you need to, and keep the rest of the top free to move.</b></p>
 <p>Sources: <a href="https:<i>www.cuntz-guitars.de/en/?p=2224" target="_blank" rel="noopener">Cuntz CWG 23</a>, <a href="https:</i>pegheadnation.com/instruments-gear/new-gear/lowden-jon-gomm-signature-model" target="_blank" rel="noopener">Lowden Jon Gomm model</a>, <a href="https:<i>guitarcenter.com/Ibanez/MRC10NT-Marcin-Signature-Sitka-Spruce-Pau-Ferro-Acoustic-Electric-Guitar.gc" target="_blank" rel="noopener">Ibanez Marcin MRC10</a>, <a href="https:</i>musicradar.com/news/me-and-my-guitar-mike-dawes" target="_blank" rel="noopener">MusicRadar: Me and my guitar, Mike Dawes</a>, <a href="https:<i>www.pressreader.com/australia/guitarist/20210625/282243783547676" target="_blank" rel="noopener">Guitarist on bracing</a>, <a href="https:</i>www.fyldeguitars.com/bracing.html" target="_blank" rel="noopener">Fylde bracing</a>.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="3"><p><b>1.</b> What is a percussive guitar, at heart?</p>
+<label><input type="radio" name="b1_1" value="0"> A guitar with no strings</label>
+<label><input type="radio" name="b1_1" value="1"> Any guitar that is loud</label>
+<label><input type="radio" name="b1_1" value="2"> A drum kit wearing a guitar costume</label>
+<label><input type="radio" name="b1_1" value="3"> A normal steel-string with a stronger top and pickups that hear the body being hit</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> What is the trade-off of a stiffer top?</p>
+<label><input type="radio" name="b1_2" value="0"> It can sound less lively, so reinforce only where you strike</label>
+<label><input type="radio" name="b1_2" value="1"> The guitar becomes legally a table</label>
+<label><input type="radio" name="b1_2" value="2"> None, more wood is always better</label>
+<label><input type="radio" name="b1_2" value="3"> It turns into a banjo</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> Why add a second pickup source besides an under-saddle pickup?</p>
+<label><input type="radio" name="b1_3" value="0"> It is required by law in Victoria</label>
+<label><input type="radio" name="b1_3" value="1"> Because two pickups are twice as cool</label>
+<label><input type="radio" name="b1_3" value="2"> To confuse the amp</label>
+<label><input type="radio" name="b1_3" value="3"> Because percussion is the body being hit, and a normal pickup mostly hears the strings</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="What Mike Dawes Actually Plays"><h3>What Mike Dawes Actually Plays</h3>
 <p>Mike's main guitar is a signature model made by <b>Andreas Cuntz</b>, a luthier in Germany. The Guide has the following from the maker and from interviews:</p>
@@ -4008,6 +4050,27 @@ window.GUIDE = {
 <div class="short">The part you can copy tomorrow is the idea: a strengthened top and a bridge-plate pickup. The part you cannot copy is Andreas Cuntz, who has built guitars for a living for a long time.</div>
 <p><b>What this means for a first build.</b> You are not trying to make a Cuntz. You are trying to make *a guitar that suits the way you will play it,* and you can get most of the way with a good kit, a sensible top reinforcement, and a bridge-plate pickup of the sort he uses.</p>
 <p>Sources: <a href="https:<i>www.cuntz-guitars.de/en/?p=2224" target="_blank" rel="noopener">Cuntz CWG 23</a>, <a href="https:</i>www.premierguitar.com/gear/rig-rundown-mike-dawes?rebelltitem=4" target="_blank" rel="noopener">Premier Guitar: Rig Rundown, Mike Dawes</a>, <a href="https:<i>www.dailymotion.com/video/xat96tu" target="_blank" rel="noopener">Mike Dawes walks through his guitar (video)</a>, <a href="https:</i>www.cuntz-guitars.de/en/artists/mike-dawes/" target="_blank" rel="noopener">Cuntz: Mike Dawes</a>. See also the Guide's entry on Mike himself, <a href="#" data-open="mikedawes">Mike Dawes: The Guitarist of 2026</a>.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> Who built Mike Dawes&#x27;s main guitar?</p>
+<label><input type="radio" name="b2_1" value="0"> A man called Dave at a market</label>
+<label><input type="radio" name="b2_1" value="1"> Andreas Cuntz, a luthier in Germany</label>
+<label><input type="radio" name="b2_1" value="2"> Mike, in his garage</label>
+<label><input type="radio" name="b2_1" value="3"> A very patient wombat</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>2.</b> Which of these is true of the Dawes model, going by the maker?</p>
+<label><input type="radio" name="b2_2" value="0"> It is made of cardboard</label>
+<label><input type="radio" name="b2_2" value="1"> It only plays in C</label>
+<label><input type="radio" name="b2_2" value="2"> It has no soundhole</label>
+<label><input type="radio" name="b2_2" value="3"> It has a reinforced top and a soundhole shaped for a magnetic pickup</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> What is the part you CAN copy tomorrow?</p>
+<label><input type="radio" name="b2_3" value="0"> The idea: a strengthened top and a bridge-plate pickup</label>
+<label><input type="radio" name="b2_3" value="1"> Mike&#x27;s fingers</label>
+<label><input type="radio" name="b2_3" value="2"> The German weather</label>
+<label><input type="radio" name="b2_3" value="3"> Andreas Cuntz&#x27;s hands</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="The Honest Plan: Kit First, Mods Second"><h3>The Honest Plan: Kit First, Mods Second</h3>
 <p>There are three ways to get to your own guitar. The Guide ranks them for someone starting from nothing.</p>
@@ -4017,6 +4080,27 @@ window.GUIDE = {
 <p><b>Get a second pair of eyes.</b> Every builder source the Guide read says the same thing: find a human. A luthier who will look at your plan, check the top reinforcement, and look over the neck before you glue it will save you more money than any tool. Chris Wynne of Thomas Lloyd Guitars has taught luthiery to hundreds of students across Australia, which is a good sign that courses and workshops exist here. Ask at the shop you buy from.</p>
 <div class="short">Your only job on this page: accept that the first guitar is a kit. The Guide has watched what happens to people who skip this step. It is mostly a drawer full of clamps.</div>
 <p>Sources: <a href="https:<i>www.woodworkforums.com/f98/stew-macs-dreadnought-kit-49329-post510353" target="_blank" rel="noopener">Woodworking Forums, Australia: StewMac kit vs scratch</a>, <a href="https:</i>www.woodcraft.com/blogs/luthiery/a-guitar-from-a-kit-the-perfect-start" target="_blank" rel="noopener">Woodcraft: A Guitar From a Kit</a>, <a href="https:<i>www.instructables.com/How-to-Make-an-Acoustic-Guitar" target="_blank" rel="noopener">Instructables: How to Make an Acoustic Guitar</a>, <a href="https:</i>acousticcentre.com.au/products/chris-wynne-dreadnought-bunya-pine-fiddleback-blackwood-in-case" target="_blank" rel="noopener">Acoustic Centre: Chris Wynne</a>, <a href="https://issuu.com/faberusa/docs/build_an_acoustic_guitar_kit.pptx" target="_blank" rel="noopener">Faber: Build an Acoustic Guitar Kit</a>.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="3"><p><b>1.</b> Which path does the Guide tell you to take first?</p>
+<label><input type="radio" name="b3_1" value="0"> Wait for a sign from the universe</label>
+<label><input type="radio" name="b3_1" value="1"> Scratch build from raw timber</label>
+<label><input type="radio" name="b3_1" value="2"> Buy a lathe and see what happens</label>
+<label><input type="radio" name="b3_1" value="3"> A kit with percussive upgrades</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> Why not start from scratch?</p>
+<label><input type="radio" name="b3_2" value="0"> It is illegal</label>
+<label><input type="radio" name="b3_2" value="1"> Wood is expensive in Australia only on Thursdays</label>
+<label><input type="radio" name="b3_2" value="2"> Bending the sides and building the jigs is where new builders get stuck, and a kit does it for you</label>
+<label><input type="radio" name="b3_2" value="3"> You are not allowed glue</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> What do the builders all say you should find?</p>
+<label><input type="radio" name="b3_3" value="0"> A guitar-shaped cloud</label>
+<label><input type="radio" name="b3_3" value="1"> A human who has built a guitar and will look over your plan</label>
+<label><input type="radio" name="b3_3" value="2"> A bigger shed</label>
+<label><input type="radio" name="b3_3" value="3"> A better hobby</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="The Budget" data-ch="Part Two: The Money"><h3>The Budget</h3>
 <p>Here is what the Guide found, with where it found it. <b>Prices change and these are not quotes.</b> Check the live price, the shipping to you, GST and the exchange rate before you buy anything.</p>
@@ -4025,6 +4109,27 @@ window.GUIDE = {
 <p><b>The Guide's honest number.</b> The kit and the pickup alone come to about <b>US$870</b> before shipping, GST and the exchange rate, and everything else comes on top. Set aside <b>at least double the kit price</b> all up. That is a judgement, not a quote. If you spend less, good.</p>
 <p><b>What not to spend money on.</b> A college guitar-building program in the US lists about US$2,400 of tools for its students to buy before day one. That is a professional shop. You are building one guitar.</p>
 <p>Sources: <a href="https:<i>www.stewmac.com/shop-by-brand/stewmac/stewmac-triple-o-acoustic-guitar-kit" target="_blank" rel="noopener">StewMac Triple-O kit</a>, <a href="https:</i>www.djangobooks.com/Item/schatten-hfn-artist" target="_blank" rel="noopener">Schatten HFN Artist (DjangoBooks)</a>, <a href="https:<i>www.musiciansfriend.com/accessories/lr-baggs-hifi-bridge-plate-pickup-system/m02727000000000" target="_blank" rel="noopener">L.R. Baggs HiFi</a>, <a href="https:</i>www.ebay.com.au/str/premierluthiertonewood" target="_blank" rel="noopener">eBay AU: Premier Luthier Tonewood</a>, <a href="https:<i>www.woodcraft.com/blogs/luthiery/a-guitar-from-a-kit-the-perfect-start" target="_blank" rel="noopener">Woodcraft</a>, <a href="https:</i>www.southeastmn.edu/media/4eapl3ib/gtrb-tool-list-2026-27.pdf" target="_blank" rel="noopener">Southeast Technical tool list</a>.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> About what do the kit and the pickup alone cost, before shipping, GST and exchange?</p>
+<label><input type="radio" name="b4_1" value="0"> One packet of chips</label>
+<label><input type="radio" name="b4_1" value="1"> About US$87</label>
+<label><input type="radio" name="b4_1" value="2"> About US$870</label>
+<label><input type="radio" name="b4_1" value="3"> About US$87,000</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> How much should you set aside all up, per the Guide&#x27;s honest number?</p>
+<label><input type="radio" name="b4_2" value="0"> Nothing, it builds itself</label>
+<label><input type="radio" name="b4_2" value="1"> At least double the kit price</label>
+<label><input type="radio" name="b4_2" value="2"> Exactly the kit price</label>
+<label><input type="radio" name="b4_2" value="3"> Half the kit price</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> Why does the Guide mention a US$2,400 college tool list?</p>
+<label><input type="radio" name="b4_3" value="0"> To show what NOT to buy, because that is a professional shop and you are building one guitar</label>
+<label><input type="radio" name="b4_3" value="1"> It is a shopping list for you</label>
+<label><input type="radio" name="b4_3" value="2"> It is a typo</label>
+<label><input type="radio" name="b4_3" value="3"> To make you cry</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="The Tools: Buy, Borrow, Never"><h3>The Tools: Buy, Borrow, Never</h3>
 <p>The rule from every builder the Guide read: <b>do not buy a tool until the step in front of you needs it.</b> StewMac says its kit is made for a small shop and a modest tool budget, with only a few specialist guitar tools. One forum luthier built his first few guitars with a bending machine, a binding jig, one chisel, a body mould, two radius dishes, some go-bars and fewer than five clamps.</p>
@@ -4035,6 +4140,27 @@ window.GUIDE = {
 <p><b>Tier 4: Never, for this build.</b> A side-bending machine (the kit sides come bent), a fretboard-slotting jig (the kit board comes slotted), a binding router set, a full set of radius dishes you do not need yet, and any of the "luthier tool bundle" kits.</p>
 <div class="short">If a tool is not on the kit instructions and the step in front of you does not need it, leave it in the shop. A tool you buy early is a tool that sits in the shed next to the other hobby.</div>
 <p>Sources: <a href="https:<i>www.stewmac.com/video-and-ideas/online-resources/learn-about-building-instruments-and-kits/triple-o-guitar-kit-instructions" target="_blank" rel="noopener">StewMac Triple-O kit instructions</a>, <a href="https:</i>www.woodcraft.com/blogs/luthiery/a-guitar-from-a-kit-the-perfect-start" target="_blank" rel="noopener">Woodcraft</a>, <a href="https://www.luthiersforum.com/forum/viewtopic.php?p=708234" target="_blank" rel="noopener">Luthiers Forum: meagre tools</a>.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> What is the rule about buying tools?</p>
+<label><input type="radio" name="b5_1" value="0"> Buy two of everything</label>
+<label><input type="radio" name="b5_1" value="1"> Buy them all now, you will need them</label>
+<label><input type="radio" name="b5_1" value="2"> Do not buy a tool until the step in front of you needs it</label>
+<label><input type="radio" name="b5_1" value="3"> Only buy red ones</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> Which tool does every source say you will want plenty of?</p>
+<label><input type="radio" name="b5_2" value="0"> Hammers</label>
+<label><input type="radio" name="b5_2" value="1"> Spirit levels</label>
+<label><input type="radio" name="b5_2" value="2"> Clamps</label>
+<label><input type="radio" name="b5_2" value="3"> Sundials</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> Which of these should you NOT buy for this build?</p>
+<label><input type="radio" name="b5_3" value="0"> Clamps</label>
+<label><input type="radio" name="b5_3" value="1"> Eye protection</label>
+<label><input type="radio" name="b5_3" value="2"> A tape measure</label>
+<label><input type="radio" name="b5_3" value="3"> A side-bending machine, because the kit sides come bent</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Where to Buy in Australia"><h3>Where to Buy in Australia</h3>
 <p><b>The kit.</b> The StewMac kit is made in the US. The Guide did not confirm shipping to Australia, so <b>check that first,</b> including shipping cost, GST and delivery time. If it will not ship, ask the Australian suppliers below what kits or pre-bent sides they can supply.</p>
@@ -4044,19 +4170,82 @@ window.GUIDE = {
 <ol><li>Do you sell, or know someone who sells, an acoustic guitar kit with the sides already bent?</li><li>Can I buy a bridge-plate pickup from you, or should I order it?</li><li>Who in Victoria runs a guitar-building workshop or can look over my work?</li></ol>
 <p><b>Humidity.</b> Guitar Kit World's note for Australian builders is the right one: swings in humidity and temperature affect bare wood, so <b>let everything sit in the room you will build in before you start.</b> Do not unbox a kit on Friday and glue on Saturday.</p>
 <div class="short">One phone call to a real luthier supplier will tell you more than ten hours of forums. Make the call.</div>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> What is the first thing to check about the StewMac kit?</p>
+<label><input type="radio" name="b6_1" value="0"> Whether Elon owns it</label>
+<label><input type="radio" name="b6_1" value="1"> Its star sign</label>
+<label><input type="radio" name="b6_1" value="2"> Whether it ships to Australia, and the shipping, GST and delivery time</label>
+<label><input type="radio" name="b6_1" value="3"> Its favourite colour</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> What does the Guide say about humidity?</p>
+<label><input type="radio" name="b6_2" value="0"> Let everything sit in the room you will build in before you start</label>
+<label><input type="radio" name="b6_2" value="1"> Bake the wood</label>
+<label><input type="radio" name="b6_2" value="2"> Build outdoors in a storm</label>
+<label><input type="radio" name="b6_2" value="3"> Ignore it</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>3.</b> What is the Guide&#x27;s advice about forums versus a real supplier?</p>
+<label><input type="radio" name="b6_3" value="0"> Ask a magpie</label>
+<label><input type="radio" name="b6_3" value="1"> Never speak to anyone</label>
+<label><input type="radio" name="b6_3" value="2"> One call to a real luthier supplier beats ten hours of forums</label>
+<label><input type="radio" name="b6_3" value="3"> Forums know everything</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="The Space, the Safety and the Humidity" data-ch="Part Three: The Workshop"><h3>The Space, the Safety and the Humidity</h3>
 <p><b>What you need.</b> A bench you can leave a half-built guitar on, a flat surface, good light, and a room you can keep at a steady temperature and dryness. A spare room or a corner of the shed is enough.</p>
 <p><b>Safety, which is not optional.</b></p>
 <ul><li><b>Eyes and lungs.</b> Wear eye protection when you cut, sand or use chemicals. Wood dust is not good for you, and <b>rosewood and ebony dust in particular can irritate skin and airways.</b> Wear a P2 respirator when sanding and an extraction or open window.</li><li><b>Fumes.</b> Finishing products need ventilation. Read the can. StewMac's own kit instructions say to wear eye protection and gloves when needed and always use proper ventilation.</li><li><b>Sharp things.</b> Chisels and planes go away from the body. Clamp the work, do not hold it.</li><li><b>Finish rags.</b> Some finishing products make rags that can heat up and catch fire as they dry. Lay them flat outside to dry, or soak them in water, as the can says.</li></ul>
 <p><b>Keep a build log.</b> Take a photo at the end of every stage. It costs nothing, and the day something goes wrong you will want the picture of the day before.</p>
-<p><b>How this connects to the progress bar.</b> The bar tracks pages done, not hours spent. A page is done when its "Done when" list is true. Take the time it takes.</p>
+<p><b>How this connects to the progress bar.</b> The bar tracks pages passed, not hours spent. Each stage page has a "Done when" list for the bench, and a quiz for the head. Take the time it takes.</p>
 <p>Source: <a href="https://www.stewmac.com/globalassets/video-and-ideas/online-resources/building-instruments/body-built-acoustic-guitar-kit-instructions/body-built-acoustic-guitar-kit-instructions" target="_blank" rel="noopener">StewMac kit instructions, safety note</a>.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> Which dust is singled out as an irritant?</p>
+<label><input type="radio" name="b7_1" value="0"> Rosewood and ebony</label>
+<label><input type="radio" name="b7_1" value="1"> Pollen from the garden of eden</label>
+<label><input type="radio" name="b7_1" value="2"> Lunar</label>
+<label><input type="radio" name="b7_1" value="3"> Chalk</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> What should you do with finishing rags?</p>
+<label><input type="radio" name="b7_2" value="0"> Lay them flat outside to dry, or soak them in water, as the can says</label>
+<label><input type="radio" name="b7_2" value="1"> Throw them at the neighbour</label>
+<label><input type="radio" name="b7_2" value="2"> Ball them up in a drawer</label>
+<label><input type="radio" name="b7_2" value="3"> Wear them</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> Why keep a build log with a photo each stage?</p>
+<label><input type="radio" name="b7_3" value="0"> For the neighbour to judge</label>
+<label><input type="radio" name="b7_3" value="1"> The day something goes wrong you will want the picture of the day before</label>
+<label><input type="radio" name="b7_3" value="2"> Because the shed demands tribute</label>
+<label><input type="radio" name="b7_3" value="3"> It is mandatory</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Words You Will Need"><h3>Words You Will Need</h3>
 <p>Learn these and the kit instructions stop sounding like another language.</p>
 <div class="tw"><table><thead><tr><th>Word</th><th>What it is</th></tr></thead><tbody><tr><td><b>Top / soundboard</b></td><td>The front of the body, usually spruce. The part that moves the air</td></tr><tr><td><b>Back and sides</b></td><td>The rest of the box, often rosewood or mahogany</td></tr><tr><td><b>Rim</b></td><td>The sides, once bent and joined into the body shape</td></tr><tr><td><b>Braces</b></td><td>Strips of wood glued inside the top and back to hold the string pull and shape the sound</td></tr><tr><td><b>X-brace</b></td><td>The standard top bracing, two long braces crossing near the soundhole</td></tr><tr><td><b>Scalloped</b></td><td>Braces carved away in the middle to let the top move more</td></tr><tr><td><b>Bridge plate</b></td><td>A hard wood plate glued inside the top, under the bridge, to take the string ball ends</td></tr><tr><td><b>Bridge</b></td><td>The glued block on the outside that holds the strings and saddle</td></tr><tr><td><b>Saddle / nut</b></td><td>The two points the string vibrates between (nut at the headstock, saddle at the bridge)</td></tr><tr><td><b>Truss rod</b></td><td>A steel rod inside the neck that you adjust to keep it straight</td></tr><tr><td><b>Fretboard</b></td><td>The ebony or rosewood board on the neck that the frets sit in</td></tr><tr><td><b>Action</b></td><td>How high the strings sit above the frets</td></tr><tr><td><b>Intonation</b></td><td>Whether the guitar plays in tune all the way up the neck</td></tr><tr><td><b>Bolt-on / dovetail</b></td><td>Two ways of joining the neck to the body. Bolt-on is simpler and easier to adjust later</td></tr><tr><td><b>Piezo</b></td><td>A pickup that senses vibration through pressure on a crystal</td></tr></tbody></table></div>
 <div class="short">You do not have to remember all of them. When a page uses a word, it is in this table. Come back here.</div>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> What is the bridge plate?</p>
+<label><input type="radio" name="b8_1" value="0"> The steel in the neck</label>
+<label><input type="radio" name="b8_1" value="1"> A plate you eat dinner off</label>
+<label><input type="radio" name="b8_1" value="2"> A hard wood plate inside the top, under the bridge, that takes the string ball ends</label>
+<label><input type="radio" name="b8_1" value="3"> A plate for the neighbours</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> What is the truss rod?</p>
+<label><input type="radio" name="b8_2" value="0"> A steel rod inside the neck you adjust to keep it straight</label>
+<label><input type="radio" name="b8_2" value="1"> A rod for stirring finish</label>
+<label><input type="radio" name="b8_2" value="2"> A fishing rod for guitars</label>
+<label><input type="radio" name="b8_2" value="3"> The thing Mike hits</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> What does &#x27;action&#x27; mean?</p>
+<label><input type="radio" name="b8_3" value="0"> What the wombat is up to</label>
+<label><input type="radio" name="b8_3" value="1"> How dramatic the build is</label>
+<label><input type="radio" name="b8_3" value="2"> How fast you play</label>
+<label><input type="radio" name="b8_3" value="3"> How high the strings sit above the frets</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 1: Read Everything, Touch Nothing" data-ch="Part Four: The Build"><h3>Stage 1: Read Everything, Touch Nothing</h3>
 <p>Before any glue, do the unglamorous bit.</p>
@@ -4064,6 +4253,27 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>You have read the instructions twice and could explain the order of the build out loud.</li><li>Every part on the list is in front of you.</li><li>The wood has been sitting in the workshop long enough.</li></ul>
 <p><b>Do not buy yet:</b> anything not on the kit list. Do not buy the pickup, the finish or the fret tools until their stages.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> How many times does the Guide say to read the kit instructions before touching glue?</p>
+<label><input type="radio" name="b9_1" value="0"> Twice, start to finish</label>
+<label><input type="radio" name="b9_1" value="1"> Once, fast</label>
+<label><input type="radio" name="b9_1" value="2"> Only the pictures</label>
+<label><input type="radio" name="b9_1" value="3"> Zero</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> What do you do with the wood before you start?</p>
+<label><input type="radio" name="b9_2" value="0"> Bury it for luck</label>
+<label><input type="radio" name="b9_2" value="1"> Soak it overnight</label>
+<label><input type="radio" name="b9_2" value="2"> Let it acclimatise in the room where you will build</label>
+<label><input type="radio" name="b9_2" value="3"> Paint it</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> What should you NOT buy yet?</p>
+<label><input type="radio" name="b9_3" value="0"> Glue</label>
+<label><input type="radio" name="b9_3" value="1"> Anything not on the kit list</label>
+<label><input type="radio" name="b9_3" value="2"> Clamps</label>
+<label><input type="radio" name="b9_3" value="3"> Eye protection</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 2: The Sides and the Rim"><h3>Stage 2: The Sides and the Rim</h3>
 <p>This is where a kit saves you. The sides come <b>accurately bent,</b> which is the step a new builder is most likely to ruin and the one that needs the most specialist gear.</p>
@@ -4073,6 +4283,27 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>The rim is assembled and sits flat on the board with no rocking.</li><li>The linings are on and the edges are even.</li></ul>
 <p><b>Do not buy yet:</b> a side bender, mould or any jig. The kit has done that part.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> Why does a kit save you here?</p>
+<label><input type="radio" name="b10_1" value="0"> The sides come accurately bent, the step new builders most often ruin</label>
+<label><input type="radio" name="b10_1" value="1"> It removes the need for glue</label>
+<label><input type="radio" name="b10_1" value="2"> It comes with a drummer</label>
+<label><input type="radio" name="b10_1" value="3"> It builds the guitar for you</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>2.</b> What do you do before gluing anything?</p>
+<label><input type="radio" name="b10_2" value="0"> Wear gloves on your head</label>
+<label><input type="radio" name="b10_2" value="1"> Ask the wombat</label>
+<label><input type="radio" name="b10_2" value="2"> Close your eyes and hope</label>
+<label><input type="radio" name="b10_2" value="3"> Dry-fit everything</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>3.</b> What does a twisted rim give you?</p>
+<label><input type="radio" name="b10_3" value="0"> Extra bass</label>
+<label><input type="radio" name="b10_3" value="1"> A free upgrade</label>
+<label><input type="radio" name="b10_3" value="2"> A guitar that cannot be fixed</label>
+<label><input type="radio" name="b10_3" value="3"> A cooler shape</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 3: The Top, the Braces and the Tap Plate"><h3>Stage 3: The Top, the Braces and the Tap Plate</h3>
 <p>This is the <b>percussive</b> page, and the one where the Guide asks you to slow down.</p>
@@ -4084,6 +4315,27 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>The braces and bridge plate are on and the top has been checked by someone who has built before.</li><li>You have a written note of what you changed from the kit and why.</li></ul>
 <p><b>Do not buy yet:</b> timber for a second top. Do the first one properly.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> Which is the lowest-risk percussive option for a first build?</p>
+<label><input type="radio" name="b11_1" value="0"> Replace the top with a drum skin</label>
+<label><input type="radio" name="b11_1" value="1"> Hit it harder</label>
+<label><input type="radio" name="b11_1" value="2"> Stock bracing plus a thin tap plate where you strike</label>
+<label><input type="radio" name="b11_1" value="3"> Double the bracing everywhere</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> Which number will the Guide NOT guess?</p>
+<label><input type="radio" name="b11_2" value="0"> The number of frets</label>
+<label><input type="radio" name="b11_2" value="1"> The size and thickness of the tap plate</label>
+<label><input type="radio" name="b11_2" value="2"> Your age</label>
+<label><input type="radio" name="b11_2" value="3"> The number of strings</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> What is the builders&#x27; rule on reinforcement?</p>
+<label><input type="radio" name="b11_3" value="0"> More wood is always better wood</label>
+<label><input type="radio" name="b11_3" value="1"> Never reinforce</label>
+<label><input type="radio" name="b11_3" value="2"> Reinforce only the headstock</label>
+<label><input type="radio" name="b11_3" value="3"> Reinforce where you strike and leave the rest of the top free</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 4: Closing the Box"><h3>Stage 4: Closing the Box</h3>
 <p>Now the top and the back go onto the rim.</p>
@@ -4092,6 +4344,27 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>Top and back are glued, the box is closed and the edges are flush.</li><li>Nothing rattles when you gently tap the body.</li></ul>
 <p><b>Do not buy yet:</b> binding tools. If your kit has binding, follow the kit's method, or skip it if you can.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> What does the Guide say about a bad glue joint?</p>
+<label><input type="radio" name="b12_1" value="0"> Ignore it, nobody will see</label>
+<label><input type="radio" name="b12_1" value="1"> Hide it with a sticker</label>
+<label><input type="radio" name="b12_1" value="2"> Redo it now, because it cannot be fixed once the guitar is strung</label>
+<label><input type="radio" name="b12_1" value="3"> Blame the humidity</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> What goes inside before the box is closed?</p>
+<label><input type="radio" name="b12_2" value="0"> Your label and the maker&#x27;s marks, because you will never see the inside again</label>
+<label><input type="radio" name="b12_2" value="1"> A cheese sandwich</label>
+<label><input type="radio" name="b12_2" value="2"> A small note to the neighbour</label>
+<label><input type="radio" name="b12_2" value="3"> The wombat</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> What do spool clamps or go-bars give you?</p>
+<label><input type="radio" name="b12_3" value="0"> A loud noise</label>
+<label><input type="radio" name="b12_3" value="1"> A free arm workout</label>
+<label><input type="radio" name="b12_3" value="2"> Extra volume</label>
+<label><input type="radio" name="b12_3" value="3"> An even press all the way round</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 5: The Neck"><h3>Stage 5: The Neck</h3>
 <p>This is the stage that decides how the guitar plays.</p>
@@ -4102,6 +4375,27 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>The neck is attached, straight, and the angle is checked by a straight edge and a string.</li><li>The truss rod turns smoothly.</li></ul>
 <p><b>Do not buy yet:</b> neck jigs and special routers. The kit's fit should be close already.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> Why did the Guide point you at a bolt-on neck kit?</p>
+<label><input type="radio" name="b13_1" value="0"> It sounds like a violin</label>
+<label><input type="radio" name="b13_1" value="1"> It is the simpler build and easier to adjust or replace later</label>
+<label><input type="radio" name="b13_1" value="2"> It is shinier</label>
+<label><input type="radio" name="b13_1" value="3"> It is the only one that exists</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>2.</b> What does the neck angle let you do later?</p>
+<label><input type="radio" name="b13_2" value="0"> Pay less tax</label>
+<label><input type="radio" name="b13_2" value="1"> Change colour</label>
+<label><input type="radio" name="b13_2" value="2"> Stop the rain</label>
+<label><input type="radio" name="b13_2" value="3"> Set the action</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> What should you do before any glue or bolts?</p>
+<label><input type="radio" name="b13_3" value="0"> A dry run with a straight edge and a string along the neck</label>
+<label><input type="radio" name="b13_3" value="1"> Run around the house</label>
+<label><input type="radio" name="b13_3" value="2"> Skip it</label>
+<label><input type="radio" name="b13_3" value="3"> Ask the cat</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 6: Fretboard and Frets"><h3>Stage 6: Fretboard and Frets</h3>
 <p><b>The board.</b> Kit fretboards generally come slotted, so you do not need a slotting jig. Check yours. The board is glued to the neck, then <b>shaped and radiused</b> if the kit does not do that for you.</p>
@@ -4111,6 +4405,27 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>Every fret is seated, the ends are smooth and nothing catches your hand on the edge of the board.</li><li>A straight edge across the tops shows no high spots.</li></ul>
 <p><b>Do not buy yet:</b> a full fretting tool set, unless you plan to build more than one guitar.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> What does levelling the frets do?</p>
+<label><input type="radio" name="b14_1" value="0"> Makes every fret the same height</label>
+<label><input type="radio" name="b14_1" value="1"> Makes them taste better</label>
+<label><input type="radio" name="b14_1" value="2"> Makes them louder</label>
+<label><input type="radio" name="b14_1" value="3"> Makes them taller</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> What does the Guide approve of for the fretting step?</p>
+<label><input type="radio" name="b14_2" value="0"> Skipping frets</label>
+<label><input type="radio" name="b14_2" value="1"> Paying a guitar tech to level, crown and polish, which is cheaper than buying tools you use once</label>
+<label><input type="radio" name="b14_2" value="2"> Using cheese</label>
+<label><input type="radio" name="b14_2" value="3"> Doing it with a spoon</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> What is &#x27;crowning&#x27;?</p>
+<label><input type="radio" name="b14_3" value="0"> Painting the headstock gold</label>
+<label><input type="radio" name="b14_3" value="1"> Putting a tiny crown on the guitar</label>
+<label><input type="radio" name="b14_3" value="2"> Naming a king</label>
+<label><input type="radio" name="b14_3" value="3"> Re-rounding the top of each fret</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 7: Bridge and Pickup"><h3>Stage 7: Bridge and Pickup</h3>
 <p><b>The bridge.</b> The bridge is glued to the top in exactly the right spot. Get that wrong and the guitar will never play in tune. Mark the position carefully, clamp it, and check twice.</p>
@@ -4122,6 +4437,27 @@ window.GUIDE = {
 <ul><li>The bridge is glued, square and in the right place, with the saddle slot cut.</li><li>The pickup is mounted and its cable is routed to the endpin hole.</li></ul>
 <p><b>Do not buy yet:</b> the extra pickups.</p>
 <p>Source: <a href="https://www.djangobooks.com/Item/schatten-hfn-active" target="_blank" rel="noopener">Schatten HFN (DjangoBooks)</a>.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> What happens if the bridge is glued in the wrong spot?</p>
+<label><input type="radio" name="b15_1" value="0"> Nothing</label>
+<label><input type="radio" name="b15_1" value="1"> The guitar will never play in tune</label>
+<label><input type="radio" name="b15_1" value="2"> It plays itself</label>
+<label><input type="radio" name="b15_1" value="3"> It gets louder</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> When should you decide about the bridge-plate pickup?</p>
+<label><input type="radio" name="b15_2" value="0"> Next summer</label>
+<label><input type="radio" name="b15_2" value="1"> Before you close the box, because it goes inside the top</label>
+<label><input type="radio" name="b15_2" value="2"> Never</label>
+<label><input type="radio" name="b15_2" value="3"> After the funeral</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> What does the Guide say is cheap to do now and annoying later?</p>
+<label><input type="radio" name="b15_3" value="0"> Buying more clamps</label>
+<label><input type="radio" name="b15_3" value="1"> Leaving room inside for the pickup and knowing where the jack goes</label>
+<label><input type="radio" name="b15_3" value="2"> Painting the shed</label>
+<label><input type="radio" name="b15_3" value="3"> Learning to juggle</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 8: Finish"><h3>Stage 8: Finish</h3>
 <p>The finish protects the wood and shapes the look. It also matters for a percussive guitar, because you will be hitting it.</p>
@@ -4130,6 +4466,27 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>The body and neck are finished and have been left alone to cure.</li><li>You have not touched them for as long as the finish instructions say.</li></ul>
 <p><b>Do not buy yet:</b> spray equipment. Aerosol is fine for a first build.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> What beats one thick coat?</p>
+<label><input type="radio" name="b16_1" value="0"> Zero coats</label>
+<label><input type="radio" name="b16_1" value="1"> One coat of honey</label>
+<label><input type="radio" name="b16_1" value="2"> Several thin coats with long cures</label>
+<label><input type="radio" name="b16_1" value="3"> A coat of arms</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>2.</b> What is the percussive trade-off in finish?</p>
+<label><input type="radio" name="b16_2" value="0"> Thin is always better</label>
+<label><input type="radio" name="b16_2" value="1"> Thick is always better</label>
+<label><input type="radio" name="b16_2" value="2"> There is no trade-off</label>
+<label><input type="radio" name="b16_2" value="3"> Thin is kinder to the sound, hard and thick is kinder to your knuckles</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> How long does finish take to fully harden?</p>
+<label><input type="radio" name="b16_3" value="0"> Weeks, not days</label>
+<label><input type="radio" name="b16_3" value="1"> Until the next election</label>
+<label><input type="radio" name="b16_3" value="2"> One sneeze</label>
+<label><input type="radio" name="b16_3" value="3"> Four minutes</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Stage 9: Setup and Strings"><h3>Stage 9: Setup and Strings</h3>
 <p>A guitar is not finished until it is <b>set up.</b> This is the difference between "a guitar" and "a guitar that plays."</p>
@@ -4140,23 +4497,107 @@ window.GUIDE = {
 <p><b>Done when:</b></p>
 <ul><li>The guitar is strung, in tune, plays cleanly up the neck and does not buzz when you hit it.</li></ul>
 <p><b>You have built a guitar.</b></p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> What is the difference between &#x27;a guitar&#x27; and &#x27;a guitar that plays&#x27;?</p>
+<label><input type="radio" name="b17_1" value="0"> Setup</label>
+<label><input type="radio" name="b17_1" value="1"> Moon phase</label>
+<label><input type="radio" name="b17_1" value="2"> Colour</label>
+<label><input type="radio" name="b17_1" value="3"> A badge</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> What does the Guide suggest for a typical starting action at the 12th fret?</p>
+<label><input type="radio" name="b17_2" value="0"> Exactly 40 mm</label>
+<label><input type="radio" name="b17_2" value="1"> About 2 to 2.5 mm on the bass side and 1.5 to 2 mm on the treble side</label>
+<label><input type="radio" name="b17_2" value="2"> As high as a cat</label>
+<label><input type="radio" name="b17_2" value="3"> Touching the frets</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> What does the Guide advise about the first setup?</p>
+<label><input type="radio" name="b17_3" value="0"> Never set it up</label>
+<label><input type="radio" name="b17_3" value="1"> Do it blindfolded</label>
+<label><input type="radio" name="b17_3" value="2"> Ask the wombat</label>
+<label><input type="radio" name="b17_3" value="3"> Pay a good tech to do it once, and watch</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Wiring It for Drums" data-ch="Part Five: Play It"><h3>Wiring It for Drums</h3>
 <p>A bridge-plate pickup on its own sounds like a guitar. To get the percussion you need to treat it like a kit.</p>
 <ul><li><b>Start simple.</b> Plug the HFN's output into a quiet amp or a DI box and learn how it behaves. Percussion hits hard, so go gently with the volume at first.</li><li><b>Add a body source later,</b> if you want one. A small transducer on the body picks up thumps. Dawes describes a separate pickup for this, <b>EQ'd and compressed like a kick drum with a limiter on it,</b> which is a mixing job, not a build job.</li><li><b>Feedback.</b> Loud, low thumps can feed back through the body. Turn down the low end and move away from the speaker.</li></ul>
 <p><b>Done when:</b> you can plug in, hit the top and get a clean knock without the amp howling.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> How should you start with the pickup?</p>
+<label><input type="radio" name="b18_1" value="0"> Full volume immediately</label>
+<label><input type="radio" name="b18_1" value="1"> Plug into a quiet amp or DI box and learn how it behaves, with the volume low</label>
+<label><input type="radio" name="b18_1" value="2"> Never plug it in</label>
+<label><input type="radio" name="b18_1" value="3"> Plug it in the oven</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> Dawes&#x27;s kick-drum pickup is described as:</p>
+<label><input type="radio" name="b18_2" value="0"> Wired to a toaster</label>
+<label><input type="radio" name="b18_2" value="1"> Painted purple</label>
+<label><input type="radio" name="b18_2" value="2"> EQ&#x27;d and compressed like a kick drum with a limiter on it</label>
+<label><input type="radio" name="b18_2" value="3"> Hidden in a boot</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> What fixes feedback from loud low thumps?</p>
+<label><input type="radio" name="b18_3" value="0"> Turn up the high end</label>
+<label><input type="radio" name="b18_3" value="1"> Hit harder</label>
+<label><input type="radio" name="b18_3" value="2"> Whisper</label>
+<label><input type="radio" name="b18_3" value="3"> Turn down the low end and move away from the speaker</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="Learning to Hit It"><h3>Learning to Hit It</h3>
 <p>You are a drummer of ten years. That is your head start. The rest is <b>independence:</b> the thumb and fingers carrying the notes while the other hand hits.</p>
 <ul><li><b>Start without the guitar's top.</b> Practise the rhythms on your knee, on the table, on the side of a pillow. Get the timing in your hands before you ask the guitar to take it.</li><li><b>Learn the sounds one at a time:</b> the thump on the upper bout, the slap on the strings near the soundhole, the knock near the bridge, the scratch along the top. Watch Mike do them and copy what you see.</li><li><b>Protect the top.</b> If you hit the top with your knuckles all day, the finish will show it. Some players add a protective plate. Dawes points at a feature on his guitar that he says protects it from percussive scratching, and he jokes about what happens to Tommy Emmanuel's.</li><li><b>Use the Guide's own course.</b> The maths and the tuning are in <a href="#" data-open="guitar">Your Guitar Is a Tuned Weapon</a>. Mike's own record is the reference in <a href="#" data-open="mikedawes">Mike Dawes: The Guitarist of 2026</a>.</li></ul>
 <div class="short">Ten minutes a day beats three hours on Sunday. It is still true.</div>
 <p><b>Done when:</b> you can hold a steady beat with one hand and play a simple tune with the other, on the guitar you built.</p>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> Where do you practise the rhythms first?</p>
+<label><input type="radio" name="b19_1" value="0"> On the neighbour&#x27;s car</label>
+<label><input type="radio" name="b19_1" value="1"> On your knee, the table, or a pillow</label>
+<label><input type="radio" name="b19_1" value="2"> On a stranger</label>
+<label><input type="radio" name="b19_1" value="3"> In traffic</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>2.</b> What is your head start, from ten years of drumming?</p>
+<label><input type="radio" name="b19_2" value="0"> A nicer car</label>
+<label><input type="radio" name="b19_2" value="1"> More clamps</label>
+<label><input type="radio" name="b19_2" value="2"> Hair</label>
+<label><input type="radio" name="b19_2" value="3"> Independence between the hands</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> What is the Guide&#x27;s rule for practice?</p>
+<label><input type="radio" name="b19_3" value="0"> Once a year</label>
+<label><input type="radio" name="b19_3" value="1"> Ten minutes a day beats three hours on Sunday</label>
+<label><input type="radio" name="b19_3" value="2"> Never practise</label>
+<label><input type="radio" name="b19_3" value="3"> Only on Sundays</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section>
 <section class="pg" data-t="After the First One"><h3>After the First One</h3>
 <p>If the bug has bitten, this is the road to a scratch build. It is a different job, so treat it as a second book.</p>
 <ul><li><b>Plans.</b> Buy or find full-size plans for the body shape you want. Print them and check the ruler before trusting them.</li><li><b>Timber.</b> Australian suppliers sell tops, back-and-side sets, neck blanks and fingerboards. Locally grown tonewoods are part of the story here: Maton, for one, pioneered blackwood as a tonewood and has built guitars from bunya.</li><li><b>Jigs and tools.</b> Now the tools you skipped become useful: a side bender or heat blanket, radius dishes, a binding set and a drill press. Buy them one at a time, when a step demands them.</li><li><b>A reinforced top, properly.</b> Ask a luthier to walk you through a reinforced layout, or do a course. This is where Mike Dawes's guitar comes from: someone who has built a lot of them and tuned the top by hand.</li><li><b>Your own voice.</b> Pick the woods and the shape, then build the guitar you play.</li></ul>
 <p>Sources: <a href="https:<i>maton.com.au/?p=603" target="_blank" rel="noopener">Maton: timber and tonewoods</a>, <a href="https:</i>tasmaniantonewoods.com/" target="_blank" rel="noopener">Tasmanian Tonewoods</a>.</p>
 <div class="short">Build the guitar. Bring it to Mind Garden. Play it by the fire. Let everyone see how far through the book you got.</div>
+<h4 style="margin:18px 0 8px;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)">Prove it</h4>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="3"><p><b>1.</b> What do you do about jigs and tools for a scratch build?</p>
+<label><input type="radio" name="b20_1" value="0"> Never buy any</label>
+<label><input type="radio" name="b20_1" value="1"> Borrow the shed</label>
+<label><input type="radio" name="b20_1" value="2"> Buy them all in one go</label>
+<label><input type="radio" name="b20_1" value="3"> Buy them one at a time, when a step demands them</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> Who pioneered blackwood as a tonewood, per the Guide&#x27;s source?</p>
+<label><input type="radio" name="b20_2" value="0"> A kitchen</label>
+<label><input type="radio" name="b20_2" value="1"> Maton</label>
+<label><input type="radio" name="b20_2" value="2"> A wombat</label>
+<label><input type="radio" name="b20_2" value="3"> The Guide</label>
+</div>
+<div class="qz-q" data-a="3"><p><b>3.</b> What is the last line of the book?</p>
+<label><input type="radio" name="b20_3" value="0"> See you next year.</label>
+<label><input type="radio" name="b20_3" value="1"> Good luck.</label>
+<label><input type="radio" name="b20_3" value="2"> The end.</label>
+<label><input type="radio" name="b20_3" value="3"> Build the guitar. Bring it to Mind Garden. Play it by the fire.</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section></div>`
       ],
       see:["guitarbuild","mikedawes","guitar","makingbow"] },
