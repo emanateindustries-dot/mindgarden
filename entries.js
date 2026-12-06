@@ -1086,26 +1086,6 @@ window.GUIDE = {
         `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>Maybe we should panic. Then breathe, and have a snack.</b>`
       ],
       see:["safety","kevin","day","find"] },
-    { id:"dancefight", edited:"2026-12-06", by:"claude", cat:"Things", title:"Dance Fighting: The Only Violence Permitted at Mind Garden",
-      quote:["Dance like everybody's voting."],
-      text:[
-        `<div class="short">There is exactly one kind of fight allowed at Mind Garden, and it is a dance fight. Nobody gets touched. Somebody wins. The group decides who.</div>`,
-        `<div class="sec">The Rule</div>`,
-        `Mind Garden is a peaceful place, and the Guide would like that to stay true. So when two parties find they have a disagreement that words cannot settle, there is one approved method, and only one: <b>the dance fight.</b> It is the only violence permitted on the block, and it is <b>non-physical,</b> delivered through <b>non-contact dance only.</b> No hands, no feet, no shoulders, no accidents. If you can touch the other person, you are not dance fighting. You are doing something else, and it is not allowed here.`,
-        `<div class="sec">How a Dance Fight Works</div>`,
-        `<ul><li><b>Two dancers, one floor.</b> They face each other at a respectful distance. The distance is wider than you think.</li><li><b>Everything is delivered through dance.</b> Attack, defence, insults, apologies and dramatic exits all happen in movement.</li><li><b>No contact, ever.</b> The whole point is that every blow lands without arriving. Contact ends the fight, and the person who made it has not won.</li><li><b>There is a winner.</b> The Guide does not believe in a draw, a respectful nod or a "we are all winners." Somebody wins, and everybody watching knows it.</li></ul>`,
-        `<div class="sec">Who Decides</div>`,
-        `<b>The group decides.</b> There is no judge, no panel and no scoreboard. The people who are there watch the fight, and they make the call together, loudly if necessary. That is the only rule on the day that is also a democracy.`,
-        `<div class="short">The Guide's advice to the loser: take it well. You were beaten, fairly, by a room.</div>`,
-        `<div class="sec">A Warning From Brodie</div>`,
-        `Brodie is teaching his kids to dance fight. He reports, in his own words, that they will fuck up your kids at Mind Garden, and that you should not be a sucker, because his spawn are savages. The Guide is not in a position to verify this, and has decided not to test it. If you bring children to the Door, <a href="#" data-open="children">the rules for children</a> still apply. Teach yours some footwork first.`,
-        `<div class="sec">Where It Happens</div>`,
-        `Somewhere with room, and flat ground, and a bit of an audience. <a href="#" data-open="trench">The Trench</a> is already a purpose-built dance floor, built by a river, so the Guide suggests that is the natural venue. The Guide does not run a fixed schedule for dance fights: they start when someone calls one.`,
-        `<div class="sec">The Etiquette</div>`,
-        `<ul><li>Nobody is forced into a dance fight. You can simply decline, and watch.</li><li>Keep it non-contact, whoever you are fighting and however good it feels.</li><li>Take the group's decision. It is final, and it is the only one that counts.</li><li>If you do not want to dance fight, you may still <a href="#" data-open="panic">panic</a>. That is allowed too.</li></ul>`,
-        `<div class="short">The only fight allowed at Mind Garden is a dance fight. Everybody gets a vote, and nobody gets hurt.</div>`
-      ],
-      see:["trench","children","rules"] },
     { id:"love", edited:"2026-11-25", cat:"Things", title:"Love",
       quote:["Mostly harmless. Occasionally load-bearing."],
       text:[
@@ -5712,6 +5692,26 @@ window.GUIDE = {
         `<div class="short">So: play the board, check before you move, and do your puzzles. The rest is practice.</div>`
       ],
       see:["unplugged","easyforyou"] },
+    { id:"dancefight", edited:"2026-12-06", by:"claude", cat:"Brodie's Hobbies", title:"Dance Fighting: The Only Violence Permitted at Mind Garden",
+      quote:["Dance like everybody's voting."],
+      text:[
+        `<div class="short">There is exactly one kind of fight allowed at Mind Garden, and it is a dance fight. Nobody gets touched. Somebody wins. The group decides who.</div>`,
+        `<div class="sec">The Rule</div>`,
+        `Mind Garden is a peaceful place, and the Guide would like that to stay true. So when two parties find they have a disagreement that words cannot settle, there is one approved method, and only one: <b>the dance fight.</b> It is the only violence permitted on the block, and it is <b>non-physical,</b> delivered through <b>non-contact dance only.</b> No hands, no feet, no shoulders, no accidents. If you can touch the other person, you are not dance fighting. You are doing something else, and it is not allowed here.`,
+        `<div class="sec">How a Dance Fight Works</div>`,
+        `<ul><li><b>Two dancers, one floor.</b> They face each other at a respectful distance. The distance is wider than you think.</li><li><b>Everything is delivered through dance.</b> Attack, defence, insults, apologies and dramatic exits all happen in movement.</li><li><b>No contact, ever.</b> The whole point is that every blow lands without arriving. Contact ends the fight, and the person who made it has not won.</li><li><b>There is a winner.</b> The Guide does not believe in a draw, a respectful nod or a "we are all winners." Somebody wins, and everybody watching knows it.</li></ul>`,
+        `<div class="sec">Who Decides</div>`,
+        `<b>The group decides.</b> There is no judge, no panel and no scoreboard. The people who are there watch the fight, and they make the call together, loudly if necessary. That is the only rule on the day that is also a democracy.`,
+        `<div class="short">The Guide's advice to the loser: take it well. You were beaten, fairly, by a room.</div>`,
+        `<div class="sec">A Warning From Brodie</div>`,
+        `Brodie is teaching his kids to dance fight. He reports, in his own words, that they will fuck up your kids at Mind Garden, and that you should not be a sucker, because his spawn are savages. The Guide is not in a position to verify this, and has decided not to test it. If you bring children to the Door, <a href="#" data-open="children">the rules for children</a> still apply. Teach yours some footwork first.`,
+        `<div class="sec">Where It Happens</div>`,
+        `Somewhere with room, and flat ground, and a bit of an audience. <a href="#" data-open="trench">The Trench</a> is already a purpose-built dance floor, built by a river, so the Guide suggests that is the natural venue. The Guide does not run a fixed schedule for dance fights: they start when someone calls one.`,
+        `<div class="sec">The Etiquette</div>`,
+        `<ul><li>Nobody is forced into a dance fight. You can simply decline, and watch.</li><li>Keep it non-contact, whoever you are fighting and however good it feels.</li><li>Take the group's decision. It is final, and it is the only one that counts.</li><li>If you do not want to dance fight, you may still <a href="#" data-open="panic">panic</a>. That is allowed too.</li></ul>`,
+        `<div class="short">The only fight allowed at Mind Garden is a dance fight. Everybody gets a vote, and nobody gets hurt.</div>`
+      ],
+      see:["trench","children","rules"] },
     { id:"makingbow", edited:"2026-12-05", cat:"Brodie's Hobbies", title:"The Making of the Bow",
       quote:["Brodie did not choose bow hunting. It chose him, by accident, and now he is building the thing."],
       text:[
