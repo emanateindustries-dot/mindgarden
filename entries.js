@@ -838,10 +838,10 @@ window.GUIDE = {
 
     /* ================= THINGS ================= */
     { id:"finishedworks", edited:"2026-12-06", cat:"Things", title:"Finished Works",
-      quote:["Done is done. Leave it alone."],
+      quote:["Done is done. Fix the facts, leave the rest alone."],
       text:[
-        `<div class="short">The works listed here are <b>finished.</b> They are signed, sealed and not to be changed. If you find a typo in one, it is not a typo. It is a feature of the finished work.</div>`,
-        `Everything else in the Guide is a work in progress, which is a polite way of saying it is being fiddled with at all hours. This entry is the opposite. It is the shelf where a work goes when Brodie and his co-author agree it is done, and once it is on the shelf nobody touches it again.`,
+        `<div class="short">The works listed here are <b>finished.</b> They are signed, sealed and not to be rewritten. The only thing that can change them is a correction: an error in the story or a mistake in the facts. Nothing else gets touched.</div>`,
+        `Everything else in the Guide is a work in progress, which is a polite way of saying it is being fiddled with at all hours. This entry is the opposite. It is the shelf where a work goes when Brodie and his co-author agree it is done, and once it is on the shelf the only edits allowed are fixes to a mistake in the story or the facts.`,
         `<div class="sec">The Sealed Shelf</div>`,
         `<ul><li><a href="#" data-open="lifesabeach"><b>Life's a Beach</b></a></li></ul>`,
         `More will go on the shelf when they are finished, and not a minute before.`
