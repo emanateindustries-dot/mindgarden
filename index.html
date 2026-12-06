@@ -208,6 +208,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 #certov{display:none}
 @media print{@page{size:A4 landscape;margin:0}body.certprint>*:not(#certov){display:none!important}body.certprint #certov{display:flex!important;position:static;align-items:center;justify-content:center;width:100vw;height:100vh;background:#fff}body.certprint #certov img{max-width:100%;max-height:100vh}}
 .qz-go{display:block;width:100%;padding:12px;border-radius:10px;border:0;background:var(--ink,#222);color:#fff;font-weight:600;font-size:15px;font-family:inherit;margin:8px 0}.qz-res{margin:8px 0 14px;font-size:15px;line-height:1.5}
+.bp-banner{background:var(--ink);color:#fff;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px;line-height:1.45}.bp-banner b{font-weight:700}.bp-bar{height:6px;background:rgba(255,255,255,.25);border-radius:3px;overflow:hidden;margin:8px 0 6px}.bp-bar i{display:block;height:100%;background:#fff;width:0;transition:width .3s}.bp-banner small{opacity:.75;font-size:12px}.bp-banner button{background:none;border:0;color:#fff;opacity:.7;font:12px Inter;text-decoration:underline;cursor:pointer;padding:0;margin-left:6px}.bp-pill{display:inline-block;font:700 11px Inter;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:20px;padding:3px 10px;margin:0 0 10px;color:var(--mute)}.bp-pill.doing{border-color:var(--ink);color:var(--ink)}.bp-pill.done{background:var(--ink);border-color:var(--ink);color:#fff}.bp-own{margin:0 0 10px}.bp-own select{font:14px Inter;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}.bk-toc button.bpd em{color:var(--ink);font-weight:700}
 .bk-bar{position:sticky;bottom:0;background:var(--paper);padding:8px 0 calc(10px + env(safe-area-inset-bottom));margin-top:14px;border-top:1px solid var(--line)}
 .bk-prog{height:3px;background:var(--line);border-radius:2px;overflow:hidden;margin-bottom:8px}.bk-prog i{display:block;height:100%;background:var(--ink);width:0;transition:width .25s}
 .bk-row{display:flex;gap:8px}
@@ -567,6 +568,38 @@ function comingInit(){
 }
 
 /* ---------- paged books inside entries ---------- */
+
+/* ---------- public build progress for books (data-progress) ---------- */
+function initProgress(){
+  document.querySelectorAll('.book[data-progress]').forEach(bk=>{
+    if(bk._bp) return; bk._bp=1;
+    const id=bk.dataset.progress, pg=[...bk.querySelectorAll('.pg')];
+    const ban=document.createElement('div'); ban.className='bp-banner'; ban.innerHTML='Loading Brodie\'s progress...'; bk.insertBefore(ban,bk.firstChild);
+    let st={}; const code=()=>{try{return localStorage.getItem('mg-owner')||''}catch(e){return ''}};
+    const pills=pg.map((p,i)=>{const w=document.createElement('div'); p.insertBefore(w,p.querySelector('h3')); return w});
+    function draw(){
+      const n=pg.length, d=pg.filter((_,i)=>st[i]==='done').length;
+      let cur=pg.findIndex((_,i)=>st[i]==='doing'); if(cur<0) cur=pg.findIndex((_,i)=>st[i]!=='done');
+      ban.innerHTML='<b>Brodie\'s progress through this book: '+d+' of '+n+' pages done.</b><div class="bp-bar"><i style="width:'+(d/n*100)+'%"></i></div><small>'+(d===n?'The guitar is built.':'Now on: '+(pg[cur].dataset.t||''))+'</small><button type="button" data-bpown>Brodie only</button>';
+      pg.forEach((p,i)=>{
+        const s=st[i]||'todo', lab={todo:'Not started',doing:'Brodie is on this now',done:'Brodie has done this'}[s];
+        let h='<span class="bp-pill '+s+'">'+lab+'</span>';
+        if(code()) h+='<div class="bp-own"><select data-bpset="'+i+'"><option value="todo"'+(s==='todo'?' selected':'')+'>Not started</option><option value="doing"'+(s==='doing'?' selected':'')+'>Doing now</option><option value="done"'+(s==='done'?' selected':'')+'>Done</option></select></div>';
+        pills[i].innerHTML=h;
+      });
+      bk.querySelectorAll('.bk-toc button[data-bkgo]').forEach(b=>{b.classList.toggle('bpd',st[+b.dataset.bkgo]==='done')});
+    }
+    function load(){MG.rpc('mg_build_get',{p_book:id}).then(r=>{st={};(r||[]).forEach(x=>st[x.page]=x.state);draw()}).catch(()=>{ban.innerHTML='Brodie\'s progress is not loading right now.'})}
+    bk.addEventListener('click',e=>{
+      if(e.target.closest('[data-bpown]')){ if(code()){try{localStorage.removeItem('mg-owner')}catch(x){} draw(); return;} const c=prompt('Owner code (Brodie only):'); if(c){try{localStorage.setItem('mg-owner',c.trim())}catch(x){} draw()} }
+    });
+    bk.addEventListener('change',e=>{
+      const sel=e.target.closest('[data-bpset]'); if(!sel) return; const i=+sel.dataset.bpset, v=sel.value;
+      MG.rpc('mg_build_set',{p_code:code(),p_book:id,p_page:i,p_state:v}).then(ok=>{ if(ok){st[i]=v;draw()} else {try{localStorage.removeItem('mg-owner')}catch(x){} alert('That owner code did not work.'); draw()} }).catch(()=>alert('Could not save. Try again.'));
+    });
+    load();
+  });
+}
 function initBooks(){
   const sh=$('#sheet'); sh.classList.toggle('bookmode',!!sh.querySelector('.book'));
   sh.querySelectorAll('.book').forEach(bk=>{
@@ -599,6 +632,7 @@ function initBooks(){
     bk.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
     bk.addEventListener('touchend',e=>{const t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;if(Math.abs(dx)>70&&Math.abs(dy)<45&&!e.target.closest('.tw,.fm,.bk-toc')) go(cur+(dx<0?1:-1),true)},{passive:true});
   });
+  try{initProgress()}catch(e){}
 }
 
 
