@@ -2316,7 +2316,7 @@ window.GUIDE = {
         `<div class="sec">A True One</div>`,
         `The Guide is going to step out of the story for a minute.`,
         `Brodie&rsquo;s dad, Neil, worked on a fishing boat. A winch on that boat had no safety on it. It should have had a double lock-out, and it did not, because companies do not always think in systems. Every part looks fine on its own, and nobody asks what happens when a hand meets it. Neil lost fingers. His index finger is still there, straight and mangled, and he calls it his Filipino stiffy. He says it often, and he jokes about it with the mostly Filipino crew he worked with.`,
-        `There is a second half. Once Neil got his payout, Brodie found a bush block, and Neil bought it. That block is where the Mind Garden is. A winch with no safety on it is the reason this place exists, and the reason you are reading this book.`,
+        `There is a second half. Once Neil got his payout, Brodie found a bush block, and Neil bought it, because he needed the bush to heal. That block is where the Mind Garden is. A winch with no safety on it is the reason this place exists, and the reason you are reading this book.`,
         `Ceaszer ignored a warning that was right there on the box. Neil&rsquo;s winch did not have one. Between the two of them, that is the whole lesson: the person at the button should listen, and the people who build the button should not leave it to chance. If you are ever at the Mind Garden, ask Neil to show you the finger.`,
         `<div class="sec">The Guide Does the Maths</div>`,
         `Ceaszer would like to explain this part himself. The Guide is going to do it first, because he will not stop once he starts.`,
