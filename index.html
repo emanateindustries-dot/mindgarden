@@ -850,6 +850,15 @@ document.addEventListener('click',function(ev){
   o.querySelector('button').onclick=function(){o.remove()};o.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){o.remove()})});
   document.body.appendChild(o);
 });
+document.addEventListener('click',function(ev){
+  var a=ev.target.closest&&ev.target.closest('a.keynote'); if(!a) return;
+  ev.preventDefault();
+  var o=document.createElement('div');
+  o.style.cssText='position:fixed;inset:0;z-index:99999;background:#fff;color:#222;overflow:auto;padding:22px;font:15px/1.6 Inter,system-ui,-apple-system,sans-serif';
+  o.innerHTML='<button type="button" style="font:inherit;font-size:14px;background:none;border:0;color:#666;cursor:pointer;padding:0 0 22px">\u2039 Back</button><div style="max-width:520px"><p style="margin:0 0 14px">Brodie is still writing this one. Come back later.</p></div>';
+  o.querySelector('button').onclick=function(){o.remove()};
+  document.body.appendChild(o);
+});
 </script>
 </body>
 </html>

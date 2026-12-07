@@ -2281,7 +2281,7 @@ window.GUIDE = {
         `<div class="sec">The Gift</div>`,
         `Ruben Von Qubit is annoyed, and the Guide wants this on the record. Ruben has solved the universe with a cube and it will be years before anyone notices. Meanwhile Ceaszer is rich without trying, masters fields in a fortnight, and now has an effect named after him. It pisses Ruben off.`,
         `Nobody here in the third dimension has noticed the rest of Ruben&rsquo;s body of work either, and there is a lot of it. His final work, the one he will finish before he leaves, is a custom pizza oven. It has taken him many years to fabricate. The pizzas that come out of it are not really pizzas. Each one is more mathematics for the dimensions he works in, baked flat and unnoticed, and eaten by people who think they are just having dinner.`,
-        `So Ruben gives him a present: a 3D printer that can print infinities. On the back, small and unlabelled, is a button that looks exactly like a reset switch. Ruben even prints a little inlay for it. It says <i>buttons are not toys</i>.`,
+        `So Ruben gives him a present: a 3D printer that can print infinities. On the back, small and unlabelled, is a <a href="#" class="keynote" style="color:inherit;text-decoration:none;cursor:text">button</a> that looks exactly like a reset switch. Ruben even prints a little inlay for it. It says <i>buttons are not toys</i>.`,
         `Ruben knows exactly what will happen. That is the whole plan.`,
         `<div class="sec">The Good Months</div>`,
         `Ceaszer does not read the inlay. He prints wonderful things, and with the help of his adoring family he prints cheap toys for everyone in their circle, out of love. For months it is lovely. The printer works. The button stays alone.`,
