@@ -2288,7 +2288,7 @@ window.GUIDE = {
         `Ceaszer does not read the inlay. He prints wonderful things, and with the help of his adoring family he prints cheap toys for everyone in their circle, out of love. For months it is lovely. The printer works. The button stays alone.`,
         `Then the spool runs out. For the first time in a very long time, Ceaszer has to do something himself. He has to change the reel. He reaches round the back. He presses the button.`,
         `<div class="sec">The Seventh Dimension</div>`,
-        `Pressing it unlocks a new function. The printer can now print into the <b>seventh dimension</b>, and Ruben, who knew this, is watching from wherever Ruben watches things from. The seventh dimension is folded into the third and cannot be seen. Whatever you print there arrives hidden inside the things you can.`,
+        `Pressing it unlocks a new function. The printer can now print into the <b>seventh dimension</b>, and Ruben, who knew this, is watching from wherever Ruben watches things from. The seventh dimension is folded into the third and cannot be seen. Whatever you print there arrives hidden inside the things you can. The Guide has noticed that the seventh of anything is usually where the interesting part starts.`,
         `<div class="sec">The Night of the Banana</div>`,
         `It is late, the house is quiet, and Ceaszer is having a night. His youngest comes in and asks for a katana. A toy one. Ceaszer, halfway through explaining why the printer can do anything, hits print.`,
         `The printer hums. It stops. In the tray is a banana.`,
