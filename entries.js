@@ -2263,6 +2263,7 @@ window.GUIDE = {
       ],
       see:["sand","pyramids"] },
     { id:"buttons", edited:"2026-12-07", cat:"Things", title:"Buttons Are Not Toys: The Story of Ceaszer Con Scionti",
+      note:`There is a key in here somewhere. Good luck. Pay attention, there is a clue too.`,
       quote:["The inlay said what it said. He pressed it anyway."],
       text:[
         `<div class="sec">The Man</div>`,
