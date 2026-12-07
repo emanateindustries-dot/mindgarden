@@ -2281,6 +2281,7 @@ window.GUIDE = {
         `Science has noticed him. The <b>Scionti Effect</b> is named after him and has been studied by many scientists. It is the finding that a subject will press any unlabelled button, without reading the manual, with no regard whatsoever for the principle that buttons are not toys. The result has been replicated. Nobody has found a way to switch it off.`,
         `<div class="sec">The Gift</div>`,
         `Ruben Von Qubit is annoyed, and the Guide wants this on the record. Ruben has solved the universe with a cube and it will be years before anyone notices. Meanwhile Ceaszer is rich without trying, masters fields in a fortnight, and now has an effect named after him. It pisses Ruben off.`,
+        `Nobody here in the third dimension has noticed the rest of Ruben&rsquo;s body of work either, and there is a lot of it. His final work, the one he will finish before he leaves, is a custom pizza oven. It has taken him many years to fabricate. The pizzas that come out of it are not really pizzas. Each one is more mathematics for the dimensions he works in, baked flat and unnoticed, and eaten by people who think they are just having dinner.`,
         `So Ruben gives him a present: a 3D printer that can print infinities. On the back, small and unlabelled, is a button that looks exactly like a reset switch. Ruben even prints a little inlay for it. It says <i>buttons are not toys</i>.`,
         `Ruben knows exactly what will happen. That is the whole plan.`,
         `<div class="sec">The Good Months</div>`,
