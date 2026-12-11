@@ -1882,7 +1882,7 @@ window.GUIDE = {
         `<div class="short">We found the stuff on the beach that was best at being a switch, and we are still working out what we have asked it to do.</div>`
       ],
       see:["kernel","brodie","rabbitholes","fortytwo"] },
-    { id:"kernel", edited:"2026-11-14", cat:"Things", title:"The Kernel",
+    { id:"kernel", edited:"2026-12-11", cat:"Things", title:"The Kernel",
       quote:["Free to use, free to change, free to share."],
       text:[
         `<div class="sec">What a Kernel Is</div>`,
@@ -1902,7 +1902,7 @@ window.GUIDE = {
         `Like Linux, nobody owns it and everyone adds to it. You did not start it, and you will not finish it. You get your turn at the tip, so write something worth keeping for whoever comes after.`,
         `<div class="short">A kernel is the seed at the middle of the thing. You are at the growing end of it, right now.</div>`
       ],
-      see:["brodie","lifetime","fortytwo","rabbitholes"] },
+      see:["brodie","fortytwo","rabbitholes"] },
     { id:"dolphins", edited:"2026-11-15", cat:"Things", title:"Why Dolphins Might Be Smarter Than the Sand Humans Made Think",
       quote:["The dolphin was never asked to think. It just did."],
       text:[
@@ -3116,20 +3116,7 @@ window.GUIDE = {
         `<div class="short">This one's for you, James, and free dog. Love, Brodie.</div>`
       ],
       see:["microwave","closingsong","kernel","sandtalks","fortytwo","outofthewoods","matt"] },
-    { id:"lifetime", edited:"2026-12-06", cat:"Things", title:"How to Gain Lifetime Membership of Mind Garden",
-      quote:["Membership has its privileges. Mostly they are the same as everyone else's."],
-      text:[
-        `Mind Garden has no membership card and no committee. The fee is a book you have read and some food to share with a fellow traveller. It does have a lifetime membership, which is held by almost nobody, because the Guide has only ever found one honest way to earn it: <b>keep turning up</b>. Currently, Brodie is the only holder of a lifetime membership, as his strikes of completing Mind Garden are greater than those of all other participants.`,
-        `<div class="sec">The Honest Route</div>`,
-        `Come through the Door. Make it back through the other one by 18:00. Do this at every equinox and every solstice, for the rest of your life, without once losing Mind Garden. The Guide notes that this is four attempts a year, that there is no way to win, and that the whole thing therefore rests on a person who simply refuses to stop. That person is a lifetime member. They are also, statistically, extremely rare.`,
-        `<div class="sec">The Other Route</div>`,
-        `There is a second category, <b>honorary lifetime membership</b>, awarded at Brodie's sole discretion for services to the block. The Guide cannot tell you what he looks for. It can only report that Brodie lets absolutely anyone use his mower, and that he takes a keen interest in who does. Applications are considered. Most are declined, and nobody has ever been told why.`,
-        `<div class="sec">The Fine Print</div>`,
-        `Lifetime membership confers the right to attend Mind Garden for life. It does not confer the right to win, because there is no way to win. It does not protect you from Kevin. It does not get you out of the Door of Losers.`,
-        `<p style="margin-top:140px;text-align:right;font-size:9px;opacity:.35;letter-spacing:.05em">Brodie's mower is open to all. <a href="mower.html">Booking</a> is essential.</p>`
-      ],
-      see:["rules","losers","kevin"] },
-    { id:"infinityhotel", edited:"2026-11-14", cat:"Things", title:"Please Stop Getting Brodie to Explain Infinity. He Has a Speech Injury and Might Actually Choke and Die",
+    { id:"infinityhotel", edited:"2026-12-11", cat:"Things", title:"Please Stop Getting Brodie to Explain Infinity. He Has a Speech Injury and Might Actually Choke and Die",
       quote:["Sorry, we're full. Actually, hang on."],
       text:[
         `The Guide has a request. Brodie has a speech injury, and he has been asked to explain infinity at the fire far too many times, by people who ought to know better. Please stop. That is the Guide's job, and the Guide is very happy to do it, so here it is. Somewhere in the mathematics of the universe there is a hotel with infinitely many rooms, numbered 1, 2, 3, and so on without end. Every room is occupied. A traveller walks up to the desk and asks for a room. The Guide has checked, and this is a perfectly sensible request. The hotel is called <b>Hilbert's Hotel</b>, after the mathematician David Hilbert, and it exists to show you that infinity does not behave like a big number.`,
@@ -3146,7 +3133,7 @@ window.GUIDE = {
         `<div class="sec">Where to Go Next</div>`,
         `If this has opened a door in your head, the Guide knows exactly which book to point you to: <b>The Beginning of Infinity</b> by <b>David Deutsch</b>. Deutsch uses Hilbert's Hotel, along with a great deal else, to argue that there is no limit to how much we can come to understand, and that every problem is soluble given the right explanation. It is one of the best books on how knowledge grows that the Guide has come across. Read it, ideally somewhere with a view. Bring a physical copy. See <a href="#" data-open="dyslexia">the audio book clause</a> for why.`
       ],
-      see:["fortytwo","lifetime","beginners"] },
+      see:["fortytwo","beginners"] },
     { id:"donkeypiss", edited:"2026-11-14", cat:"Things", title:"Why All Children Should Consume Donkey Piss",
       quote:["If a child asks for donkey piss, you oblige."],
       text:[
