@@ -271,7 +271,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 <script src="locked.js"></script>
 <script src="photos.js"></script>
 <script>
-const G=window.GUIDE, E=Object.fromEntries(G.entries.map(e=>[e.id,e]));
+const G=window.GUIDE, E=Object.fromEntries(G.entries.map(e=>[e.id,e])); ['orbitalspiders','dysonspiders','spiderswayforward'].forEach(k=>{E[k]=E.spiders});
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,'0');
 
 /* ---------- time (always Victoria time) ---------- */
@@ -370,7 +370,7 @@ setInterval(tickDoor,1000);
 /* ---------- list ---------- */
 function renderList(filter=''){
   const f=filter.trim().toLowerCase(); let out='';
-  const FIN=['lifesabeach','buttons'];
+  const FIN=['lifesabeach','buttons','fakenews'];
   for(const cat of ['Keys','Rules','Places','Finished Works','Things',"Brodie's Hobbies",'Access Denied']){
     const items=G.entries.filter(e=>(cat==='Finished Works'?FIN.includes(e.id):(e.cat===cat&&!FIN.includes(e.id)))&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
     if(cat==='Finished Works') items.sort((a,b)=>FIN.indexOf(a.id)-FIN.indexOf(b.id));
