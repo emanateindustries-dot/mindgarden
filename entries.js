@@ -59,10 +59,13 @@ window.GUIDE = {
         "Mind Garden isn't easy. Let Brodie tell you."
       ],
       see:["rules","day","find","sober","substances","safety"] },
-    { id:"howmany", edited:"2026-12-06", cat:"Rules", title:"How Many People Can Come to Mind Garden, and How Do I Get a Ticket? actually scratch that reverse wait what im confused what the fuck is a Mindgarden and does it need N-(phosphonomethyl)glycine?",
+    { id:"howmany", edited:"2026-12-11", cat:"Rules", title:"How Many People Can Come, and How Do I Get a Ticket?",
       quote:["Twenty-five of you, and one very deserving artist."],
       text:[
         `<div class="short">The event is capped at <b>25 people.</b> The <b>26th place belongs to the artist we funded for his or her day off.</b> Everyone else is a friend of Mind Garden.</div>`,
+        `<div class="sec">Wait, What Is a Mind Garden?</div>`,
+        `<i>"Actually scratch that, reverse, wait, what the fuck is a Mind Garden, and does it need N-(phosphonomethyl)glycine?"</i> The Guide gets this one more than you would think, and always in that order.`,
+        `A Mind Garden is a <b>free day on a 110 acre bush block.</b> The Door opens at <b>06:00</b> and shuts at <b>18:00</b>, and it happens <b>four times a year,</b> on the days the seasons turn. As for N-(phosphonomethyl)glycine, that is the chemical name for glyphosate, the weedkiller in Roundup. <b>No, it does not need it.</b> It needs a ticket, a pair of boots and you back through the Door by 18:00.`,
         `<div class="sec">How Many Can Come</div>`,
         `<b>25 people, and no more.</b> That is a hard cap, and it is not going up. The 26th person is not one of the 25. The 26th place is held for <b>the artist whose day off the community funded,</b> so he or she is guaranteed a seat at the event that day off paid for.`,
         `<div class="sec">Everyone Needs a Ticket</div>`,
