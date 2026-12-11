@@ -863,8 +863,7 @@ window.GUIDE = {
         `<div class="sec">The Point</div>`,
         `A thing that is explained by the person who is living it is worth more than a thing that is explained by a book.`,
         `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`,
-        `There's a story behind the line. Brodie's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Brodie get it. But now you all know. Welcome, brothers.`,
-        `<div style="font-size:11px;color:var(--mute);opacity:.55;text-align:center;margin-top:26px" title="Door opens 06:00. Door shuts 18:00.">You read to the end, and on time. <b>Check.</b></div>`
+        `There's a story behind the line. Brodie's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Brodie get it. But now you all know. Welcome, brothers.`
       ],
       see:["door","matt","late"] },
     { id:"matt", edited:"2026-12-05", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
