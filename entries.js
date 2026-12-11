@@ -2292,13 +2292,22 @@ window.GUIDE = {
 </section></div>`
       ],
       see:["bowbible","guitar"] },
-    { id:"abandonedworthit", edited:"2026-11-23", cat:"Things", title:"All the Things Abandoned but Were Worth It",
+    { id:"abandonedworthit", edited:"2026-12-11", cat:"Things", title:"All the Things Abandoned but Were Worth It",
       text:[
-        `Some things get left behind before they are finished. These ones were worth building anyway.`,
+        `This is where you find the tools we build. Some of them got left behind before they were finished, and they were worth building anyway.`,
         `<div class="sec">The 3D Cymatic Tool</div>`,
         `This is the <b>earlier version</b> of Brodie's 3D cymatic tool. It has all the tools, and it came before the dance version, the one that could import tracks as well. It is black and white. <a href="https://claude.ai/artifact/8PoNButpDp1c3YngV5RveC" target="_blank" rel="noopener">Open the 3D cymatic tool.</a>`,
         `<div class="sec">Hire Brodie's Mower</div>`,
-        `A <b>totally free service</b>. <a href="mower.html">Hire Brodie's mower.</a> See also <a href="#" data-open="hiredmower">So I've Hired Brodie's Mower. What Next?</a>`
+        `A <b>totally free service</b>. <a href="mower.html">Hire Brodie's mower.</a> See also <a href="#" data-open="hiredmower">So I've Hired Brodie's Mower. What Next?</a>`,
+        `<div class="sec">Touch Typing Trainer</div>`,
+        `A touch typing trainer. <a href="https://claude.ai/artifact/WUGcsaFd3aR8b5eyWBGee6" target="_blank" rel="noopener">Open the Touch Typing Trainer.</a>`,
+        `<div class="sec">Cymatic VJ</div>`,
+        `Another cymatics tool. <a href="https://claude.ai/artifact/PkxfjVnkf59CT36JxmWjWp" target="_blank" rel="noopener">Open Cymatic VJ.</a>`,
+        `<div class="sec">Guitar Chord Chart</div>`,
+        `The 56 standard chords, extra chord types, and moveable shapes for sharps and flats. <a href="https://claude.ai/artifact/3C4UsDrp52cBN319tRugui" target="_blank" rel="noopener">Open the Guitar Chord Chart.</a>`,
+        `<div class="sec">Daily Guitar Practice Sheet</div>`,
+        `A one-page sheet for the day's guitar practice. <a href="https://claude.ai/artifact/Lcasd9F6iXwwbENef4smSm" target="_blank" rel="noopener">Open the Daily Guitar Practice Sheet.</a>`,
+        `<div class="short">Every new tool gets added to this page as it is built.</div>`
       ],
       see:["hiredmower"] },
     { id:"marketgarden", edited:"2026-12-06", cat:"Things", title:"Breastfeeding for Your Home",
