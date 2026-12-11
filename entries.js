@@ -2138,6 +2138,85 @@ window.GUIDE = {
         `The Guide counted. Above this section, the word &ldquo;button&rdquo; appears 20 times in the story: 14 times as &ldquo;button&rdquo; and 6 times as &ldquo;buttons&rdquo;. It appears once more in the title, which makes 21. Ceaszer counted too, and his number is 7. He got to it quicker than <a href="#" data-open="rubenqubit">Ruben Von Qubit</a>, once again, and that still pisses Ruben off. Ruben could also still be a katana. Nobody knows.`
       ],
       see:["rubenqubit","snakejazz"] },
+    { id:"schmeckle", edited:"2026-12-03", cat:"Things", title:"Schmeckle Certification",
+      quote:["Doing fuckloads of jobs and finding joy in none of them is not productivity. It is a loop."],
+      text:[
+        `<div class="book" data-book="schmeckle" data-gate="1">
+<section class="pg" data-t="The Schmeckle Economy" data-ch="Part One: The Currency"><h3>The Schmeckle Economy</h3>
+<div class="short">Satire, mostly. The Guide is not a doctor and this is not medical advice. It is a story about a loop, wrapped around a paper.</div>
+<p>Every economy needs a currency. The one running inside a lot of very busy heads is the <b>schmeckle</b>. In the Guide's usage, <b>a schmeckle is one dose of ADHD medication.</b> It is not legal tender anywhere. It buys exactly one thing, which is a block of focus, and the exchange rate is not as good as it used to be.</p>
+<p>At a high enough schmeckle intake, a certain personality moves in. The Guide calls him <b>the Stacker.</b> He is a small, tireless figure in a waistcoat with a ledger under his arm and eleven jobs on the go, and the thing he loves most in this world is <b>stacking schmeckles</b> into neat, tall towers. He answers every email in four minutes. He has three side businesses and a spreadsheet to keep track of the spreadsheets. He has not looked up from the ledger in years.</p>
+<p>And he cannot remember the last time he enjoyed any of it.</p>
+<div class="sec">The Loop</div>
+<ol><li><b>Take schmeckles.</b> Focus arrives, and so does the urge to use it.</li><li><b>Take on more jobs.</b> There is focus to spend, so it gets spent, on everything.</li><li><b>Look for the joy.</b> It turns up smaller than expected, because the brain has turned the volume down.</li><li><b>Take more schmeckles,</b> to feel what the first ones used to feel.</li><li><b>Go back to step one.</b></li></ol>
+<p>That is a <b>dopaminergic feedback loop</b> in a waistcoat. Doing fuckloads of jobs and finding no joy in any of them is not productivity. It is the Stacker's loop, and the Stacker is very, very good at it.</p>
+<p>The rest of this entry is the Guide's reading of a short paper about why the volume turns down, and what people say might help. <b>At the end of each page there is a question. Get it right to move on.</b> The question is different every time you open this entry, and nothing is saved, so you start from the top each visit. Finish the final exam and you get a certificate you can print and frame.</p>
+<div class="rq" data-pool="p1" data-n="1"></div>
+</section>
+<section class="pg" data-t="What the Paper Says"><h3>What the Paper Says</h3>
+<p>Here is <a href="schmeckle-paper.pdf" target="_blank" rel="noopener"><b>the paper</b></a>, <i>Increasing Effects and Stopping Tolerance of Stimulants</i>. It is four pages long and the copy the Guide was given does not name an author, so read it as a short essay and not as a clinical trial. It mixes real studies, animal studies and, in one place, forum posts. The Guide treats it as a map, not a verdict.</p>
+<div class="sec">The Headline</div>
+<p>Stimulants for ADHD work for roughly <b>68 to 80 percent</b> of people, which is why they are a first-line treatment. But the paper says that success is usually short-term, because <b>tolerance builds fast,</b> especially in younger patients.</p>
+<div class="sec">Why Tolerance Happens</div>
+<p>The paper leans on a psychiatrist's description of what the brain does when it is flooded with dopamine. The brain defends itself in two ways:</p>
+<div class="tw"><table><thead><tr><th>Where</th><th>What the brain does</th></tr></thead><tbody><tr><td>Sending side (presynaptic)</td><td>Releases <b>less dopamine</b> into the gap between neurons.</td></tr><tr><td>Receiving side (postsynaptic)</td><td><b>Down-regulates its receptors,</b> so there are fewer of them to catch the dopamine that is there.</td></tr></tbody></table></div>
+<p>The result is a brain that is <b>less sensitive to dopamine</b> than before. The paper says the same goes for norepinephrine and serotonin. Between doses, with the drug wearing off, ADHD symptoms can come back <b>stronger than before.</b> That is the Stacker's shop going quiet.</p>
+<div class="sec">The Nutrient Angle</div>
+<p>Stimulants also cut appetite, so people eat less. The paper argues that this starves the brain of the raw materials it needs: <b>L-tyrosine</b> is the building block for dopamine, and the body makes it from phenylalanine that comes from food. Less food, less phenylalanine, less dopamine to work with.</p>
+<div class="short">The Guide's summary: the shop turns its own volume down, and the shopkeeper forgets to eat.</div>
+<div class="rq" data-pool="p2" data-n="1"></div>
+</section>
+<section class="pg" data-t="The Brain Rebuilds the Shop" data-ch="Part Two: The Fixes, Such As They Are"><h3>The Brain Rebuilds the Shop</h3>
+<p>The brain is not a jar that the drug gets poured into. It is more like a shop that notices the new delivery and <b>rearranges itself to cope.</b> The name for that is <b>plasticity.</b></p>
+<p>The paper describes it like this. A receptor called <b>NMDA</b> is a glutamate receptor that <b>controls synaptic plasticity.</b> When a drug keeps turning up, the brain releases glutamate and builds new pathways so that its neurons can learn to <b>offset the drug.</b> That learning is what tolerance is.</p>
+<p>Plasticity cuts both ways. It is how you learn guitar, and it is also how your brain learns to shrug at a medication. The same trick, pointed in two directions.</p>
+<div class="sec">The Idea in the Paper</div>
+<p>If NMDA blockers (antagonists) stop that learning, then, the paper argues, the brain <b>cannot build the tolerance.</b> It says some NMDA blockers are strongly intoxicating and names <b>DXM, ketamine, methadone and PCP.</b> The Guide names them only so you know to <b>stay away from them.</b></p>
+<p>Others, the paper says, have no mind-altering effect: <b>magnesium,</b> agmatine, aspartame and atomoxetine. If someone wanted a non-intoxicating, easy to get, safe one, the paper picks <b>magnesium,</b> which it also links to better sleep.</p>
+<div class="short">The Guide's honest note: this is the paper's theory. The Guide has not seen it proven in people on stimulant medication.</div>
+<div class="rq" data-pool="p3" data-n="1"></div>
+</section>
+<section class="pg" data-t="The Shopping List"><h3>The Shopping List</h3>
+<p>This is what the paper puts on the list. It is the paper's list, not a prescription, and the Guide has put the caveat next to each one.</p>
+<div class="tw"><table><thead><tr><th>Item</th><th>What the paper says</th><th>Caveat</th></tr></thead><tbody>
+<tr><td><b>L-tyrosine</b></td><td>Building block for dopamine. Eases the comedown. A study of <b>2 g a day for 5 days</b> in a demanding military training course improved cognitive function against placebo.</td><td>That study was not about ADHD medication.</td></tr>
+<tr><td><b>P-5-P</b> (active vitamin B6)</td><td>Needed to turn 5-HTP into serotonin. Low B6 was linked to depressive symptom scores.</td><td>Link in a study, not proof it helps on stimulants.</td></tr>
+<tr><td><b>Ascorbic acid</b> (vitamin C)</td><td>Needed to make norepinephrine. But acidic things <b>lower stimulant absorption and increase excretion,</b> so the paper says take it at <b>bedtime only,</b> never near the dose.</td><td>Timing matters. Ask your pharmacist.</td></tr>
+<tr><td><b>Inositol</b></td><td>Raised D2 receptor density in a rat study. Another study linked higher D2 availability to a better response to methylphenidate.</td><td>Rats. Different drug.</td></tr>
+<tr><td><b>Uridine</b></td><td>In rats, six weeks of uridine gave basal dopamine around <b>341 percent</b> against <b>283 percent</b> in controls.</td><td>Rats again.</td></tr>
+<tr><td><b>Agmatine</b></td><td>Neuroprotective and mood effects in animal work. The paper itself says there are <b>no real tests</b> showing it boosts stimulants, only <b>personal accounts on public forums.</b></td><td>The weakest evidence on the list, by the paper's own admission.</td></tr>
+<tr><td><b>Magnesium</b></td><td>An NMDA blocker, so the theory is it slows tolerance. Linked to better sleep.</td><td>Theory. Check dose and kidneys with a professional.</td></tr>
+</tbody></table></div>
+<div class="sec">Two Warnings From the Paper Itself</div>
+<ul><li><b>SAM-e</b> is dangerous with stimulants because it can raise the risk of <b>serotonin syndrome.</b> The paper says to see a doctor first.</li><li><b>Tetrahydrobiopterin</b> is prescription only in the US, so it is not on the shopping list at all.</li></ul>
+<div class="short">Before you add anything to a stimulant, tell the person who prescribes it and the pharmacist who fills it. Supplements interact with medication. That is the whole fine print.</div>
+<div class="rq" data-pool="p4" data-n="1"></div>
+</section>
+<section class="pg" data-t="Rest, Sleep and the Dose" data-ch="Part Three: What Actually Matters"><h3>Rest, Sleep and the Dose</h3>
+<p>Here is the part the Guide cares about most, and it costs nothing. <b>Rest. Sleep. Enough of it.</b> The paper keeps circling back to sleep (the vitamin C at bedtime, the magnesium, the comedown) and the Guide agrees with where it points. Sleep is the supplement with no ledger.</p>
+<div class="sec">The Dose</div>
+<p>The Guide has a suspicion, and it says so as a suspicion and not a finding: that <b>some people are on more medication than they need,</b> because doses tend to go up when tolerance shows and tend not to get looked at again. <b>The paper does not say that.</b> Some people are on the right dose, some are on too little, and the Guide cannot tell which one you are.</p>
+<p>The paper's pitch is that if you feed and rest the brain properly, the same dose might keep working without chasing it upward. The Guide thinks that is worth asking about. It has not seen it proven in people.</p>
+<p><b>The one rule: never change your dose on your own.</b> The only person who can tell you whether it is the right dose is the one who prescribes it. Go in with the questions below.</p>
+<ul><li>Has my dose gone up since I started, and why?</li><li>Is it still working at the same dose, or am I chasing it?</li><li>How is my sleep, and is the medication affecting it?</li><li>How is my eating, and am I getting enough real food?</li><li>Is it safe to try any supplement alongside it?</li></ul>
+<div class="sec">What the Stacker Should Do</div>
+<ul><li><b>Eat real food.</b> The paper's whole nutrient argument starts with an empty stomach.</li><li><b>Go to bed.</b> On time.</li><li><b>Go outside.</b> Mind Garden has a lot of it.</li><li><b>Put the ledger down.</b> One day, no jobs. Walk somewhere with no deliverables and see what shows up.</li></ul>
+<div class="rq" data-pool="p5" data-n="1"></div>
+</section>
+<section class="pg" data-t="The Final Exam" data-ch="Part Four: Graduation"><h3>The Final Exam</h3>
+<p>Four questions pulled at random from everything you have read. <b>Get all four right</b> and you graduate. Get one wrong and it is marked in gold so you can go back and read. The questions change every time you open this entry.</p>
+<div class="rq" data-pool="all" data-n="4" data-final="1"></div>
+<div class="cert" hidden>
+<div class="sec">Your Certificate</div>
+<p>You passed. Type your name, make your certificate, and print it, save it, or frame it.</p>
+<input class="cert-name" type="text" maxlength="40" placeholder="Your name" autocomplete="off">
+<button class="qz-go cert-make" type="button">Make my certificate</button>
+<div class="cert-out"></div>
+</div>
+</section>
+</div>`
+      ],
+      see:[] },
     { id:"snakejazz", edited:"2026-11-27", cat:"Things", title:"Snake Jazz",
       quote:["When art imitates life."],
       text:[
@@ -6049,85 +6128,6 @@ window.GUIDE = {
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`
       ],
       see:["rules","beginners","brodie","neil","savealife"] },
-    { id:"schmeckle", edited:"2026-12-03", cat:"Things", title:"Schmeckle Certification",
-      quote:["Doing fuckloads of jobs and finding joy in none of them is not productivity. It is a loop."],
-      text:[
-        `<div class="book" data-book="schmeckle" data-gate="1">
-<section class="pg" data-t="The Schmeckle Economy" data-ch="Part One: The Currency"><h3>The Schmeckle Economy</h3>
-<div class="short">Satire, mostly. The Guide is not a doctor and this is not medical advice. It is a story about a loop, wrapped around a paper.</div>
-<p>Every economy needs a currency. The one running inside a lot of very busy heads is the <b>schmeckle</b>. In the Guide's usage, <b>a schmeckle is one dose of ADHD medication.</b> It is not legal tender anywhere. It buys exactly one thing, which is a block of focus, and the exchange rate is not as good as it used to be.</p>
-<p>At a high enough schmeckle intake, a certain personality moves in. The Guide calls him <b>the Stacker.</b> He is a small, tireless figure in a waistcoat with a ledger under his arm and eleven jobs on the go, and the thing he loves most in this world is <b>stacking schmeckles</b> into neat, tall towers. He answers every email in four minutes. He has three side businesses and a spreadsheet to keep track of the spreadsheets. He has not looked up from the ledger in years.</p>
-<p>And he cannot remember the last time he enjoyed any of it.</p>
-<div class="sec">The Loop</div>
-<ol><li><b>Take schmeckles.</b> Focus arrives, and so does the urge to use it.</li><li><b>Take on more jobs.</b> There is focus to spend, so it gets spent, on everything.</li><li><b>Look for the joy.</b> It turns up smaller than expected, because the brain has turned the volume down.</li><li><b>Take more schmeckles,</b> to feel what the first ones used to feel.</li><li><b>Go back to step one.</b></li></ol>
-<p>That is a <b>dopaminergic feedback loop</b> in a waistcoat. Doing fuckloads of jobs and finding no joy in any of them is not productivity. It is the Stacker's loop, and the Stacker is very, very good at it.</p>
-<p>The rest of this entry is the Guide's reading of a short paper about why the volume turns down, and what people say might help. <b>At the end of each page there is a question. Get it right to move on.</b> The question is different every time you open this entry, and nothing is saved, so you start from the top each visit. Finish the final exam and you get a certificate you can print and frame.</p>
-<div class="rq" data-pool="p1" data-n="1"></div>
-</section>
-<section class="pg" data-t="What the Paper Says"><h3>What the Paper Says</h3>
-<p>Here is <a href="schmeckle-paper.pdf" target="_blank" rel="noopener"><b>the paper</b></a>, <i>Increasing Effects and Stopping Tolerance of Stimulants</i>. It is four pages long and the copy the Guide was given does not name an author, so read it as a short essay and not as a clinical trial. It mixes real studies, animal studies and, in one place, forum posts. The Guide treats it as a map, not a verdict.</p>
-<div class="sec">The Headline</div>
-<p>Stimulants for ADHD work for roughly <b>68 to 80 percent</b> of people, which is why they are a first-line treatment. But the paper says that success is usually short-term, because <b>tolerance builds fast,</b> especially in younger patients.</p>
-<div class="sec">Why Tolerance Happens</div>
-<p>The paper leans on a psychiatrist's description of what the brain does when it is flooded with dopamine. The brain defends itself in two ways:</p>
-<div class="tw"><table><thead><tr><th>Where</th><th>What the brain does</th></tr></thead><tbody><tr><td>Sending side (presynaptic)</td><td>Releases <b>less dopamine</b> into the gap between neurons.</td></tr><tr><td>Receiving side (postsynaptic)</td><td><b>Down-regulates its receptors,</b> so there are fewer of them to catch the dopamine that is there.</td></tr></tbody></table></div>
-<p>The result is a brain that is <b>less sensitive to dopamine</b> than before. The paper says the same goes for norepinephrine and serotonin. Between doses, with the drug wearing off, ADHD symptoms can come back <b>stronger than before.</b> That is the Stacker's shop going quiet.</p>
-<div class="sec">The Nutrient Angle</div>
-<p>Stimulants also cut appetite, so people eat less. The paper argues that this starves the brain of the raw materials it needs: <b>L-tyrosine</b> is the building block for dopamine, and the body makes it from phenylalanine that comes from food. Less food, less phenylalanine, less dopamine to work with.</p>
-<div class="short">The Guide's summary: the shop turns its own volume down, and the shopkeeper forgets to eat.</div>
-<div class="rq" data-pool="p2" data-n="1"></div>
-</section>
-<section class="pg" data-t="The Brain Rebuilds the Shop" data-ch="Part Two: The Fixes, Such As They Are"><h3>The Brain Rebuilds the Shop</h3>
-<p>The brain is not a jar that the drug gets poured into. It is more like a shop that notices the new delivery and <b>rearranges itself to cope.</b> The name for that is <b>plasticity.</b></p>
-<p>The paper describes it like this. A receptor called <b>NMDA</b> is a glutamate receptor that <b>controls synaptic plasticity.</b> When a drug keeps turning up, the brain releases glutamate and builds new pathways so that its neurons can learn to <b>offset the drug.</b> That learning is what tolerance is.</p>
-<p>Plasticity cuts both ways. It is how you learn guitar, and it is also how your brain learns to shrug at a medication. The same trick, pointed in two directions.</p>
-<div class="sec">The Idea in the Paper</div>
-<p>If NMDA blockers (antagonists) stop that learning, then, the paper argues, the brain <b>cannot build the tolerance.</b> It says some NMDA blockers are strongly intoxicating and names <b>DXM, ketamine, methadone and PCP.</b> The Guide names them only so you know to <b>stay away from them.</b></p>
-<p>Others, the paper says, have no mind-altering effect: <b>magnesium,</b> agmatine, aspartame and atomoxetine. If someone wanted a non-intoxicating, easy to get, safe one, the paper picks <b>magnesium,</b> which it also links to better sleep.</p>
-<div class="short">The Guide's honest note: this is the paper's theory. The Guide has not seen it proven in people on stimulant medication.</div>
-<div class="rq" data-pool="p3" data-n="1"></div>
-</section>
-<section class="pg" data-t="The Shopping List"><h3>The Shopping List</h3>
-<p>This is what the paper puts on the list. It is the paper's list, not a prescription, and the Guide has put the caveat next to each one.</p>
-<div class="tw"><table><thead><tr><th>Item</th><th>What the paper says</th><th>Caveat</th></tr></thead><tbody>
-<tr><td><b>L-tyrosine</b></td><td>Building block for dopamine. Eases the comedown. A study of <b>2 g a day for 5 days</b> in a demanding military training course improved cognitive function against placebo.</td><td>That study was not about ADHD medication.</td></tr>
-<tr><td><b>P-5-P</b> (active vitamin B6)</td><td>Needed to turn 5-HTP into serotonin. Low B6 was linked to depressive symptom scores.</td><td>Link in a study, not proof it helps on stimulants.</td></tr>
-<tr><td><b>Ascorbic acid</b> (vitamin C)</td><td>Needed to make norepinephrine. But acidic things <b>lower stimulant absorption and increase excretion,</b> so the paper says take it at <b>bedtime only,</b> never near the dose.</td><td>Timing matters. Ask your pharmacist.</td></tr>
-<tr><td><b>Inositol</b></td><td>Raised D2 receptor density in a rat study. Another study linked higher D2 availability to a better response to methylphenidate.</td><td>Rats. Different drug.</td></tr>
-<tr><td><b>Uridine</b></td><td>In rats, six weeks of uridine gave basal dopamine around <b>341 percent</b> against <b>283 percent</b> in controls.</td><td>Rats again.</td></tr>
-<tr><td><b>Agmatine</b></td><td>Neuroprotective and mood effects in animal work. The paper itself says there are <b>no real tests</b> showing it boosts stimulants, only <b>personal accounts on public forums.</b></td><td>The weakest evidence on the list, by the paper's own admission.</td></tr>
-<tr><td><b>Magnesium</b></td><td>An NMDA blocker, so the theory is it slows tolerance. Linked to better sleep.</td><td>Theory. Check dose and kidneys with a professional.</td></tr>
-</tbody></table></div>
-<div class="sec">Two Warnings From the Paper Itself</div>
-<ul><li><b>SAM-e</b> is dangerous with stimulants because it can raise the risk of <b>serotonin syndrome.</b> The paper says to see a doctor first.</li><li><b>Tetrahydrobiopterin</b> is prescription only in the US, so it is not on the shopping list at all.</li></ul>
-<div class="short">Before you add anything to a stimulant, tell the person who prescribes it and the pharmacist who fills it. Supplements interact with medication. That is the whole fine print.</div>
-<div class="rq" data-pool="p4" data-n="1"></div>
-</section>
-<section class="pg" data-t="Rest, Sleep and the Dose" data-ch="Part Three: What Actually Matters"><h3>Rest, Sleep and the Dose</h3>
-<p>Here is the part the Guide cares about most, and it costs nothing. <b>Rest. Sleep. Enough of it.</b> The paper keeps circling back to sleep (the vitamin C at bedtime, the magnesium, the comedown) and the Guide agrees with where it points. Sleep is the supplement with no ledger.</p>
-<div class="sec">The Dose</div>
-<p>The Guide has a suspicion, and it says so as a suspicion and not a finding: that <b>some people are on more medication than they need,</b> because doses tend to go up when tolerance shows and tend not to get looked at again. <b>The paper does not say that.</b> Some people are on the right dose, some are on too little, and the Guide cannot tell which one you are.</p>
-<p>The paper's pitch is that if you feed and rest the brain properly, the same dose might keep working without chasing it upward. The Guide thinks that is worth asking about. It has not seen it proven in people.</p>
-<p><b>The one rule: never change your dose on your own.</b> The only person who can tell you whether it is the right dose is the one who prescribes it. Go in with the questions below.</p>
-<ul><li>Has my dose gone up since I started, and why?</li><li>Is it still working at the same dose, or am I chasing it?</li><li>How is my sleep, and is the medication affecting it?</li><li>How is my eating, and am I getting enough real food?</li><li>Is it safe to try any supplement alongside it?</li></ul>
-<div class="sec">What the Stacker Should Do</div>
-<ul><li><b>Eat real food.</b> The paper's whole nutrient argument starts with an empty stomach.</li><li><b>Go to bed.</b> On time.</li><li><b>Go outside.</b> Mind Garden has a lot of it.</li><li><b>Put the ledger down.</b> One day, no jobs. Walk somewhere with no deliverables and see what shows up.</li></ul>
-<div class="rq" data-pool="p5" data-n="1"></div>
-</section>
-<section class="pg" data-t="The Final Exam" data-ch="Part Four: Graduation"><h3>The Final Exam</h3>
-<p>Four questions pulled at random from everything you have read. <b>Get all four right</b> and you graduate. Get one wrong and it is marked in gold so you can go back and read. The questions change every time you open this entry.</p>
-<div class="rq" data-pool="all" data-n="4" data-final="1"></div>
-<div class="cert" hidden>
-<div class="sec">Your Certificate</div>
-<p>You passed. Type your name, make your certificate, and print it, save it, or frame it.</p>
-<input class="cert-name" type="text" maxlength="40" placeholder="Your name" autocomplete="off">
-<button class="qz-go cert-make" type="button">Make my certificate</button>
-<div class="cert-out"></div>
-</div>
-</section>
-</div>`
-      ],
-      see:[] },
     { id:"secret", edited:"2026-12-06", cat:"Things", title:"The Secret to Life",
       text:[`<div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;margin:0 -22px 10px;padding:10px 22px;background:var(--paper);border-bottom:1px solid var(--line);font:700 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)"><span>Easy way out</span><button onclick="closeSheet()" aria-label="Close" style="width:32px;height:32px;border-radius:50%;border:0;background:#e9e7df;font-size:20px;line-height:1;color:var(--ink)">&times;</button></div>`,`It begins with being able to <a href="mower.html">hire Brodie's mower</a>. The Guide can only report that Brodie lets absolutely anyone use his mower, that it is a totally free service, and that he takes a keen interest in who does. It is all booked through the app, because it is such a good community service. And the final answer is at the footnote of this page.`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`],
       see:[] },
