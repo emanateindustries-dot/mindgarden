@@ -817,7 +817,7 @@ window.GUIDE = {
       ],
       see:["find","gully","kevin","safety","day"] },
     { id:"schedule", edited:"2026-12-11", cat:"Things", title:"Why Keeping to a Schedule Is Important",
-      note:`Read this one last time sober, and don't change much.`,
+      note:`one last pass and add in a trap or key`,
       quote:["Do not ask Brodie. Not once. He is busy keeping to it."],
       text:[
         `The Guide has been asked to explain why keeping to a schedule is important, and it has decided, after some thought, that it is not the right party to do it. This is rare. The Guide will happily explain the Pyramids, the Kernel and what a goblin is thought to be. But on this one subject it has found a better source, and a Guide that points you to a better source is a Guide that has done its job.`,
