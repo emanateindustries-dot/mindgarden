@@ -271,7 +271,7 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 <script src="locked.js"></script>
 <script src="photos.js"></script>
 <script>
-const G=window.GUIDE, E=Object.fromEntries(G.entries.map(e=>[e.id,e])); ['orbitalspiders','dysonspiders','spiderswayforward'].forEach(k=>{E[k]=E.spiders});
+const G=window.GUIDE, E=Object.fromEntries(G.entries.map(e=>[e.id,e])); ['orbitalspiders','dysonspiders','spiderswayforward'].forEach(k=>{E[k]=E.spiders}); E.actuallysave=E.savealife;
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,'0');
 
 /* ---------- time (always Victoria time) ---------- */
