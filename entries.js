@@ -1419,7 +1419,8 @@ window.GUIDE = {
         `<ul><li><b>One topic only: farming spiders.</b> Nothing else gets posted. No Neil, no Bigcoin, no arrows, no Guide entries, no side quests. The account has one personality.</li><li><b>One point per post.</b> Short, sincere, slightly unhinged.</li><li><b>Stay kind.</b> Never insult, never beg, never ask for a retweet. The bit only works if it is dead serious.</li><li><b>Do not spam the tags.</b> Repeated identical mentions can get an account throttled or muted. Variety is the tactic: new angle, new wording, every day.</li><li><b>If nothing lands in 30 days,</b> change the angle, not the volume. More posts will not help. A better joke might.</li><li><b>If anyone notable does reply,</b> answer in plain words, thank them, and screenshot it for the Guide.</li></ul>`
       ],
       see:["fringes","kevin","termites"] },
-    { id:"fakenews", edited:"2026-11-28", cat:"Things", title:"Fake News You Can Now Trust",
+    { id:"fakenews", edited:"2026-12-11", cat:"Things", title:"Fake News You Can Now Trust",
+      note:`Fuck me, it's been ages since I've been able to trust the news. All good, G. I did you a solid and cooked up this fresh batch of fake news this morning, but don't worry, you can trust it because I said so.`,
       text:[
         `<p><a href="https://www.abc.net.au/news" target="_blank" rel="noopener"><b>Fake news you can now trust, click here</b></a></p>`
       ],
