@@ -111,7 +111,7 @@ window.GUIDE = {
         "<b>8.</b> Everyone who opens the Mind Garden Door must obey the <a href=\"#\" data-open=\"substances\">substance rules</a>. Carers of children, and of dogs, must also obey the sober rule if you bring them. Dogs must be on a leash at all times. See <a href=\"#\" data-open=\"children\">Bringing Children</a>.",
         "<b>9.</b> Respect Kevin."
       ],
-      see:["day","losers","leave","substances","legal","kevin"] },
+      see:["day","losers","leave","substances","children","kevin"] },
     { id:"day", edited:"2026-12-06", cat:"Rules", title:"The Day, Start to Finish",
       text:[
         `<ol>
@@ -235,11 +235,11 @@ window.GUIDE = {
         `Nobody has to take anything to come to Mind Garden. Sober is good. Sober is more than good: <b>sober is the ultimate form of mind gardening,</b> and even Brodie has not reached those levels of enlightenment. If you are walking the whole day with nothing in your system, you are not missing out, you are the reference point. Zero is a dose, and the Guide respects it completely. See <a href="#" data-open="sober">Can I Do This Sober?</a>`,
         `Think of it in terms of <a href="#" data-open="kernel">the Linux kernel</a>. In a computer the kernel is the small, steady core that everything else runs on, and the thing every other part is measured against. Whoever goes in sober is the kernel of the group. Everyone else's programs can wobble, freeze or run a bit strange for the day, and the sober one keeps running underneath, knows where the Door is and keeps time. Every group needs at least one, and the Guide would like it to be you.`,
         `<div class="sec">After 18:00</div>`,
-        `The bans above are for Mind Garden, door to door, 06:00 to 18:00. Carers of children stay sober for as long as the children are in their care, whatever the time. See <a href="#" data-open="legal">Bringing Children</a>.`,
+        `The bans above are for Mind Garden, door to door, 06:00 to 18:00. Carers of children stay sober for as long as the children are in their care, whatever the time. See <a href="#" data-open="children">Bringing Children</a>.`,
         `<div class="sec">Neil's Place</div>`,
         `This is Neil's property, so Neil is not bound by any Mind Garden rules. He can do whatever he sees fit. It is his place, and he has let Brodie use it four times a year to show everyone how beautiful it is. Treat it, and him, accordingly.`
       ],
-      see:["safety","rules","legal","neil","kernel"] },
+      see:["safety","rules","children","neil","kernel"] },
     { id:"safety", edited:"2026-11-25", cat:"Rules", title:"The Boring Bit",
       text:[
         "Stick with your buddy. Someone sober knows the plan and the 18:00 deadline, and nobody drives.",
@@ -250,8 +250,8 @@ window.GUIDE = {
         "Emergency: <b>000</b>. Poisons Information Centre: <b>13 11 26</b>."
       ],
       see:["easy","kevin","substances"] },
-    { id:"legal", edited:"2026-12-11", cat:"Rules", title:"Mostly Legal, Entirely Your Fault: The Fine Print, the Kids and the Dogs",
-      quote:["Mostly.","Sober. Present. Yours."],
+    { id:"legal", edited:"2026-12-11", cat:"Rules", title:"I've Entered Mind Garden. Is Any of This Legal?",
+      quote:["Mostly."],
       text:[
         `The Guide gets asked this a lot, usually in a gully, usually by someone who has just noticed the absence of a signature. The short answer is <b>mostly</b>. The long answer is below. It is a document of social expectations and legal terms, and by passing through the Door, or the gate that leads to it, you have agreed to all of it. You were not asked to sign. That was the point of the Door.`,
         `<i>The Guide is not a lawyer. Brodie is not a lawyer. If you are a lawyer, please leave it at the Door with your phone.</i>`,
@@ -330,7 +330,13 @@ window.GUIDE = {
         `<b>66. Entering Without a Ticket Is a Contract.</b> If you go into the bus without a ticket, that is a <b>legally binding contract between you and Mind Garden</b> and it holds you accountable for everything in this Part.`,
         `<b>67. Collection.</b> Fees that stay unpaid <b>may be passed to a debt collection service,</b> and Mind Garden will take every step the law allows to recover them, including the double fee and the interest.`,
         `<b>68. Final Confirmation.</b> You confirm you have read, or have had the full chance to read, every clause of this Part and the rest of this agreement, that you have had the chance to get your own independent legal advice, and that you accept all of it. Your acceptance of this agreement is a condition of being allowed on the Property.`,
-        `<div class="sec">Part H: Bringing Children and Dogs, in Plain English</div>`,
+        `<div class="sec">So, Is Any of This Legal?</div>`,
+        `<b>Mostly.</b> The Guide has done its best to make this as thorough as a Guide can. But the Guide is a Guide, not a court, and it would be dishonest to say that entering a gate always makes a binding contract, or that a waiver can ever cover everything. Some things the law simply will not let anyone sign away. That is why clause 25 exists, and why the Guide would also like you to look at the gate notice. What the Guide can promise is the part that actually matters: everyone who walks through the Door has agreed, in spirit, to look after themselves, to look after each other, and to leave the place better than they found it. That part is binding on your conscience. Welcome in.`
+      ],
+      see:["rules","substances","children","safety","kevin","neil","beginners"] },
+    { id:"children", edited:"2026-12-11", cat:"Rules", title:"Bringing Children (and Dogs)",
+      quote:["Sober. Present. Yours."],
+      text:[
         `Children are welcome in the lower part of the block. The Guide would like this to be clear: <b>if you bring children, you and solely you are responsible for them.</b> Not the group, not Brodie, not the nearest adult who looks capable. You.`,
         `<div class="sec">The Sober Carer</div>`,
         `Every child needs a designated carer, and that carer must <b>remain sober at all times</b> while the child is under their supervision. Not mostly sober. Not sober until the afternoon. Sober, for as long as the child is yours to watch. If you cannot promise that, the Guide's advice is to leave the child at home.`,
@@ -345,11 +351,9 @@ window.GUIDE = {
         `<div class="sec">Firm Rule: Dogs on a Leash</div>`,
         `<b>Every dog must be on a leash, at all times, with no exceptions.</b> The block is full of wild animals, and a dog that catches a scent will go after it. It may run off and never be seen again. The Guide has no way of finding it, and neither does anyone else. This rule is not up for discussion, and it applies to the good dog, the old dog and the dog that has never once run off.`,
         `<div class="sec">The Good Bit</div>`,
-        `If you do Mind Garden right, your life partner will be there to meet you for a loving embrace as you walk into <a href="#" data-open="trench">the Trench</a> to finish the day. This is one of the best things the Guide knows of, and it only works if the children were looked after, and somebody was sober, and the partner stayed behind and made it down. Do it properly and you get the embrace.`,
-        `<div class="sec">So, Is Any of This Legal?</div>`,
-        `<b>Mostly.</b> The Guide has done its best to make this as thorough as a Guide can. But the Guide is a Guide, not a court, and it would be dishonest to say that entering a gate always makes a binding contract, or that a waiver can ever cover everything. Some things the law simply will not let anyone sign away. That is why clause 25 exists, and why the Guide would also like you to look at the gate notice. What the Guide can promise is the part that actually matters: everyone who walks through the Door has agreed, in spirit, to look after themselves, to look after each other, and to leave the place better than they found it. That part is binding on your conscience. Welcome in.`
+        `If you do Mind Garden right, your life partner will be there to meet you for a loving embrace as you walk into <a href="#" data-open="trench">the Trench</a> to finish the day. This is one of the best things the Guide knows of, and it only works if the children were looked after, and somebody was sober, and the partner stayed behind and made it down. Do it properly and you get the embrace.`
       ],
-      see:["rules","substances","safety","kevin","neil","beginners","trench","easy","recovery"] },
+      see:["trench","easy","recovery","substances"] },
     { id:"losers", edited:"2026-11-13", cat:"Rules", title:"The Door of Losers",
       text:[
         `There is no winning Mind Garden. There is only losing it, and the Guide would like to be honest that losing is the only part of the whole experience with an actual procedure.`,
@@ -572,7 +576,7 @@ window.GUIDE = {
         `<div class="sec">Who It Is For</div>`,
         `A fellow traveller. A family member. A child. The Trench is built for dancing barefoot with all of them, and the Guide recommends bringing the family along and having a boogie.`,
         `<div class="sec">If You Bring Children</div>`,
-        `<b>If you bring family into the Trench, you need a sober person looking after them, and they are your responsibility.</b> Yours, and nobody else's. The carer stays sober at all times while the children are under their supervision. There are three river swimming spots along the Trench, and children must be supervised at all times, in and out of the water. The Guide is very fond of the dancing and the family. It is far fonder of everyone going home. Full details are in <a href="#" data-open="legal">Bringing Children</a>.`,
+        `<b>If you bring family into the Trench, you need a sober person looking after them, and they are your responsibility.</b> Yours, and nobody else's. The carer stays sober at all times while the children are under their supervision. There are three river swimming spots along the Trench, and children must be supervised at all times, in and out of the water. The Guide is very fond of the dancing and the family. It is far fonder of everyone going home. Full details are in <a href="#" data-open="children">Bringing Children</a>.`,
         `<div class="sec">There Is Much to See</div>`,
         `The Trench runs for hundreds of metres, and there is a lot in it. Take your time. Walk it. Look up at the walls the river made. You will not see it all in one afternoon, and the Guide considers that a feature.`,
         `<div class="sec">Where It Leads</div>`,
@@ -592,7 +596,7 @@ window.GUIDE = {
         `<div class="sec">The Bend: An Escape From the Noise</div>`,
         `The Trench is loud, in the best way. It has the dancing, the acoustics, the sound of a great many people having the time of their lives. The Bend is only metres away, and the Guide does not know how, but it is a different world. If you have had enough of the noise, walk a few steps, get in the water, and the party gradually turns into something you can hear from a comfortable distance. Then, when you are ready, you walk back and rejoin it.`,
         `<div class="sec">The Bend: If You Have Children</div>`,
-        `The Bend is deep, and it is a river. If you bring children, a sober carer must supervise them at all times, in and out of the water. See <a href="#" data-open="legal">Bringing Children</a>.`,
+        `The Bend is deep, and it is a river. If you bring children, a sober carer must supervise them at all times, in and out of the water. See <a href="#" data-open="children">Bringing Children</a>.`,
         `<div class="sec">Jonah's Pool</div>`,
         `A swim spot. Bring bathers.`,
         `The Guide has been told the full story of Jonah's Pool, and it has been told it is not the Guide's to tell. Ask Matt about this one.`,
@@ -600,7 +604,7 @@ window.GUIDE = {
         `<i>"WWA" or weight of the world above me.</i> Up near the Trench.`,
         `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
       ],
-      see:["leave","recovery","legal","must"] },
+      see:["leave","recovery","children","must"] },
     { id:"easy", edited:"2026-12-06", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
       quote:[
         "All roads and made walking trails with machine are called easy street.",
@@ -942,7 +946,7 @@ window.GUIDE = {
         `Very little, as it turns out. Turn up. Pay attention. Be sober when somebody needs you to be. Hold on when it is difficult, and put the piano down when it is a bad idea. Say the thing out loud while the person is still there to hear it. The Guide has looked into the alternatives and there are none.`,
         `<div class="short"><b>Safety note:</b> Love can cause sudden crying in the Trench. This is normal. Do not wake anyone.</div>`
       ],
-      see:["trench","legal","schwechten","neil"] },
+      see:["trench","children","schwechten","neil"] },
     { id:"fortytwo", edited:"2026-11-25", cat:"Things", title:"42",
       quote:["The answer is 42. This is not up for debate. The question, on the other hand, is."],
       text:[
@@ -3238,13 +3242,13 @@ window.GUIDE = {
         `<div class="sec">Where the Name Came From</div>`,
         `One night, around the dinner table, Brodie referred to cordial as donkey piss. Nobody knows exactly why. The Guide has spent a long time on the question and has concluded that some questions are best left unanswered. The name stuck at once and has never gone away. It is now the official name of the drink, in the part of the galaxy where Brodie lives.`,
         `<div class="sec">Why Every Child Should Have It</div>`,
-        `Because it is delicious, it is cold, it is cheap, and it turns a plain glass of water into the best thing that has happened all afternoon. A child with a cup of donkey piss is a happy child, and a happy child on a long walk is a child who keeps walking. It is also very good at getting water into a person who would otherwise have refused it, and the Guide has made its position on <a href="#" data-open="legal">water and children</a> clear elsewhere.`,
+        `Because it is delicious, it is cold, it is cheap, and it turns a plain glass of water into the best thing that has happened all afternoon. A child with a cup of donkey piss is a happy child, and a happy child on a long walk is a child who keeps walking. It is also very good at getting water into a person who would otherwise have refused it, and the Guide has made its position on <a href="#" data-open="children">water and children</a> clear elsewhere.`,
         `<div class="sec">The Rule</div>`,
         `If any child asks for donkey piss, you oblige. Especially at Mind Garden. No questions, no lectures, no looks. Pour it, mix it properly with water, and hand it over with a straight face. A child who asks for donkey piss by name has understood something important about the place, and should be rewarded.`,
         `<div class="sec">A Note for the Adults</div>`,
         `Mix it with water, as the bottle says. Bring enough, and bring it as well as your own water, not instead of it. The sober carer is still the sober carer. And if another adult asks for donkey piss, they may have it too. Nobody here is too old.`
       ],
-      see:["legal","beginners","love"] },
+      see:["children","beginners","love"] },
     { id:"moldavite", edited:"2026-11-14", cat:"Things", title:"THE HIDDEN DANGERS OF MOLDAVITE",
       quote:["It is not a gentle stone."],
       text:[
@@ -5656,14 +5660,14 @@ window.GUIDE = {
         `<b>The group decides.</b> There is no judge, no panel and no scoreboard. The people who are there watch the fight, and they make the call together, loudly if necessary. That is the only rule on the day that is also a democracy.`,
         `<div class="short">The Guide's advice to the loser: take it well. You were beaten, fairly, by a room.</div>`,
         `<div class="sec">A Warning From Brodie</div>`,
-        `Brodie is teaching his kids to dance fight. He reports, in his own words, that they will fuck up your kids at Mind Garden, and that you should not be a sucker, because his spawn are savages. The Guide is not in a position to verify this, and has decided not to test it. If you bring children to the Door, <a href="#" data-open="legal">the rules for children</a> still apply. Teach yours some footwork first.`,
+        `Brodie is teaching his kids to dance fight. He reports, in his own words, that they will fuck up your kids at Mind Garden, and that you should not be a sucker, because his spawn are savages. The Guide is not in a position to verify this, and has decided not to test it. If you bring children to the Door, <a href="#" data-open="children">the rules for children</a> still apply. Teach yours some footwork first.`,
         `<div class="sec">Where It Happens</div>`,
         `Somewhere with room, and flat ground, and a bit of an audience. <a href="#" data-open="trench">The Trench</a> is already a purpose-built dance floor, built by a river, so the Guide suggests that is the natural venue. The Guide does not run a fixed schedule for dance fights: they start when someone calls one.`,
         `<div class="sec">The Etiquette</div>`,
         `<ul><li>Nobody is forced into a dance fight. You can simply decline, and watch.</li><li>Keep it non-contact, whoever you are fighting and however good it feels.</li><li>Take the group's decision. It is final, and it is the only one that counts.</li><li>If you do not want to dance fight, you may still <a href="#" data-open="panic">panic</a>. That is allowed too.</li></ul>`,
         `<div class="short">The only fight allowed at Mind Garden is a dance fight. Everybody gets a vote, and nobody gets hurt.</div>`
       ],
-      see:["trench","legal","rules","boxguide"] },
+      see:["trench","children","rules","boxguide"] },
     { id:"boxguide", edited:"2026-12-06", by:"claude", cat:"Brodie's Hobbies", title:"Learning to Box: A Dance Fighter's Field Guide",
       quote:["Feet first. Then head. Then hands."],
       text:[
