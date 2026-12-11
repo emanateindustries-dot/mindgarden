@@ -816,7 +816,7 @@ window.GUIDE = {
         `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Brodie.`
       ],
       see:["find","gully","kevin","safety","day"] },
-    { id:"schedule", edited:"2026-12-10", cat:"Things", title:"Why Keeping to a Schedule Is Important",
+    { id:"schedule", edited:"2026-12-11", cat:"Things", title:"Why Keeping to a Schedule Is Important",
       quote:["Do not ask Brodie. Not once. He is busy keeping to it."],
       text:[
         `The Guide has been asked to explain why keeping to a schedule is important, and it has decided, after some thought, that it is not the right party to do it. This is rare. The Guide will happily explain the Pyramids, the Kernel and what a goblin is thought to be. But on this one subject it has found a better source, and a Guide that points you to a better source is a Guide that has done its job.`,
@@ -858,7 +858,6 @@ window.GUIDE = {
         `<i>Draft. Facts. People. End. <b>Check, check, check, check.</b></i>`,
         `<div class="sec">The Point</div>`,
         `A thing that is explained by the person who is living it is worth more than a thing that is explained by a book.`,
-        `<b>Ask Matt. Not Brodie. Be on time.</b>`,
         `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`,
         `There's a story behind the line. Brodie's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Brodie get it. But now you all know. Welcome, brothers.`
       ],
