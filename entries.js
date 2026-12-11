@@ -368,6 +368,25 @@ window.GUIDE = {
       see:["door","day","rules"] },
 
     /* ================= PLACES ================= */
+    { id:"money", edited:"2026-12-11", cat:"Rules", title:"Giving Back to the Garden",
+      quote:["The best things in life are free."],
+      text:[
+        `You cannot give Brodie money. The Guide has checked, and Brodie does not want it. Put the wallet away. If you want to give to the garden, there is a proper way, and it is a bus ticket.`,
+        `<div class="sec">You Have Already Paid</div>`,
+        `You paid at the Door, with a book, a homemade goodie, and a promise to grow in the way you see most fit. That was the price of entry, and it was a fair one. The best things in life are free, and Mind Garden is one of them. Nothing is owed.`,
+        `<div class="sec">The Way to Give: a Bus Ticket</div>`,
+        `The way to give to the garden is the <b>bus ticket.</b> It is <b>99c to get in and 99c to get out</b> of <a href="#" data-open="listeningroom"><b>the bus</b></a>, and every cent goes toward <b>finding the artist and his or her day off.</b> The minimum payment is <b>$5, which gets you 5 tickets.</b> It goes through <a href="#" data-open="artistfund"><b>Mind Garden's Go Fund Me to Pay Artists to Have a Day Off</b></a>. The GoFundMe is not set up yet, but we are getting to it. When the real fundraiser exists, its link will be on that page, and not before.`,
+        `<div class="sec">If You Still Want to Give More</div>`,
+        `If you still feel the need to give something back, the Guide suggests a donation to <b>MAPS</b>, the Multidisciplinary Association for Psychedelic Studies, which does research into psychedelics. After that, if you want to donate to <b>research into <a href="#" data-open="outofthewoods">FND</a>,</b> functional neurological disorder, <b>figure it out.</b> You got to Mind Garden, didn't you? Give what you can, and only what you can.`,
+        `<div class="sec">The Boring Bit</div>`,
+        `Depending on where you live, a donation may be tax-deductible. In some countries it is, and in others, including for many overseas charities in Australia, it is not. The Guide is not an accountant. Check with a real one before you claim anything.`,
+        `<div class="sec">Do Not Tell Brodie</div>`,
+        `Do not show Brodie that you donated. He does not actually care whether you did or not. Give quietly. That is a universal rule, and it applies to everything, not just this. You will understand why after enough Mind Gardens.`,
+        `<div class="sec">What Brodie Actually Needs</div>`,
+        `A hug. Someone to hold him at the closing of Mind Garden, when the Door shuts and the song plays. It has been a hell of a road out of the woods. If you want to give him something, give him that.`,
+        `<div class="short">I love every single one of you, so so much. &mdash; Brodie</div>`
+      ],
+      see:["closingsong","brodie","beginners","artistfund","listeningroom"] },
     { id:"door", edited:"2026-12-06", cat:"Places", title:"The Door", pin:"door", pins:[[53.8,91.6]],
       quote:["Mind Garden. Door."],
       text:[
@@ -6032,25 +6051,6 @@ window.GUIDE = {
         `So, ScubaSteve, wherever you are in America: someone is probably watching your numbers right now, and the Guide hopes they are good ones. We miss you here.`
       ],
       see:["mirror","kernel","microwave","sandonbrodie"] },
-    { id:"money", edited:"2026-12-11", cat:"Things", title:"I've Had Such a Sick Time. How Do I Give Back to the Garden?",
-      quote:["The best things in life are free."],
-      text:[
-        `You cannot give Brodie money. The Guide has checked, and Brodie does not want it. Put the wallet away. If you want to give to the garden, there is a proper way, and it is a bus ticket.`,
-        `<div class="sec">You Have Already Paid</div>`,
-        `You paid at the Door, with a book, a homemade goodie, and a promise to grow in the way you see most fit. That was the price of entry, and it was a fair one. The best things in life are free, and Mind Garden is one of them. Nothing is owed.`,
-        `<div class="sec">The Way to Give: a Bus Ticket</div>`,
-        `The way to give to the garden is the <b>bus ticket.</b> It is <b>99c to get in and 99c to get out</b> of <a href="#" data-open="listeningroom"><b>the bus</b></a>, and every cent goes toward <b>finding the artist and his or her day off.</b> The minimum payment is <b>$5, which gets you 5 tickets.</b> It goes through <a href="#" data-open="artistfund"><b>Mind Garden's Go Fund Me to Pay Artists to Have a Day Off</b></a>. The GoFundMe is not set up yet, but we are getting to it. When the real fundraiser exists, its link will be on that page, and not before.`,
-        `<div class="sec">If You Still Want to Give More</div>`,
-        `If you still feel the need to give something back, the Guide suggests a donation to <b>MAPS</b>, the Multidisciplinary Association for Psychedelic Studies, which does research into psychedelics. After that, if you want to donate to <b>research into <a href="#" data-open="outofthewoods">FND</a>,</b> functional neurological disorder, <b>figure it out.</b> You got to Mind Garden, didn't you? Give what you can, and only what you can.`,
-        `<div class="sec">The Boring Bit</div>`,
-        `Depending on where you live, a donation may be tax-deductible. In some countries it is, and in others, including for many overseas charities in Australia, it is not. The Guide is not an accountant. Check with a real one before you claim anything.`,
-        `<div class="sec">Do Not Tell Brodie</div>`,
-        `Do not show Brodie that you donated. He does not actually care whether you did or not. Give quietly. That is a universal rule, and it applies to everything, not just this. You will understand why after enough Mind Gardens.`,
-        `<div class="sec">What Brodie Actually Needs</div>`,
-        `A hug. Someone to hold him at the closing of Mind Garden, when the Door shuts and the song plays. It has been a hell of a road out of the woods. If you want to give him something, give him that.`,
-        `<div class="short">I love every single one of you, so so much. &mdash; Brodie</div>`
-      ],
-      see:["closingsong","brodie","beginners","artistfund","listeningroom"] },
     { id:"cantbuy", edited:"2026-11-14", cat:"Things", title:"What Money Can't Buy",
       quote:["A fit body, a calm mind, a house full of love. &mdash; Naval Ravikant"],
       text:[
