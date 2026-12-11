@@ -817,6 +817,7 @@ window.GUIDE = {
       ],
       see:["find","gully","kevin","safety","day"] },
     { id:"schedule", edited:"2026-12-11", cat:"Things", title:"Why Keeping to a Schedule Is Important",
+      note:`Read this one last time sober, and don't change it.`,
       quote:["Do not ask Brodie. Not once. He is busy keeping to it."],
       text:[
         `The Guide has been asked to explain why keeping to a schedule is important, and it has decided, after some thought, that it is not the right party to do it. This is rare. The Guide will happily explain the Pyramids, the Kernel and what a goblin is thought to be. But on this one subject it has found a better source, and a Guide that points you to a better source is a Guide that has done its job.`,
@@ -862,7 +863,8 @@ window.GUIDE = {
         `<div class="sec">The Point</div>`,
         `A thing that is explained by the person who is living it is worth more than a thing that is explained by a book.`,
         `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`,
-        `There's a story behind the line. Brodie's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Brodie get it. But now you all know. Welcome, brothers.`
+        `There's a story behind the line. Brodie's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Brodie get it. But now you all know. Welcome, brothers.`,
+        `<div style="font-size:11px;color:var(--mute);opacity:.55;text-align:center;margin-top:26px" title="Door opens 06:00. Door shuts 18:00.">You read to the end, and on time. <b>Check.</b></div>`
       ],
       see:["door","matt","late"] },
     { id:"matt", edited:"2026-12-05", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
