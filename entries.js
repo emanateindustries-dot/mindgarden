@@ -5901,6 +5901,12 @@ window.GUIDE = {
         `<div class="lockbox" data-lock="lsd"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
+    { id:"twocb", edited:"2026-12-18", cat:"Access Denied", title:"4-Bromo-2,5-dimethoxyphenethylamine",
+      quote:["Whatever is in the baggie, it might not be this."],
+      text:[
+        `<div class="lockbox" data-lock="twocb"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
+      ],
+      see:["substances"] },
     { id:"mustreads", edited:"2026-12-05", cat:"Access Denied", title:"Must Reads for Those Who Want to Journey Deeper Into the Unknown",
       text:[
         `<div class="lockbox" data-lock="mustreads"><div class="lk-t">Restricted</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
