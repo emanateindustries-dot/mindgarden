@@ -542,10 +542,10 @@ window.GUIDE = {
         `<div class="short">Gentle, in order, and nothing forced. She has been through a lot of thinking, and she has crossed an ocean. She can wait for it to be done right.</div>`
       ],
       see:["neil","gully","leave"] },
-    { id:"listeningroom", edited:"2026-12-11", cat:"Places", title:"Please Don't Drive the Bus Into My Asshole", pins:[[41.4,81.2]],
-      quote:["It takes two people to drive it. Please keep it away from the neighbours."],
+    { id:"listeningroom", edited:"2026-12-21", cat:"Places", title:"Mind Garden Has a Listening Room Again?", pins:[[41.4,81.2]],
+      quote:["There is one key, and Brodie has it. Everything else costs 99c."],
       text:[
-        `<div class="lockbox" data-lock="listeningroom"><div class="lk-t">Restricted</div><div style="font-style:italic;color:var(--mute);margin:2px 0 4px">Waiting on a bus loan.</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
+        `<div class="lockbox" data-lock="listeningroom"><div class="lk-t">Restricted</div><div style="font-style:italic;color:var(--mute);margin:2px 0 4px">Not built yet.</div><input class="lk-in" type="text" name="mg-restricted" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" placeholder="Password" aria-label="Password"><button class="lk-go">Unlock</button><div class="lk-msg" role="status"></div></div>`
       ],
       see:[] },
     { id:"recovery", edited:"2026-12-06", cat:"Places", title:"Recovery Lane", pins:[[48.3,24.6]],
@@ -1767,10 +1767,10 @@ window.GUIDE = {
         `<div class="sec">Why Ruben Loses</div>`,
         `<ul><li><b>Ruben's taste cannot be checked.</b> He writes nothing down, so there is nothing to compare. Mind Garden's taste is a link.</li><li><b>Ruben never plays anything back.</b> His whole body of work disappears as the cube is scrambled. A playlist can be played again tomorrow.</li><li><b>Ruben takes a wombat's advice on settledness.</b> Mind Garden takes advice from a kick drum and a good pair of speakers.</li><li><b>Mind Garden has a <a href="#" data-open="listeningroom">listening room</a> planned.</b> It is not built yet, and it will still be a better room than the one Ruben solves a cube in.</li></ul>`,
         `<div class="sec">The Room It Will Be Played In</div>`,
-        `<p><a href="#" data-open="listeningroom"><b>Please Don't Drive the Bus Into My Asshole</b></a></p>`,
-        `Not yet, but it is being planned properly: an old bus, built for listening to music and nothing else, with windows all down the side. The full guide is in the entry above.`,
+        `<p><a href="#" data-open="listeningroom"><b>Mind Garden Has a Listening Room Again?</b></a></p>`,
+        `Not yet, but it is being planned properly: a permanent structure, built for listening to music and nothing else, with windows down the side. The full guide is in the entry above.`,
         `<div class="sec">Where to Go From Here</div>`,
-        `<ol><li>Open the playlist and play it once, start to finish, on the best speakers you can find.</li><li>Play <a href="#" data-open="goodshit2026">Imitation</a> next, once on speakers, once on headphones and once out on the block with nothing around you.</li><li>Then read <a href="#" data-open="rubenqubit">Ruben Von Qubit</a> and decide for yourself whether the claim stands.</li><li>Then see where it will all be played: <a href="#" data-open="listeningroom"><b>Please Don't Drive the Bus Into My Asshole</b></a></li></ol>`,
+        `<ol><li>Open the playlist and play it once, start to finish, on the best speakers you can find.</li><li>Play <a href="#" data-open="goodshit2026">Imitation</a> next, once on speakers, once on headphones and once out on the block with nothing around you.</li><li>Then read <a href="#" data-open="rubenqubit">Ruben Von Qubit</a> and decide for yourself whether the claim stands.</li><li>Then see where it will all be played: <a href="#" data-open="listeningroom"><b>Mind Garden Has a Listening Room Again?</b></a></li></ol>`,
         `<div class="short">Taste is the one thing you cannot scramble. Press play.</div>`
       ],
       see:["goodshit2026","rubenqubit","listeningroom"] },
