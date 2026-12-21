@@ -985,25 +985,6 @@ window.GUIDE = {
         `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>Maybe we should panic. Then breathe, and have a snack.</b>`
       ],
       see:["safety","kevin","day","find"] },
-    { id:"love", edited:"2026-12-11", cat:"Things", title:"Love",
-      quote:["Mostly harmless. Occasionally load-bearing."],
-      text:[
-        `Love is the single most written-about subject in the known universe, and the Guide has read most of it. It can report that almost all of it is wrong, and that the remainder is correct only in the way that a map of a river is correct: accurate at the time, and not a lot of use once you are in the water.`,
-        `<div class="sec">What It Is</div>`,
-        `Love is a decision, an attention, and a physical event that happens in the chest, in roughly that order of importance. The physical event gets all the press, because it is dramatic and easy to put in a song. The decision and the attention are the bit that actually does the work. They are also the bit that looks, from the outside, like absolutely nothing at all: a person making a cup of tea for another person at a time of day nobody asked.`,
-        `<div class="sec">The Many Kinds</div>`,
-        `The Guide has catalogued several. There is the love of a partner, which is the one on the poster. There is the love of a child, which comes with a lifetime subscription and no cancellation option. There is the love of a friend, which is the quietest and most underrated, and which is the kind that will find, buy, and organise the airlift of a grand piano on the strength of a single unhinged phone call. And there is the love of a place, which is the kind this whole block runs on, and which is why people keep crawling back up the hill every quarter.`,
-        `<div class="sec">What It Is Not</div>`,
-        `It is not the same as being impressive. It is not a performance, and it does not need to be demonstrated to a crowd. The Guide has noted that the people who are best at it are very often doing something small and unremarkable at the time: passing a cup of water to a weary traveller, say, or sitting beside someone in the mud while life is being brutal in the most vicious of ways.`,
-        `<div class="sec">The Mathematics</div>`,
-        `Love is the only resource known to the Guide that increases when you give it away. It violates conservation of everything, and the physicists have more or less given up on it. A person can love more people than they have hours in the day, and the day somehow comes out fine. Economists are baffled. Poets are fine with it.`,
-        `<div class="sec">How It Fits Mind Garden</div>`,
-        `At the end of a day spent being scared, lost, tired and lightly rearranged by the bush, the Guide has noticed that the thing people want most is not a view, a swim or a revelation. It is the person who is waiting at the other end. Which is why, if you do Mind Garden right, your partner meets you as you walk into the Trench, and the embrace is, in the Guide's view, the whole point of the afternoon. Everything else is the long way of getting there.`,
-        `<div class="sec">What to Do About It</div>`,
-        `Very little, as it turns out. Turn up. Pay attention. Be sober when somebody needs you to be. Hold on when it is difficult, and put the piano down when it is a bad idea. Say the thing out loud while the person is still there to hear it. The Guide has looked into the alternatives and there are none.`,
-        `<div class="short"><b>Safety note:</b> Love can cause sudden crying in the Trench. This is normal. Do not wake anyone.</div>`
-      ],
-      see:["trench","children","schwechten","neil"] },
     { id:"fortytwo", edited:"2026-11-25", cat:"Things", title:"42",
       quote:["The answer is 42. This is not up for debate. The question, on the other hand, is."],
       text:[
@@ -3171,9 +3152,9 @@ window.GUIDE = {
         `<div class="sec">The Sacred Places</div>`,
         `<a href="#" data-open="gully">Mind Garden</a> and <a href="#" data-open="trench">the Trench</a> are sacred. They are sacred to you, as a Mind Gardener who has opened that Door, and sacred to everyone around you who opened it too. Treat them like the most important room you have ever been in, because for a lot of the people in them, they are. Lower your voice. Look where you step. Leave things exactly as you found them.`,
         `<div class="sec">The Short Version</div>`,
-        `Be here. Be kind. Be quiet unless you have something true to say. Dance if the urge arrives. Leave everyone else to theirs. That is mind gardening, and the Guide has never found anything better. See <a href="#" data-open="love">Love</a>.`
+        `Be here. Be kind. Be quiet unless you have something true to say. Dance if the urge arrives. Leave everyone else to theirs. That is mind gardening, and the Guide has never found anything better.`
       ],
-      see:["gully","trench","love","rules","panic"] },
+      see:["gully","trench","rules","panic"] },
     { id:"late", edited:"2026-12-06", cat:"Things", title:"When You're Late to Mind Garden",
       quote:["Sorry boss, I slept in again."],
       text:[
@@ -3313,7 +3294,7 @@ window.GUIDE = {
         `<div class="sec">A Note for the Adults</div>`,
         `Mix it with water, as the bottle says. Bring enough, and bring it as well as your own water, not instead of it. The sober carer is still the sober carer. And if another adult asks for donkey piss, they may have it too. Nobody here is too old.`
       ],
-      see:["children","beginners","love"] },
+      see:["children","beginners"] },
     { id:"moldavite", edited:"2026-11-14", cat:"Things", title:"THE HIDDEN DANGERS OF MOLDAVITE",
       quote:["It is not a gentle stone."],
       text:[
