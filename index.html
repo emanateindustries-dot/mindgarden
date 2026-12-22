@@ -286,6 +286,8 @@ const hms=s=>{s=Math.max(0,s);return `${pad(Math.floor(s/3600))}:${pad(Math.floo
 const longDate=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})};
 const shortDate=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})};
 const OPEN=6*3600, CLOSE=18*3600;
+/* The date that counts: today's own date only until the Door closes, then the next one. */
+const liveDates=n=>G.dates.filter(d=>d>n.date||(d===n.date&&n.secs<CLOSE));
 
 /* ---------- perpetual dates (Meeus, Astronomical Algorithms ch.27) ---------- */
 function seasonDates(y0,y1,tz){
@@ -312,7 +314,7 @@ G.dates=seasonDates(2026,+melNow().date.slice(0,4)+11,G.timezone).filter(d=>d>='
 /* ---------- next five years ---------- */
 function fiveYears(){
   const n=melNow(), cut=(+n.date.slice(0,4)+10)+n.date.slice(4);
-  const up=G.dates.filter(d=>d>=n.date&&d<cut); if(!up.length) return '';
+  const up=liveDates(n).filter(d=>d<cut); if(!up.length) return '';
   const by={}; up.forEach(d=>(by[d.slice(0,4)]=by[d.slice(0,4)]||[]).push(d));
   const fmt=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',timeZone:'UTC'})};
   const nxt=up[0], full=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})};
@@ -336,10 +338,11 @@ function renderHome(){
     <p class="hint tk"><a href="book.html">Your ticket &middot; Book</a></p>`;
   tickDoor(true); comingInit();
 }
-let lastKey='';
+let lastKey='', lastEv;
 function tickDoor(force){
   const box=$('#doorbox'); if(!box) return;
-  const n=melNow(), ev=G.dates.find(d=>d>=n.date);
+  const n=melNow(), ev=liveDates(n)[0];
+  if(ev!==lastEv){ const f=$('.five'); if(f&&lastEv!==undefined){ const t=document.createElement('div'); t.innerHTML=fiveYears(); f.replaceWith(t.firstChild||document.createTextNode('')) } lastEv=ev }
   if(!ev){ box.innerHTML='<small>The Door</small><div class="when">The next date is on its way.</div>'; return; }
   const days=dayDiff(n.date,ev);
   let key,html,cls='door';
