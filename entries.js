@@ -6137,7 +6137,7 @@ window.GUIDE = {
         `<div class="short">Thank you, Dad. For listening to your unhinged son, and for buying the property. &mdash; Brodie</div>`
       ],
       see:["closingsong","cantbuy","money","brodie"] },
-    { id:"closingsong", edited:"2026-12-11", cat:"Things", title:"Why There Is a Closing Song, and Why It Matters",
+    { id:"closingsong", edited:"2026-12-24", cat:"Things", title:"Why There Is a Closing Song, and Why It Matters",
       quote:["All good things have to come to an end."],
       text:[
         `Every Mind Garden ends with the same song: <b>Black Lung</b> by <b>Jonah Kagen</b>. The Guide has been asked many times why. The answer is not about Brodie or his taste in music. It is in the song.`,
@@ -6156,9 +6156,6 @@ window.GUIDE = {
         `The song works because the older voice is right about one thing. Work still kills people.`,
         `<ul><li><b>Australia:</b> 188 workers died from traumatic injuries at work in 2024, a rate of 1.3 per 100,000 workers (Safe Work Australia). It was 200 the year before.</li><li><b>The world:</b> the International Labour Organization estimates that around 2.93 million workers die each year from work-related causes, about 89 percent of them from disease rather than accidents (2019 estimate).</li><li><b>Black lung itself:</b> in Queensland, 21 coal workers were diagnosed between 2015 and 2017 with a disease most people thought had been eliminated. A parliamentary inquiry called the failure of the system meant to protect them catastrophic. It is incurable, and it is preventable.</li></ul>`,
         `So your dad, or your boss, or the bloke at the pub saying it could be worse is not making it up. It could be worse, in plenty of places, for plenty of people. That is a good reason to be thankful. It is not a reason to stop asking whether you are OK.`,
-        `<div class="sec">Brodie's Version</div>`,
-        `Brodie lived the same conversation. He was feeling anxious, properly anxious, and he went to his dad, <a href="#" data-open="neil"><b>Neil</b></a>, and said so. Neil's answer, roughly, was: people are still dying to mine coal, and you are paid to play the guitar.`,
-        `Neil was not wrong about the mines. It is also the first half of the song, in spirit, and the song is the other half that Brodie did not have words for yet. That is why it is his closing song too. It is his own conversation with his dad, set to music. But the Guide wants it on record that every reason above would hold if Brodie had never said a word.`,
         `<div class="sec">Brodie's Take, Checked</div>`,
         `Brodie's own position is blunt: the closing song matters because people go to work and actually die, and a big part of Western society is made up of illness we have created ourselves. The Guide went and checked, which is what the Guide is for.`,
         `<b>What holds</b>`,
@@ -6178,7 +6175,7 @@ window.GUIDE = {
         `If you need help understanding why, the Guide has only one piece of advice: do more Mind Gardens. You will eventually get it. Brodie did, on his first run through, when he discovered it. He did not get it from someone telling him. He got it from being there when it ended. You will too.`,
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`
       ],
-      see:["rules","beginners","brodie","neil","savealife"] },
+      see:["rules","beginners","brodie","savealife"] },
     { id:"secret", edited:"2026-12-06", cat:"Things", title:"The Secret to Life",
       text:[`<div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;margin:0 -22px 10px;padding:10px 22px;background:var(--paper);border-bottom:1px solid var(--line);font:700 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)"><span>Easy way out</span><button onclick="closeSheet()" aria-label="Close" style="width:32px;height:32px;border-radius:50%;border:0;background:#e9e7df;font-size:20px;line-height:1;color:var(--ink)">&times;</button></div>`,`It begins with being able to <a href="mower.html">hire Brodie's mower</a>. The Guide can only report that Brodie lets absolutely anyone use his mower, that it is a totally free service, and that he takes a keen interest in who does. It is all booked through the app, because it is such a good community service. And the final answer is at the footnote of this page.`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`],
       see:[] },
