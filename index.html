@@ -363,10 +363,8 @@ function renderHome(){
     <p class="panic">Maybe we should panic.</p>
     <div class="door" id="doorbox"></div>
     ${fiveYears()}
-    <div id="coming" class="coming"></div>
-    <div class="go"><a href="#map">Map</a><a href="#entries">Entries</a></div>
-    <p class="hint">Start with <a href="#" data-open="rules" style="color:inherit">The Rules</a>.</p>
-    <p class="hint tk"><a href="book.html">Your ticket &middot; Book</a></p>`;
+    <div class="go"><a href="#entries">Entries</a></div>
+    <p class="hint">Start with <a href="#" data-open="rules" style="color:inherit">The Rules</a>.</p>`;
   tickDoor(true); comingInit();
 }
 let lastKey='', lastEv;
