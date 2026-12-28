@@ -204,7 +204,6 @@ function issueView(){var box=el("div");
   el("b",{text:"New ticket"}),el("label",{text:"Name"}),name,
   el("label",{text:"Extra adults"}),stepper(0,function(v){A=v;upd();},0,20),
   el("label",{text:"Children (each needs a ticket)"}),stepper(0,function(v){K=v;upd();},0,20),
-  el("label",{text:"Dogs (each counts as a ticket)"}),stepper(0,function(v){D=v;upd();},0,10),
   el("label",{text:"Note"}),note,
   el("div",{class:"row",style:"margin-top:14px"},[el("button",{class:"pri",type:"button",text:"Make ticket",onclick:function(){issue(name.value,A,K,D,note.value);}}),el("span",{class:"mute"},[tot])])
  ]);
