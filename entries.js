@@ -251,19 +251,10 @@ window.GUIDE = {
         `Dogs are not allowed.`,
       ],
       see:["trench","easy","recovery","substances"] },
-    { id:"losers", edited:"2026-11-13", cat:"Rules", title:"The Door of Losers",
+    { id:"losers", edited:"2026-12-29", cat:"Rules", title:"The Door of Losers",
       text:[
-        `There is no winning Mind Garden. There is only losing it, and the Guide would like to be honest that losing is the only part of the whole experience with an actual procedure.`,
-        `<div class="sec">How You Lose</div>`,
-        `You lose Mind Garden by not being back through the Door by <b>18:00</b>. That's all. No dramatic failure is required. You simply have to be somewhere else when the clock gets there.`,
-        `<div class="sec">The Carving</div>`,
-        `If you lose, <b>you will need to carve your name into the Door of Losers yourself.</b> Nobody else will do it for you. It is your name, and it is your hand, and the Door of Losers is a door that only accepts honest work.`,
-        `<div class="sec">The Alternative</div>`,
-        `Refuse to carve, and you <b>lose your right to attend Mind Garden again.</b> The Guide notes that this is the more expensive of the two options, and that the carving only takes a few minutes.`,
-        `<div class="sec">No Strike</div>`,
-        `Lose, and you don't get a strike against your name on the Door for completing Mind Garden. Your name stays where it was. Your column of strikes does not grow. Come back next time and try again, provided you carved.`,
-        `<div class="sec">A Note From the Guide</div>`,
-        `The Guide recommends being on time. It has never once regretted recommending this.`
+        `If you are not back through the Door by <b>18:00</b>, you lose Mind Garden. <b>You have to carve your name into the Door of Losers yourself.</b> Nobody else will do it for you.`,
+        `The Guide recommends being on time.`
       ],
       see:["door","rules"] },
 
