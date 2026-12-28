@@ -52,7 +52,7 @@ window.GUIDE = {
         `Nobody has to take anything to come. <b>Sober is the ultimate form of mind gardening</b>, and plenty of people walk the whole day with nothing in their system. If you do choose to take something, make it an informed choice: read <a href="#" data-open="substances">the substance rules</a> first, go lower than you think you need, and keep a sober buddy close. Respect your dose.`,
         "Mind Garden isn't easy. Let Brodie tell you."
       ],
-      see:["rules","day","find","sober","substances"] },
+      see:["rules","find","sober","substances"] },
     { id:"ticket", edited:"2026-12-06", cat:"Rules", title:"Your Ticket In",
       text:[
         "Your ticket is a <b>book</b> that has impacted you or made you grow. Fiction or non-fiction, it doesn't matter. It's donated to the Mind Garden library for others to take home and read. <b>You don't get it back.</b> It's your ticket in.",
@@ -67,7 +67,7 @@ window.GUIDE = {
         "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
         "<b>That is why the ticket is a +1.</b> New people in the garden bring new books and new ideas, and that is what keeps the library, and Mind Garden, growing."
       ],
-      see:["day"] },
+      see:[] },
     { id:"rules", edited:"2026-12-11", cat:"Rules", title:"The Rules",
       text:[
         "<b>1.</b> Be at the Door by <b>06:00</b>.",
@@ -79,31 +79,7 @@ window.GUIDE = {
         "<b>7.</b> No dogs.",
         "<b>8.</b> Everyone who opens the Mind Garden Door must obey the <a href=\"#\" data-open=\"substances\">substance rules</a>. Carers of children must also obey the sober rule if you bring them. See <a href=\"#\" data-open=\"children\">Bringing Children</a>."
       ],
-      see:["day","losers","leave","substances","children","kevin"] },
-    { id:"day", edited:"2026-12-06", cat:"Rules", title:"The Day, Start to Finish",
-      text:[
-        `<ol>
-          <li><b>06:00.</b> Everyone at the Door at the top. <b>The Mind Garden door is unlocked and the exit is left open.</b></li>
-          <li><b>Hike in.</b> Open-world sandbox: no path, just your map. Please respect your dose, and a buddy system is advised. <a href="#" data-open="substances"><b>Mindblighting</b></a> ends in a permanent ban.</li>
-          <li><b>Find Mind Garden.</b> Brodie will guide people down into Mind Garden, for those who are keen enough to meet him at the Mind Garden Door at 06:00.</li>
-          <li><b>12:00.</b> Music at Mind Garden stops. After that, there is no schedule. The rest of the day is yours to find.</li>
-          <li><b>Lunch: free time.</b> Everyone is free to do whatever they want, as long as the rules are followed.</li>
-          <li><b>Swim, rest, party.</b> Where, and how, is for you to find.</li>
-          <li><b>Back to the Door by 18:00.</b> That's 200 metres of climb, at the end of the day. Don't be late. Remember, this is a carry in, carry out deal. You have to pack and carry everything you need for the day, and if you open the Mind Garden Door, that's your responsibility.</li>
-        </ol>`,
-        `You can finish early if you want. Hang out with <a href="#" data-open="neil">Neil</a>, or spend time with the family at camp or on <a href="#" data-open="easy">Easy Street</a>. Or, even better, go home to your loving family, or the dog you didn't have a ticket for.`,
-        `Go and see <a href="#" data-open="schwechten"><b>the insane piano we almost destroyed.</b></a> <b>If Neil is in the house, you must ask to go in.</b>`,
-        `<div class="sec">After the Door Closes</div>`,
-        `Music is still allowed once the Door is closed, but after <b>9 pm</b> we switch to <b>instruments only</b>.`,
-        `And if <a href="#" data-open="listeningroom"><b>the bus</b></a> is there, it is the place to be. <b>Buy a few tickets and enjoy yourself. That is where the music is.</b> That is how serious Mind Garden is about music: we literally brought a bus, to give the right sound to the select people.`,
-        `In an ideal world, the perfect Mind Gardener is home by then: showered, and asleep in their own bed.`,
-        `<a href="#" data-open="leave">Camping</a> is allowed, free, and recommended for your first Mind Garden experience.`,
-        `<div class="sec">The Bus</div>`,
-        `If <a href="#" data-open="listeningroom"><b>the bus</b></a> is there, buy a ticket and enjoy the ride.`,
-        `<div class="sec">The Ultimate Gardener</div>`,
-        `<b>The ultimate gardener is willing, able and safe to drive home.</b> That is the perfect world. But Mind Garden knows the best things in life are not perfect, and that is why there is <a href="#" data-open="leave"><b>free camping</b></a>.`
-      ],
-      see:["find","gully","trench","losers","door","neil","easy","leave","listeningroom"] },
+      see:["losers","leave","substances","children","kevin"] },
     { id:"find", edited:"2026-12-06", cat:"Rules", title:"How to Find Mind Garden",
       quote:["You will know when you find Mind Garden. It's hard to find, but once you find it, you'll know."],
       text:[
@@ -112,7 +88,7 @@ window.GUIDE = {
         "Reception is patchy out there, but there's some. Bring headphones, or a small speaker if travelling in a duo, and call each other to help find the way in.",
         "<b>The only clue:</b> Mind Garden is near the public toilet."
       ],
-      see:["gully","day"] },
+      see:["gully"] },
     { id:"buying", edited:"2026-12-06", cat:"Things", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
       quote:["You didn't pack it, dumbass."],
       text:[
@@ -161,7 +137,7 @@ window.GUIDE = {
         `<div class="sec">Camping: It Gets Easier</div>`,
         `Over the years, as you get better at Mind Garden, you will learn how much to pack and how long to stay. You will learn what you actually used and what you carried up a hill for nothing. Nobody sees all of Mind Garden in one go.`
       ],
-      see:["trench","recovery","day"] },
+      see:["trench","recovery"] },
     { id:"substances", edited:"2026-12-11", cat:"Rules", title:"Drugs: What's Banned",
       text:[
         `<div class="sec">This Is Not the Place for a Mega Dose</div>`,
@@ -306,7 +282,7 @@ window.GUIDE = {
         `<div class="sec">A Note From the Guide</div>`,
         `The Guide recommends being on time. It has never once regretted recommending this.`
       ],
-      see:["door","day","rules"] },
+      see:["door","rules"] },
 
     /* ================= PLACES ================= */
     { id:"money", edited:"2026-12-11", cat:"Rules", title:"Giving Back to the Garden",
@@ -347,7 +323,7 @@ window.GUIDE = {
         `<div class="sec">A Living Art Piece</div>`,
         `The Door is never finished. As the place changes, grows and evolves, so does the Door: a slow, ongoing, living art piece, made by everyone who has walked through it, and added to every time they do. It has no artist, only authors. The Guide considers this the correct way to make a door.`
       ],
-      see:["rules","losers","brodie","day","gully"] },
+      see:["rules","losers","brodie","gully"] },
     { id:"gully", edited:"2026-12-06", cat:"Places", title:"Mind Garden", pin:"gully", pins:[[40.3,80.0]],
       quote:["The hardest bloody place to find on the property."],
       text:[
@@ -366,7 +342,7 @@ window.GUIDE = {
         `There is no path into it. It is one of the most remote places Brodie has ever been. That is exactly why it is so good.`,
         `Music stops at 12:00, and after that, who fucking knows. If <a href="#" data-open="hardworkingman">Wombat</a> is there, Brodie will offer to mow with him and give him a day off.`
       ],
-      see:["find","day","door","trench"] },
+      see:["find","door","trench"] },
     { id:"schwechten", edited:"2026-12-06", cat:"Places", title:"G. Schwechten Ridge", pins:[[45.8,50.5]],
       quote:["Worth a visit."],
       text:[
@@ -646,7 +622,7 @@ window.GUIDE = {
         </ul>`,
         `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Brodie.`
       ],
-      see:["find","gully","kevin","day"] },
+      see:["find","gully","kevin"] },
     { id:"schedule", edited:"2026-12-11", cat:"Things", title:"Why Keeping to a Schedule Is Important",
       note:`one last pass and add in a trap or key`,
       quote:["Do not ask Brodie. Not once. He is busy keeping to it."],
@@ -922,7 +898,7 @@ window.GUIDE = {
         `<b>The one exception:</b> a medical emergency is not an experience. If someone is hurt, unresponsive, having a seizure, overheating or injured, <b>that is the one time to act quickly.</b> Stay calm, get to the Door for signal and call <b>000</b>.`,
         `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>Maybe we should panic. Then breathe, and have a snack.</b>`
       ],
-      see:["kevin","day","find"] },
+      see:["kevin","find"] },
     { id:"fortytwo", edited:"2026-11-25", cat:"Things", title:"42",
       quote:["The answer is 42. This is not up for debate. The question, on the other hand, is."],
       text:[
