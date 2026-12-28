@@ -319,7 +319,7 @@ function fiveYears(){
   const fmt=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',timeZone:'UTC'})};
   const nxt=up[0], full=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})};
   const col=d=>({3:0,6:1,9:2,12:3})[+d.slice(5,7)];
-  const rows=Object.keys(by).map(y=>{const ds=by[y].filter(d=>d!==nxt); if(!ds.length) return ''; const cells=['','','','']; ds.forEach(d=>{const c=col(d); if(c!==undefined) cells[c]=fmt(d)}); return `<div class="yrrow"><b>${y}</b>${cells.map(t=>`<span>${t}</span>`).join('')}</div>`}).join('');
+  const rows=Object.keys(by).map(y=>{const ds=by[y]; if(!ds.length) return ''; const cells=['','','','']; ds.forEach(d=>{const c=col(d); if(c!==undefined) cells[c]=(d===nxt?'*':'')+fmt(d)}); return `<div class="yrrow"><b>${y}</b>${cells.map(t=>t[0]==='*'?`<span class="nx">${t.slice(1)}</span>`:`<span>${t}</span>`).join('')}</div>`}).join('');
   return `<div class="five"><h3>The next ten years</h3><div class="nextmg">${full(nxt)}</div>${rows}</div>`;
 }
 
