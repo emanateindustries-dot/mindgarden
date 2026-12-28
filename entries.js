@@ -116,10 +116,10 @@ window.GUIDE = {
       text:[
         `<div class="sec">Leave No Trace</div>`,
         "<b>Take your rubbish home.</b> We don't have a bin here. Pack a small zip lock bag.",
-        "<b>Toilet:</b> there isn't one, apart from the one at Neil's, which is only for the few who arrive early with Brodie. If you must poo or wee, pick a spot and use toilet paper only. No wet wipes.",
+        "<b>Toilet:</b> there is one at Neil's, but it's a long walk back up the hill. If you must poo or wee out there, pick a spot and use toilet paper only. No wet wipes.",
         `<div class="sec">Camping</div>`,
         "Most Mind Gardeners finish early and drive home. At the first official Mind Garden, everyone was packed up and gone by 4 pm. Camping is allowed and free, for one night only, as a safety net if you are too tired to drive.",
-        "Camp anywhere on the block except <b>the main drive</b> and <b>the road down to Recovery Lane.</b> There is no toilet, and the house septic can't handle it, so take your waste with you. Bring a portable toilet, or a bucket and bags."
+        "Camp anywhere on the block except <b>the main drive</b> and <b>the road down to Recovery Lane.</b> The house septic can't handle a campsite, so take your waste with you. Bring a portable toilet, or a bucket and bags."
       ],
       see:["trench","recovery"] },
     { id:"substances", edited:"2026-12-11", cat:"Rules", title:"Drugs: What's Banned",
