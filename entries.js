@@ -116,7 +116,6 @@ window.GUIDE = {
       text:[
         `<div class="sec">Leave No Trace</div>`,
         "<b>Take your rubbish home.</b> We don't have a bin here. Pack a small zip lock bag.",
-        "<b>Organic waste</b> can go at the Trench, where the giant ants' nest lives nearby. They love a good donation.",
         "<b>Toilet:</b> there isn't one, apart from the one at Neil's, which is only for the few who arrive early with Brodie. If you must poo or wee, pick a spot and use toilet paper only. No wet wipes.",
         `<div class="sec">Camping</div>`,
         "Most Mind Gardeners finish early and drive home. At the first official Mind Garden, everyone was packed up and gone by 4 pm. Camping is allowed and free, for one night only, as a safety net if you are too tired to drive.",
