@@ -128,6 +128,14 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 .hint{color:var(--mute);font-size:13px;text-align:center;margin-top:20px}
 /* map */
 #v-map{padding:0;overflow:hidden;background:#0b110d;touch-action:none}
+#v-map.locked #stage,#v-map.locked .zoom,#v-map.locked .mapnote{display:none}
+#maplock{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(320px,86%);background:var(--paper);border-radius:14px;padding:22px 18px;text-align:center;z-index:4}
+#v-map.locked #maplock{display:block}
+#maplock .mlk-t{font:700 13px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px}
+#maplock p{margin:0 0 14px;font-size:14px;color:var(--mute)}
+#maplock input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:center}
+#maplock button{margin-top:10px;width:100%;padding:12px;border:0;border-radius:10px;background:var(--ink);color:#fff;font:700 12px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase}
+#mlk-msg{min-height:18px;margin-top:8px;font-size:13px;color:var(--red)}
 #stage{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 #stage.sch{background:linear-gradient(rgba(20,20,20,.07) 1px,transparent 1px) 0 0/80px 80px,linear-gradient(90deg,rgba(20,20,20,.07) 1px,transparent 1px) 0 0/80px 80px,#fbfaf6}
 #stage img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none;pointer-events:none}
@@ -252,7 +260,8 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
   <main>
     <section class="view on" id="v-home"><div class="wrap" id="home"></div></section>
     <section class="view" id="v-map">
-      <div id="stage"><img id="mapimg" src="assets/map.jpg" alt="Mindgarden map" width="2400" height="1697"></div>
+      <div id="stage"><img id="mapimg" data-src="assets/map.jpg" alt="Mindgarden map" width="2400" height="1697"></div>
+      <div id="maplock"><div class="mlk-t">The map is locked</div><p>Hint: the code is on the front page.</p><input id="mlk-in" type="text" name="mg-map" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Code" aria-label="Code"><button id="mlk-go" type="button">Unlock</button><div id="mlk-msg" role="status"></div></div>
       <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button></div>
       <div class="mapnote"><span>Tap a dot. Pinch to zoom.</span><button id="lay">Schematic</button></div>
     </section>
@@ -289,6 +298,27 @@ const shortDate=d=>{const [y,m,dd]=ymd(d);return new Date(Date.UTC(y,m-1,dd)).to
 const OPEN=6*3600, CLOSE=18*3600;
 /* The date that counts: today's own date only until the Door closes, then the next one. */
 const liveDates=n=>G.dates.filter(d=>d>n.date||(d===n.date&&n.secs<CLOSE));
+/* Map lock: the code is the next Mind Garden date, as written on the front page. */
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const normCode=t=>String(t||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+function mapCodes(){
+  const d=liveDates(melNow())[0]; if(!d) return {d:'',ok:[]};
+  const [y,m,dd]=ymd(d), L=MONTHS[m-1];
+  const written=new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+  const ok=[written,dd+' '+L+' '+y,dd+' '+L.slice(0,3)+' '+y,dd+' '+L.slice(0,4)+' '+y,dd+'/'+m+'/'+y,dd+'/'+String(m).padStart(2,'0')+'/'+y,d].map(normCode);
+  return {d,ok};
+}
+function mapOpen(){ try{ const c=mapCodes(); return !!c.d && localStorage.getItem('mg-map')===c.d }catch(e){ return false } }
+function mapTry(){
+  const c=mapCodes(), v=normCode($('#mlk-in').value);
+  if(v&&c.ok.includes(v)){ try{localStorage.setItem('mg-map',c.d)}catch(e){} mapShow(); initMap() }
+  else { $('#mlk-msg').textContent='Not that one.'; }
+}
+function mapShow(){
+  const open=mapOpen();
+  $('#v-map').classList.toggle('locked',!open);
+  if(open){ const im=$('#mapimg'); if(!im.getAttribute('src')) im.src=im.dataset.src; $('#mlk-msg').textContent='' }
+}
 
 /* ---------- perpetual dates (Meeus, Astronomical Algorithms ch.27) ---------- */
 function seasonDates(y0,y1,tz){
@@ -767,7 +797,7 @@ function route(){
   document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t));
   document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.t===t));
   closeSheet();
-  if(t==='map') initMap();
+  if(t==='map'){ mapShow(); if(mapOpen()) initMap(); }
   if(t==='photos') renderPhotos();
   if(t==='home') tickDoor(true);
   const m=/^e\/(.+)$/.exec(h), q=new URLSearchParams(location.search).get('e'), id=m?decodeURIComponent(m[1]):(!location.hash&&q&&!window._qDone?q:null);
@@ -805,7 +835,7 @@ function initMap(){
 }
 function focusEntry(id){
   const e=E[id]; if(!e||!e.pins||!e.pins.length) return;
-  location.hash='#map';
+  location.hash='#map'; if(!mapOpen()) return;
   setTimeout(()=>{
     initMap(); const w=wrap.clientWidth,h=wrap.clientHeight;
     const xs=e.pins.map(p=>p[0]/100*W), ys=e.pins.map(p=>p[1]/100*H);
@@ -839,10 +869,12 @@ window.addEventListener('pointerup',endP);window.addEventListener('pointercancel
 wrap.addEventListener('wheel',e=>{e.preventDefault();const r=wrap.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,M.s*(e.deltaY<0?1.15:1/1.15))},{passive:false});
 $('#zin').onclick=()=>zoomAt(wrap.clientWidth/2,wrap.clientHeight/2,M.s*1.4);
 $('#zout').onclick=()=>zoomAt(wrap.clientWidth/2,wrap.clientHeight/2,M.s/1.4);
-window.addEventListener('resize',()=>{if(M.ready)initMap()});
+window.addEventListener('resize',()=>{if(M.ready&&mapOpen())initMap()});
+$('#mlk-go').onclick=mapTry;
+$('#mlk-in').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();mapTry()}});
 
 let lay='sat';
-$('#lay').onclick=()=>{lay=lay==='sat'?'sch':'sat';$('#mapimg').src=lay==='sat'?'assets/map.jpg':'assets/schematic_map.png';stage.classList.toggle('sch',lay==='sch');$('#lay').textContent=lay==='sat'?'Schematic':'Satellite'};
+$('#lay').onclick=()=>{lay=lay==='sat'?'sch':'sat';if(!mapOpen()) return; $('#mapimg').src=lay==='sat'?'assets/map.jpg':'assets/schematic_map.png';stage.classList.toggle('sch',lay==='sch');$('#lay').textContent=lay==='sat'?'Schematic':'Satellite'};
 /* ---------- go ---------- */
 buildPins();renderHome();renderList();renderRules();route();
 
