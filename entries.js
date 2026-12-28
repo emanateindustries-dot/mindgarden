@@ -137,7 +137,7 @@ window.GUIDE = {
         "<b>The only clue:</b> Mind Garden is near the public toilet."
       ],
       see:["gully","day"] },
-    { id:"buying", edited:"2026-12-06", cat:"Rules", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
+    { id:"buying", edited:"2026-12-06", cat:"Things", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
       quote:["You didn't pack it, dumbass."],
       text:[
         `<div class="short">If you didn't pack it, the only way to buy it is with <b>Neil's Bigcoin.</b></div>`,
