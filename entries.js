@@ -249,8 +249,6 @@ window.GUIDE = {
         `There is 4x4 access down Easy Street into Recovery Lane. Brodie can bring his family of five into <a href="#" data-open="trench">the Bend</a> for a half day, and it is, as he puts it, easy as. It is steep, but you will find a spot. In the worst conditions Brodie has only ever needed high-range four-wheel drive to get back up the hill.`,
         `<div class="sec">No Dogs</div>`,
         `Dogs are not allowed.`,
-        `<div class="sec">The Good Bit</div>`,
-        `If you do Mind Garden right, your life partner will be there to meet you for a loving embrace as you walk into <a href="#" data-open="trench">the Trench</a> to finish the day. This is one of the best things the Guide knows of, and it only works if the children were looked after, and somebody was sober, and the partner stayed behind and made it down. Do it properly and you get the embrace.`
       ],
       see:["trench","easy","recovery","substances"] },
     { id:"losers", edited:"2026-11-13", cat:"Rules", title:"The Door of Losers",
