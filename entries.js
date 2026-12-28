@@ -71,7 +71,7 @@ window.GUIDE = {
     { id:"rules", edited:"2026-12-11", cat:"Rules", title:"The Rules",
       text:[
         "<b>1.</b> Be at the Door by <b>06:00</b>.",
-        "<b>2.</b> Check the app for the <a href=\"#map\" data-tab=\"map\">map</a>. You have the code if you're invited.",
+        "<b>2.</b> Check the app for the <a href=\"#map\" data-tab=\"map\">map</a>. You have the code if you're invited. Google Maps works well too.",
         "<b>3.</b> Find Mind Garden, if the weather and the day allow for it.",
         "<b>4.</b> Be back at the Door by <b>18:00</b>, or end up on the <a href=\"#\" data-open=\"losers\">Door of Losers</a>. You can't “win” Mind Garden. You already won if you opened the Door. But you can lose it.",
         "<b>5.</b> No littering, so take all your rubbish home with you.",
