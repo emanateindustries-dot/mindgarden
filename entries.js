@@ -67,7 +67,7 @@ window.GUIDE = {
         "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
         "<b>That is why the ticket is a +1.</b> New people in the garden bring new books and new ideas, and that is what keeps the library, and Mind Garden, growing."
       ],
-      see:["must","day"] },
+      see:["day"] },
     { id:"howmany", edited:"2026-12-11", cat:"Rules", title:"How Many People Can Come, and How Do I Get a Ticket?",
       quote:["Twenty-five of you, and one very deserving artist."],
       text:[
@@ -136,25 +136,7 @@ window.GUIDE = {
         "Reception is patchy out there, but there's some. Bring headphones, or a small speaker if travelling in a duo, and call each other to help find the way in.",
         "<b>The only clue:</b> Mind Garden is near the public toilet."
       ],
-      see:["gully","day","must"] },
-    { id:"must", edited:"2026-12-06", cat:"Rules", title:"The Must-Have List",
-      text:[
-        "Pack everything you need and leave no trace. Brodie has done this enough times to know what you need. Don't be afraid to pack extra, but it may weigh you down.",
-        `<ul>
-          <li><b>Water.</b> At least 3 litres for the day. Brodie usually drinks 4.</li>
-          <li><b>Food</b> for the full day. There's 200 m of vert to climb back to the Door at the end.</li>
-          <li><b>Headphones</b>, or a small speaker if travelling in duos.</li>
-          <li><b>A hammock.</b> A small lightweight one, to rest or dance at Mind Garden. There's a bunch of trees to clip to. <b>Mind Garden hammocks will be available to buy inside <a href="#" data-open="listeningroom">the bus</a></b> if you have forgotten yours and the bus is actually there.</li>
-          <li><b>Good hiking shoes.</b> Long pants if you're scared of snake risk. Change at Mind Garden for a good fucking boogie if you find Brodie.</li>
-          <li><b>A zip lock bag</b> for rubbish.</li>
-          <li><b>Toilet paper.</b> There's no toilet. See Leave No Trace.</li>
-          <li><b>Bathers</b> for the swim at Jonah's Pool or the Bend.</li>
-          <li><b>Your ticket:</b> a book, and something you made.</li>
-          <li><b>A good and respectful attitude.</b></li>
-          <li><b>A good set of garden clippers.</b> They will help you, but they are not to be used, only carried.</li>
-        </ul>`
-      ],
-      see:["ticket","leave","kevin","trench"] },
+      see:["gully","day"] },
     { id:"buying", edited:"2026-12-06", cat:"Rules", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
       quote:["You didn't pack it, dumbass."],
       text:[
@@ -164,7 +146,7 @@ window.GUIDE = {
         `Once again, it is a <b>community effort.</b> If you run out of water, like Brodie always does, he usually makes a trade with MG for some. If you are short on anything else, ask around and work it out with the people beside you. <b>If Bigcoin is up and running,</b> you can accept a trade with it through the app, and it should be easy. Brodie thinks so, anyway. He has not built it yet.`,
         `<b>The one exception is the hammock.</b> You <b>cannot rent or trade your hammock</b> with anyone. If you did not pack one, <b>the Mind Garden bus is the only place you can buy one,</b> and it is <b>not bought with Neil's Bigcoin.</b> It has to be purchased inside the bus, and only if <a href="#" data-open="listeningroom"><b>the bus</b></a> is actually there.`,
         `<div class="sec">What That Means Right Now</div>`,
-        `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you, and the full list is in <a href="#" data-open="must"><b>The Must-Have List</b></a>.`,
+        `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you.`,
         `<div class="sec">How You Earn Bigcoin</div>`,
         `If Neil is there, he can <b>value a shell you have donated to the pile,</b> and that will reward you with some Bigcoin to trade with others.`,
         `<b>A donated shell is gone for good.</b> It goes into the Bigcoin shell collection and stays there with the rest of them. You cannot get it back. In return you are paid in Bigcoin, which is <b>backed by the value of the collection.</b>`,
@@ -176,7 +158,7 @@ window.GUIDE = {
         `<b>We mean that at Mind Garden.</b> If Bigcoin is not up by the time you get here, just make a trade for something. <b>Everything has a price,</b> but <b>money cannot be used to buy a resource you need at Mind Garden.</b> The only exception is <b>hammocks in the bus,</b> if the bus is there.`,
         `<div class="short">Pack it, or buy Bigcoin. There is nothing else.</div>`
       ],
-      see:["neilbigcoin","bigcoinapp","must","leave"] },
+      see:["neilbigcoin","bigcoinapp","leave"] },
     { id:"leave", edited:"2026-12-06", cat:"Rules", title:"Leave No Trace and Camping",
       quote:["If you litter you are instantly disqualified."],
       text:[
@@ -203,7 +185,7 @@ window.GUIDE = {
         `<div class="sec">Camping: It Gets Easier</div>`,
         `Over the years, as you get better at Mind Garden, you will learn how much to pack and how long to stay. You will learn what you actually used and what you carried up a hill for nothing. Nobody sees all of Mind Garden in one go.`
       ],
-      see:["trench","must","recovery","day"] },
+      see:["trench","recovery","day"] },
     { id:"substances", edited:"2026-12-11", cat:"Rules", title:"Drugs: What's Banned",
       text:[
         `<div class="sec">This Is Not the Place for a Mega Dose</div>`,
@@ -584,7 +566,7 @@ window.GUIDE = {
         `<i>"WWA" or weight of the world above me.</i> Up near the Trench.`,
         `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
       ],
-      see:["leave","recovery","children","must"] },
+      see:["leave","recovery","children"] },
     { id:"easy", edited:"2026-12-06", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
       quote:[
         "All roads and made walking trails with machine are called easy street.",
@@ -3485,7 +3467,7 @@ window.GUIDE = {
       see:["rabbitholes","sandtalks"] },
     { id:"brodiepacks", edited:"2026-11-23", cat:"Things", title:"What Brodie Actually Packs",
       text:[
-        `The <a href="#" data-open="must">Must-Have List</a> is what the Guide says to bring. This is what Brodie really puts in the bag.`,
+        `This is what Brodie really puts in the bag.`,
         `<ul>
           <li><b>First aid kit.</b> Always. See <a href="#" data-open="savealife">How to Save a Life</a>.</li>
           <li><b>Snake bite kit.</b> It is the bush, and <a href="#" data-open="kevin">Kevin</a> lives here. Brodie hopes never to use it, and carries it anyway.</li>
@@ -3503,7 +3485,7 @@ window.GUIDE = {
           <li><b>Venison jerky.</b> Salty, chewy and made to last in a bag all day.</li>
         </ul>`
       ],
-      see:["must","brodie","leave","savealife","kevin","matt","donkeypiss"] },
+      see:["brodie","leave","savealife","kevin","matt","donkeypiss"] },
     { id:"hiredmower", edited:"2026-11-18", cat:"Things", title:"So I've Hired Brodie's Mower. What Next?",
       text:[
         `Don't panic. And, before anything else, <b>well done</b>.`,
