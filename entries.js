@@ -102,7 +102,7 @@ window.GUIDE = {
     { id:"rules", edited:"2026-12-11", cat:"Rules", title:"The Rules",
       text:[
         "<b>1.</b> Be at the Door by <b>06:00</b>.",
-        "<b>2.</b> Every guest gets a map. Check this app for the <a href=\"#map\" data-tab=\"map\">map</a>. Pay close attention to it. It will help you navigate the block and, hopefully, find Mind Garden.",
+        "<b>2.</b> Check the app for the <a href=\"#map\" data-tab=\"map\">map</a>. You have the code if you're invited.",
         "<b>3.</b> Find Mind Garden. There's no path in. <b>Brodie leaves Mind Garden at 12 noon,</b> and after that, who knows.",
         "<b>4.</b> Be back at the Door by <b>18:00</b>. You can't win Mind Garden, but you can actually lose it, and if you do, there is the <a href=\"#\" data-open=\"losers\">Door of Losers</a>.",
         "<b>5.</b> You can't “win” Mind Garden. You already won if you opened the Door. But you can lose it.",
