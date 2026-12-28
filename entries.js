@@ -81,7 +81,6 @@ window.GUIDE = {
       ],
       see:["losers","leave","substances","children","kevin"] },
     { id:"find", edited:"2026-12-06", cat:"Rules", title:"How to Find Mind Garden",
-      quote:["You will know when you find Mind Garden. It's hard to find, but once you find it, you'll know."],
       text:[
         "Mind Garden is a <b>metaphysical place.</b> It sits within the physical place of the property, but it is also within the mind.",
         "There's no path into Mind Garden.",
