@@ -85,7 +85,6 @@ window.GUIDE = {
       text:[
         "Mind Garden is a <b>metaphysical place.</b> It sits within the physical place of the property, but it is also within the mind.",
         "There's no path into Mind Garden.",
-        "Follow your map. It will help you.",
         "Reception is patchy out there, but there's some. Bring headphones, or a small speaker if travelling in a duo, and call each other to help find the way in.",
         "<b>The only clue:</b> Mind Garden is near the public toilet."
       ],
