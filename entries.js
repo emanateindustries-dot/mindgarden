@@ -59,6 +59,21 @@ window.GUIDE = {
         "Mind Garden isn't easy. Let Brodie tell you."
       ],
       see:["rules","day","find","sober","substances"] },
+    { id:"ticket", edited:"2026-12-06", cat:"Rules", title:"Your Ticket In",
+      text:[
+        "Your ticket is a <b>book</b> that has impacted you or made you grow. Fiction or non-fiction, it doesn't matter. It's donated to the Mind Garden library for others to take home and read. <b>You don't get it back.</b> It's your ticket in.",
+        "<div class=\"sec\">Sign It</div>",
+        "<b>Sign your book and write a message on the front cover,</b> so the next reader knows who donated it. Put your name, and say whatever you want to say to whoever picks it up.",
+        "<b>If a book is read and re-donated,</b> the next reader writes their name and message in it too, under the last one. Over the years a book collects a list of the people who read it.",
+        "<div class=\"sec\">Mark It Up</div>",
+        "Do whatever you want to your book. <b>Write notes. Highlight. Underline. Scribble in the margins.</b> A clean book is a book nobody has read. Leave trails to other books and other knowledge: \"if this hit you, read X next\", a page number, a name, an idea to chase. Somebody will follow it.",
+        "You also bring <b>something you've made</b> to share with another Mind Garden participant: handmade sliced bread, anything that might help a fellow traveller find Mind Garden. <b>It must be made by you, not bought.</b>",
+        "<div class=\"sec\">If You've Been Given a Ticket</div>",
+        "Besides the book, there is also a <b>ticket.</b> If someone has given you one, it is valid for <b>one and only one Mind Garden,</b> plus <b>one guest of your choosing.</b>",
+        "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
+        "<b>That is why the ticket is a +1.</b> New people in the garden bring new books and new ideas, and that is what keeps the library, and Mind Garden, growing."
+      ],
+      see:["must","day"] },
     { id:"howmany", edited:"2026-12-11", cat:"Rules", title:"How Many People Can Come, and How Do I Get a Ticket?",
       quote:["Twenty-five of you, and one very deserving artist."],
       text:[
@@ -84,21 +99,6 @@ window.GUIDE = {
         `<div class="short">Twenty-five places. One book each. Bring the dog's too.</div>`
       ],
       see:["ticket","rules"] },
-    { id:"ticket", edited:"2026-12-06", cat:"Rules", title:"Your Ticket In",
-      text:[
-        "Your ticket is a <b>book</b> that has impacted you or made you grow. Fiction or non-fiction, it doesn't matter. It's donated to the Mind Garden library for others to take home and read. <b>You don't get it back.</b> It's your ticket in.",
-        "<div class=\"sec\">Sign It</div>",
-        "<b>Sign your book and write a message on the front cover,</b> so the next reader knows who donated it. Put your name, and say whatever you want to say to whoever picks it up.",
-        "<b>If a book is read and re-donated,</b> the next reader writes their name and message in it too, under the last one. Over the years a book collects a list of the people who read it.",
-        "<div class=\"sec\">Mark It Up</div>",
-        "Do whatever you want to your book. <b>Write notes. Highlight. Underline. Scribble in the margins.</b> A clean book is a book nobody has read. Leave trails to other books and other knowledge: \"if this hit you, read X next\", a page number, a name, an idea to chase. Somebody will follow it.",
-        "You also bring <b>something you've made</b> to share with another Mind Garden participant: handmade sliced bread, anything that might help a fellow traveller find Mind Garden. <b>It must be made by you, not bought.</b>",
-        "<div class=\"sec\">If You've Been Given a Ticket</div>",
-        "Besides the book, there is also a <b>ticket.</b> If someone has given you one, it is valid for <b>one and only one Mind Garden,</b> plus <b>one guest of your choosing.</b>",
-        "<b>Your guest follows the same rules to get in.</b> They bring their own book, sign it, mark it up and leave it for the library, and they bring something they have made. Being your guest is not a way around any of it. A guest still counts toward the cap.",
-        "<b>That is why the ticket is a +1.</b> New people in the garden bring new books and new ideas, and that is what keeps the library, and Mind Garden, growing."
-      ],
-      see:["must","day"] },
     { id:"rules", edited:"2026-12-11", cat:"Rules", title:"The Rules",
       text:[
         "<b>1.</b> Be at the Door by <b>06:00</b>.",
