@@ -49,12 +49,6 @@ window.GUIDE = {
         `<div class="sec">There Is No Way to Win Mind Garden</div>`,
         `That is on purpose. There is no score, no prize, no finish line and no ranking, and the Guide has made sure there never will be. Mind Garden is <b>deliberately hard to get into</b>, and it costs you <b>nothing but time</b>. The Guide's view is that this is the whole point: time is the one thing money cannot buy, so it is the only honest price. Spending it on something with no prize attached is the Guide's case for why mind gardening is good for you.`,
         `There is also <b>no good, bad, right or wrong way to do it.</b> It is a door, a set of dates, and all the stories between: <b>ten years of growth</b> that sit behind that door and keep growing. You do not win it. You turn up, and you take part.`,
-        `<b>Mind Garden may not be for you right now if:</b>`,
-        `<ul>
-          <li>you're not ready for a long day of mind, body and soul on steep, rough bush</li>
-          <li>you aren't up for growing and being a bit more than you are now</li>
-          <li>you're not prepared to follow the safety basics: your buddy, your water, your map and the 18:00 Door</li>
-        </ul>`,
         `Nobody has to take anything to come. <b>Sober is the ultimate form of mind gardening</b>, and plenty of people walk the whole day with nothing in their system. If you do choose to take something, make it an informed choice: read <a href="#" data-open="substances">the substance rules</a> first, go lower than you think you need, and keep a sober buddy close. Respect your dose.`,
         "Mind Garden isn't easy. Let Brodie tell you."
       ],
