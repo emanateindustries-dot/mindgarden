@@ -127,7 +127,8 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
 .go a:active{background:var(--ink);color:#fff}
 .hint{color:var(--mute);font-size:13px;text-align:center;margin-top:20px}
 /* map */
-#v-map{padding:0;overflow:hidden;background:#0b110d;touch-action:none}
+#mapbox{position:relative;height:62vh;min-height:360px;margin-top:22px;border-radius:12px;overflow:hidden;background:#0b110d;touch-action:none}
+#v-map.locked #mapbox{height:250px;min-height:0}
 #v-map.locked #stage,#v-map.locked .zoom,#v-map.locked .mapnote{display:none}
 #maplock{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(320px,86%);background:var(--paper);border-radius:14px;padding:22px 18px;text-align:center;z-index:4}
 #v-map.locked #maplock{display:block}
@@ -259,17 +260,20 @@ h1{font:700 26px/1.15 Cinzel,serif;letter-spacing:.02em;margin:18px 0 6px;text-a
   <header><b>The Guide<i class="cur"></i></b><span>Mindgarden</span></header>
   <main>
     <section class="view on" id="v-home"><div class="wrap" id="home"></div></section>
-    <section class="view" id="v-map">
+    <section class="view" id="v-map"><div class="wrap">
+      <div id="places"></div>
+      <div id="mapbox">
       <div id="stage"><img id="mapimg" data-src="assets/map.jpg" alt="Mindgarden map" width="2400" height="1697"></div>
       <div id="maplock"><div class="mlk-t">The map is locked</div><p>Hint: the code is on the front page.</p><input id="mlk-in" type="text" name="mg-map" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Code" aria-label="Code"><button id="mlk-go" type="button">Unlock</button><div id="mlk-msg" role="status"></div></div>
       <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button></div>
       <div class="mapnote"><span>Tap a dot. Pinch to zoom.</span><button id="lay">Schematic</button></div>
-    </section>
+      </div>
+    </div></section>
     <section class="view" id="v-rules"><div class="wrap" id="rules"></div></section>
     <section class="view" id="v-list"><div class="wrap"><input class="search" id="q" type="search" placeholder="Search the Guide" autocomplete="off"><div id="list"></div></div></section>
     <section class="view" id="v-photos"><div class="wrap" id="photos"></div></section>
   </main>
-  <nav id="nav"><a href="#home" data-t="home">Home</a><a href="#entries" data-t="list">Entries</a><a href="#rules" data-t="rules">Rules</a><a href="#map" data-t="map">Map</a><a href="#photos" data-t="photos">Photos</a></nav>
+  <nav id="nav"><a href="#home" data-t="home">Home</a><a href="#entries" data-t="list">Entries</a><a href="#rules" data-t="rules">Rules</a><a href="#map" data-t="map">Places</a><a href="#photos" data-t="photos">Photos</a></nav>
 </div>
 <div id="lb"><button class="x" aria-label="Close">&times;</button><button class="nv l" aria-label="Previous">&lsaquo;</button><img alt=""><p></p><button class="nv r" aria-label="Next">&rsaquo;</button></div>
 <div id="back"></div>
@@ -403,7 +407,7 @@ setInterval(tickDoor,1000);
 function renderList(filter=''){
   const f=filter.trim().toLowerCase(); let out='';
   const FIN=['lifesabeach','buttons','fakenews','schedule'];
-  for(const cat of ['Keys','Places','Finished Works','Things',"Brodie's Hobbies",'Access Denied']){
+  for(const cat of ['Keys','Finished Works','Things',"Brodie's Hobbies",'Access Denied']){
     const items=G.entries.filter(e=>(cat==='Finished Works'?FIN.includes(e.id):(e.cat===cat&&!FIN.includes(e.id)))&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
     if(cat==='Finished Works') items.sort((a,b)=>FIN.indexOf(a.id)-FIN.indexOf(b.id));
     if(items.length){
@@ -413,6 +417,7 @@ function renderList(filter=''){
   $('#list').innerHTML=out||'<p class="empty">Nothing in the Guide about that. Yet.</p>';
 }
 $('#q').addEventListener('input',e=>renderList(e.target.value));
+function renderPlaces(){$('#places').innerHTML='<div class="cat" style="margin-top:0">Places</div>'+G.entries.filter(e=>e.cat==='Places').map(e=>`<button class="row" data-open="${e.id}">${e.title}<span>\u203a</span></button>`).join('')}
 function renderRules(){$('#rules').innerHTML='<div class="cat">Rules</div>'+G.entries.filter(e=>e.cat==='Rules').map(e=>`<button class="row" data-open="${e.id}">${e.title}<span>\u203a</span></button>`).join('')}
 
 /* ---------- dates ---------- */
@@ -799,12 +804,12 @@ function route(){
   if(t==='photos') renderPhotos();
   if(t==='home') tickDoor(true);
   const m=/^e\/(.+)$/.exec(h), q=new URLSearchParams(location.search).get('e'), id=m?decodeURIComponent(m[1]):(!location.hash&&q&&!window._qDone?q:null);
-  if(id&&E[id]){ window._qDone=true; var _tt=E[id].cat==='Rules'?'rules':'list'; document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+_tt)); document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.t===_tt)); openEntry(id) }
+  if(id&&E[id]){ window._qDone=true; var _tt=E[id].cat==='Rules'?'rules':E[id].cat==='Places'?'map':'list'; document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+_tt)); document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.t===_tt)); if(_tt==='map'){ mapShow(); if(mapOpen()) initMap(); } openEntry(id) }
 }
 window.addEventListener('hashchange',route);
 
 /* ---------- map: pan / zoom / pins ---------- */
-const W=2400,H=1697, wrap=$('#v-map'), stage=$('#stage');
+const W=2400,H=1697, wrap=$('#mapbox'), stage=$('#stage');
 const M={s:1,x:0,y:0,min:.2,max:1.6,ready:false};
 function applyM(){stage.style.transform=`translate(${M.x}px,${M.y}px) scale(${M.s})`;stage.style.setProperty('--inv',1/M.s)}
 function clampM(){
@@ -833,7 +838,7 @@ function initMap(){
 }
 function focusEntry(id){
   const e=E[id]; if(!e||!e.pins||!e.pins.length) return;
-  location.hash='#map'; if(!mapOpen()) return;
+  location.hash='#map'; setTimeout(()=>{ const mb=$('#mapbox'); if(mb) mb.scrollIntoView({block:'center'}); },60); if(!mapOpen()) return;
   setTimeout(()=>{
     initMap(); const w=wrap.clientWidth,h=wrap.clientHeight;
     const xs=e.pins.map(p=>p[0]/100*W), ys=e.pins.map(p=>p[1]/100*H);
@@ -874,7 +879,7 @@ $('#mlk-in').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault
 let lay='sat';
 $('#lay').onclick=()=>{lay=lay==='sat'?'sch':'sat';if(!mapOpen()) return; $('#mapimg').src=lay==='sat'?'assets/map.jpg':'assets/schematic_map.png';stage.classList.toggle('sch',lay==='sch');$('#lay').textContent=lay==='sat'?'Schematic':'Satellite'};
 /* ---------- go ---------- */
-buildPins();renderHome();renderList();renderRules();route();
+buildPins();renderHome();renderList();renderRules();renderPlaces();route();
 
 document.addEventListener('click',function(ev){
   var a=ev.target.closest&&ev.target.closest('a.hobnote'); if(!a) return;
