@@ -55,10 +55,10 @@ window.GUIDE = {
           <li>you aren't up for growing and being a bit more than you are now</li>
           <li>you're not prepared to follow the safety basics: your buddy, your water, your map and the 18:00 Door</li>
         </ul>`,
-        `Nobody has to take anything to come. <b>Sober is the ultimate form of mind gardening</b>, and plenty of people walk the whole day with nothing in their system. If you do choose to take something, make it an informed choice: read <a href="#" data-open="substances">the substance rules</a> and <a href="#" data-open="safety">The Boring Bit</a> first, go lower than you think you need, and keep a sober buddy close. Respect your dose.`,
+        `Nobody has to take anything to come. <b>Sober is the ultimate form of mind gardening</b>, and plenty of people walk the whole day with nothing in their system. If you do choose to take something, make it an informed choice: read <a href="#" data-open="substances">the substance rules</a> first, go lower than you think you need, and keep a sober buddy close. Respect your dose.`,
         "Mind Garden isn't easy. Let Brodie tell you."
       ],
-      see:["rules","day","find","sober","substances","safety"] },
+      see:["rules","day","find","sober","substances"] },
     { id:"howmany", edited:"2026-12-11", cat:"Rules", title:"How Many People Can Come, and How Do I Get a Ticket?",
       quote:["Twenty-five of you, and one very deserving artist."],
       text:[
@@ -239,17 +239,7 @@ window.GUIDE = {
         `<div class="sec">Neil's Place</div>`,
         `This is Neil's property, so Neil is not bound by any Mind Garden rules. He can do whatever he sees fit. It is his place, and he has let Brodie use it four times a year to show everyone how beautiful it is. Treat it, and him, accordingly.`
       ],
-      see:["safety","rules","children","neil","kernel"] },
-    { id:"safety", edited:"2026-11-25", cat:"Rules", title:"The Boring Bit",
-      text:[
-        "Stick with your buddy. Someone sober knows the plan and the 18:00 deadline, and nobody drives.",
-        "Water is a big deal on a long climb, but sip rather than skol: drinking far too much is a real risk on MDMA too. Anything that dissociates (ketamine) makes steep bush a lot less forgiving, so stay close to your buddy.",
-        "Reception is patchy: <b>screenshot the map before you leave the Door.</b>",
-        "Check the fire danger rating for the day. Hot, dry bushland and a deadline is a bad mix.",
-        "Mixed up on where you are? Stop, sit, breathe. Walk the blue Easy Street lines. They all lead somewhere you know.",
-        "Emergency: <b>000</b>. Poisons Information Centre: <b>13 11 26</b>."
-      ],
-      see:["easy","kevin","substances"] },
+      see:["rules","children","neil","kernel"] },
     { id:"legal", edited:"2026-12-11", cat:"Rules", title:"I've Entered Mind Garden. Is Any of This Legal?",
       quote:["Mostly."],
       text:[
@@ -333,7 +323,7 @@ window.GUIDE = {
         `<div class="sec">So, Is Any of This Legal?</div>`,
         `<b>Mostly.</b> The Guide has done its best to make this as thorough as a Guide can. But the Guide is a Guide, not a court, and it would be dishonest to say that entering a gate always makes a binding contract, or that a waiver can ever cover everything. Some things the law simply will not let anyone sign away. That is why clause 25 exists, and why the Guide would also like you to look at the gate notice. What the Guide can promise is the part that actually matters: everyone who walks through the Door has agreed, in spirit, to look after themselves, to look after each other, and to leave the place better than they found it. That part is binding on your conscience. Welcome in.`
       ],
-      see:["rules","substances","children","safety","kevin","neil","beginners"] },
+      see:["rules","substances","children","kevin","neil","beginners"] },
     { id:"children", edited:"2026-12-11", cat:"Rules", title:"Bringing Children (and Dogs)",
       quote:["Sober. Present. Yours."],
       text:[
@@ -625,7 +615,7 @@ window.GUIDE = {
         `For the record, Easy Street is also the way back. This is not a loophole, it is a safety net. If you are tired, if it is getting late, or if the day has gone sideways in a way that no longer feels like adventure, the blue lines will get you to the Door. Take them without shame. Just be through it before 18:00.`,
         `On the dose: Easy Street may, at certain hours, appear to be moving. It is a road. It is not. Stay on it or step off it, but make the decision on purpose.`
       ],
-      see:["termites","safety"] },
+      see:["termites"] },
     { id:"fringes", edited:"2026-11-30", cat:"Places", title:"The Fringes", pins:[[45.1,58.5],[44.0,61.9],[42.2,67.7],[44.4,66.8]],
       quote:["The edge of the crowd is where the room is."],
       text:[
@@ -708,7 +698,7 @@ window.GUIDE = {
         </ul>`,
         `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Brodie.`
       ],
-      see:["find","gully","kevin","safety","day"] },
+      see:["find","gully","kevin","day"] },
     { id:"schedule", edited:"2026-12-11", cat:"Things", title:"Why Keeping to a Schedule Is Important",
       note:`one last pass and add in a trap or key`,
       quote:["Do not ask Brodie. Not once. He is busy keeping to it."],
@@ -981,10 +971,10 @@ window.GUIDE = {
         `The oldest version of this advice is Franklin D. Roosevelt's, from his 1933 inaugural address: <i>&ldquo;The only thing we have to fear is fear itself.&rdquo;</i> He was talking to a country in the middle of the Great Depression. It works just as well in a hammock in a gully. The thing that makes a hard moment unbearable is rarely the moment. It is the fear of the moment, stacked on top of it.`,
         `<div class="sec">But Remember: Panic, Then Breathe</div>`,
         `If you find yourself having a bad trip, help is never far away. The block is large, but the people on it are close. And if you respected your dose, which the Guide has asked you to do several times, the chances of any of this are very, very slim.`,
-        `<b>The one exception:</b> a medical emergency is not an experience. If someone is hurt, unresponsive, having a seizure, overheating or injured, <b>that is the one time to act quickly.</b> Stay calm, get to the Door for signal and call <b>000</b>. See <a href="#" data-open="safety">The Boring Bit</a>.`,
+        `<b>The one exception:</b> a medical emergency is not an experience. If someone is hurt, unresponsive, having a seizure, overheating or injured, <b>that is the one time to act quickly.</b> Stay calm, get to the Door for signal and call <b>000</b>.`,
         `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>Maybe we should panic. Then breathe, and have a snack.</b>`
       ],
-      see:["safety","kevin","day","find"] },
+      see:["kevin","day","find"] },
     { id:"fortytwo", edited:"2026-11-25", cat:"Things", title:"42",
       quote:["The answer is 42. This is not up for debate. The question, on the other hand, is."],
       text:[
@@ -1061,7 +1051,7 @@ window.GUIDE = {
         `<div class="short"><b>The short version:</b> See Kevin. Stop. Leave him alone. Let him leave. Tell the others. Carry on. Note that Kevin has never lost Mind Garden, as he lives there. The Guide considers this deeply unfair.</div>`,
         `<i>Kevin has been sighted at two spots on the map. Kevin does not read maps and moves about, so treat the dots as suggestions.</i>`
       ],
-      see:["gully","safety","easy","society","termites"] },
+      see:["gully","easy","society","termites"] },
     { id:"neil", edited:"2026-12-05", cat:"Things", title:"Neil, Spiritually", pins:[[49.9,77.3]],
       quote:["Hanging out with Neil, he's spiritually advanced, you won't get it."],
       text:[
@@ -3423,7 +3413,7 @@ window.GUIDE = {
         `<div class="sec">Calling for Help Out Here</div>`,
         `<ul><li>Dial <b>000</b>. If you have no coverage from your own provider, a mobile will connect an emergency call through any available network. Dialling <b>112</b> does the same.</li><li>Stay on the line, and know where you are. Use the app map, the nearest named point, and the Door.</li><li>Poisons Information Centre: <b>13 11 26</b>.</li><li>Send one runner to the Door or to open ground to meet the ambulance, and keep everybody else with the casualty.</li></ul>`,
         `<div class="sec">The Real Advice</div>`,
-        `The most useful first aider is the one who has done the course, knows where the first aid kit is and has a plan. Look after your buddy and do the boring things in <a href="#" data-open="safety">The Boring Bit</a>. A few hours of training could one day matter more than anything else in this Guide.`,
+        `The most useful first aider is the one who has done the course, knows where the first aid kit is and has a plan. Look after your buddy and do the boring things. A few hours of training could one day matter more than anything else in this Guide.`,
         `<div class="short">Check danger. Call 000. Start CPR. Use the AED. Keep going.</div>`,
         `<div class="sec" style="font-size:14px;color:var(--ink);border-top:1px solid var(--line);padding-top:18px;margin-top:34px">Part Two: The Other Kind</div>`,
         `Don't panic. Part One covers the bandages, the pressure and the number to ring. This entry covers the other kind of first aid, the kind that needs no kit and which most people never think to carry.`,
@@ -3444,7 +3434,7 @@ window.GUIDE = {
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`,
         `<div class="short">Thank you. You know who you are.</div>`
       ],
-      see:["safety","kevin","substances","kholes","brodie","outofthewoods","matt"] },
+      see:["kevin","substances","kholes","brodie","outofthewoods","matt"] },
     { id:"lostproperty", edited:"2026-11-15", cat:"Things", title:"Lost Property",
       text:[
         `<ul><li><b>Guitar pick</b></li><li><b>Sunglasses</b></li><li><b>Clippers</b></li><li><b>Time</b></li></ul>`,
@@ -5974,7 +5964,7 @@ window.GUIDE = {
         `<i>The Guide is not a doctor, counsellor or lawyer, and nothing here is medical advice. If you are worried about your safety, or anyone else's, ring 000.</i>`,
         `<div class="short">Your life is not ruined. It is a life with a hole in it. Holes can be filled, and you do not have to do it alone.</div>`
       ],
-      see:["sober","substances","safety","panic","whatnottoread"] },
+      see:["sober","substances","panic","whatnottoread"] },
     { id:"mirror", edited:"2026-11-16", cat:"Things", title:"The World Is a Mirror and You May Not Like the Reflection",
       quote:["Nobody has ever seen the world. They have seen their own view of it, and mistaken it for the world."],
       text:[
