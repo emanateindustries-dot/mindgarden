@@ -58,7 +58,7 @@ pre{white-space:pre-wrap;background:#f4f6f1;border-radius:10px;padding:12px;font
 <body>
 <a href="index.html#entries" style="position:fixed;top:8px;left:8px;z-index:99;background:#1d2a1d;color:#fff;font:600 12px system-ui,sans-serif;padding:7px 11px;border-radius:999px;text-decoration:none;opacity:.85">&larr; The Guide</a>
 <main>
-<header><div class="hd"><img id="face" src="face.jpg" alt="" onerror="this.style.display='none'"><div><b>Brodie's Mowing</b><span>Home of the zero-turn, zero-tolerance policy. Z33 booking portal in three parts. Allow at least two hours.</span></div></div></header>
+<header><div class="hd"><img id="face" src="face.jpg" alt="" onerror="this.style.display='none'"><div><b>Hunt's Mowing</b><span>Home of the zero-turn, zero-tolerance policy. Z33 booking portal in three parts. Allow at least two hours.</span></div></div></header>
 <div class="barwrap"><div id="bar"></div></div>
 <div id="meta"><span id="mq"></span><span id="mr"></span></div>
 <div class="card">
@@ -136,17 +136,17 @@ add('dur',{q:()=>'How long do you need the mower for?',sub:'Select a duration.',
  S.a.dur=d;pass()},'g3 scroll')}});
 
 /* ---------- 3. THE PUSH MOWER INTERROGATION ---------- */
-add('push',{q:()=>'Do you own a working push mower?',sub:'Answer honestly. Brodie will know.',render(el){choice(el,['Yes','No','It is complicated','Define "working"'],v=>{
+add('push',{q:()=>'Do you own a working push mower?',sub:'Answer honestly. Hunt will know.',render(el){choice(el,['Yes','No','It is complicated','Define "working"'],v=>{
  if(v==='Yes')return verdict({to:0,why:'Booking declined. You own a working push mower. It is free, quiet, and excellent cardio. Application restarted.'});
  if(v==='It is complicated')return verdict({why:'Please uncomplicate it.'});
  if(v.startsWith('Define'))return verdict({why:'Working: starts, moves, cuts. Yours does all three. Please answer again.'});
  pass()},'g2')}});
-add('why',{q:()=>'In exactly 150 characters, explain why your push mower is insufficient.',sub:'Must include the words "please" and "thank you Brodie".',render(el){
+add('why',{q:()=>'In exactly 150 characters, explain why your push mower is insufficient.',sub:'Must include the words "please" and "thank you Hunt".',render(el){
  const t=h('textarea');t.value=S.draft.why||'';t.spellcheck=false;const c=h('div','cnt');const upd=()=>{S.draft.why=t.value;c.textContent=t.value.length+' / 150'};t.oninput=upd;el.append(t,c);upd();
  btn(el,'Submit',()=>{const v=t.value,l=v.toLowerCase();
   if(v.length!==150)return verdict({why:'Length is '+v.length+'. Required: exactly 150.'});
   if(!l.includes('please'))return verdict({why:'Missing the word "please". Manners are mandatory.'});
-  if(!l.includes('thank you brodie'))return verdict({why:'Missing the phrase "thank you Brodie".'});
+  if(!l.includes('thank you hunt'))return verdict({why:'Missing the phrase "thank you Hunt".'});
   pass()})}});
 
 /* ---------- 4. GRASS SCIENCE ---------- */
@@ -176,7 +176,7 @@ add('slope',{q:()=>'How steep is the lawn?',sub:'Zero-turn mowers and hills are 
  S.a.slope=v;pass()},'g2')}});
 
 /* ---------- 5. OBSTACLES ---------- */
-const OB=['Rocks','Sticks and branches','Dog droppings','Sprinkler heads','Garden hoses',"Kids' toys",'Lego (a single piece counts)','Trampoline','Garden gnomes','Golf balls','Clothesline pegs','Wire, string or fishing line','Tent pegs','Bricks, pavers and edging','Pot plants','Snakes (relocated)','Echidnas (relocated)',"Brodie's tools you borrowed and never returned"];
+const OB=['Rocks','Sticks and branches','Dog droppings','Sprinkler heads','Garden hoses',"Kids' toys",'Lego (a single piece counts)','Trampoline','Garden gnomes','Golf balls','Clothesline pegs','Wire, string or fishing line','Tent pegs','Bricks, pavers and edging','Pot plants','Snakes (relocated)','Echidnas (relocated)',"Hunt's tools you borrowed and never returned"];
 add('obs',{q:()=>'Confirm every obstruction has been removed from the lawn.',sub:'Tick each one. All 18 are mandatory.',render(el){S.draft.obs=S.draft.obs||[];checklist(el,OB.map(o=>'Removed: '+o),S.draft.obs);
  btn(el,'Confirm',()=>{const k=OB.findIndex((_,i)=>!S.draft.obs[i]);if(k>=0)return verdict({why:'Obstruction #'+(k+1)+' ('+OB[k]+') is not confirmed as removed.'});pass()})}});
 
@@ -186,7 +186,7 @@ add('p1quiz',{q:()=>'Operator Competency Exam',sub:'5 questions. 20 seconds each
   {t:'You need to hop off to grab a stick. What first?',o:['Blades off, park brake on, engine off, key out','Nothing, sticks are quick','Shout "MOWER!" and run','Put on sunnies'],w:'Always disengage blades, set the brake and stop the engine before leaving the seat.'},
   {t:'How do you go forward on a zero-turn?',o:['Push both lap bars forward','Pull both lap bars back','Twist the bars like a motorbike','Hold the bars and think positively'],w:'Both lap bars forward.'},
   {t:'What fuel does the Z33 take?',o:['Unleaded petrol','Diesel','Diesel with a splash of two-stroke','Beer'],w:'Unleaded petrol.'},
-  {t:'Where should the discharge chute point?',o:['Away from people, pets, cars and windows','At Brodie\'s ute','At the neighbour','At the dog, for fun'],w:'Away from people, pets, cars and windows.'},
+  {t:'Where should the discharge chute point?',o:['Away from people, pets, cars and windows','At Hunt\'s ute','At the neighbour','At the dog, for fun'],w:'Away from people, pets, cars and windows.'},
   {t:'You must reverse out of a tight spot. Do you:',o:['Disengage blades, look behind, reverse slowly','Floor it, you only live once','Reverse with the blades on to save time','Close your eyes and trust the mower'],w:'Blades off, look behind, go slow.'}
  ];let n=0;
  const run=()=>{el.innerHTML='';const qq=Q[n];el.appendChild(h('p','qn','Question '+(n+1)+' of '+Q.length+': '+qq.t));const tm=h('div','timer','20');el.appendChild(tm);let left=20;
@@ -215,8 +215,8 @@ add('p1hold',{q:()=>'Prime the engine.',sub:'Press and hold the button for 7 sec
  b.addEventListener('contextmenu',e=>e.preventDefault())}});
 
 /* ---------- 8. PAYMENT ---------- */
-add('p1comp',{q:()=>'Select your compensation to Brodie.',sub:'Tick everything you are offering. Minimum requirements apply.',render(el){
- const C=['Refill the tank to full','Wash the mower and the deck','A slab of beer',"Mow Brodie's lawn as well",'A heartfelt apology for the previous 400 requests','Nothing, we are family','Hugs'];
+add('p1comp',{q:()=>'Select your compensation to Hunt.',sub:'Tick everything you are offering. Minimum requirements apply.',render(el){
+ const C=['Refill the tank to full','Wash the mower and the deck','A slab of beer',"Mow Hunt's lawn as well",'A heartfelt apology for the previous 400 requests','Nothing, we are family','Hugs'];
  S.draft.comp=S.draft.comp||[];checklist(el,C,S.draft.comp);
  btn(el,'Submit offer',()=>{const s=S.draft.comp;
   if(s[5])return verdict({why:'"Nothing" has been declined. Family is not a payment method.'});
@@ -233,7 +233,7 @@ add('p1decl',{q:()=>'Type the following declaration exactly.',sub:'Pasting is di
   verdict({why:k>=v.length?'Incomplete. Keep typing.':'First error at character '+(k+1)+'.'})})}});
 
 /* ---------- 10. TERMS1 ---------- */
-const TERMS1=['I have read these terms in full, including the ones that are not here.','I will mow in straight lines. Stripes are a legal requirement.','I accept the Z33 does not care about my deadline.','I will use unleaded petrol only. Diesel is a crime against engines.','I will not mow wet grass, dry grass that looks wet, or grass that is emotionally damp.','I will not use the Z33 to tow, transport, race or impress anyone.','I will keep children, pets and neighbours well clear while the blades are running.','I will clean the deck, including the underside. Yes, the underside.','UNTICK this box to confirm you have read these terms.','I will return the keys to Brodie in person, by hand, with eye contact.','I accept that "it was like that when I got it" is not a defence.','I accept that a push mower is a valid form of exercise and a valid mower.','I acknowledge that Brodie is a legend for letting me get this far.','I am not a robot, nor a sibling pretending to be less annoying.'];
+const TERMS1=['I have read these terms in full, including the ones that are not here.','I will mow in straight lines. Stripes are a legal requirement.','I accept the Z33 does not care about my deadline.','I will use unleaded petrol only. Diesel is a crime against engines.','I will not mow wet grass, dry grass that looks wet, or grass that is emotionally damp.','I will not use the Z33 to tow, transport, race or impress anyone.','I will keep children, pets and neighbours well clear while the blades are running.','I will clean the deck, including the underside. Yes, the underside.','UNTICK this box to confirm you have read these terms.','I will return the keys to Hunt in person, by hand, with eye contact.','I accept that "it was like that when I got it" is not a defence.','I accept that a push mower is a valid form of exercise and a valid mower.','I acknowledge that Hunt is a legend for letting me get this far.','I am not a robot, nor a sibling pretending to be less annoying.'];
 add('p1terms',{q:()=>'Terms and Conditions',sub:'Tick every clause. Read them. There may be a test.',render(el){
  if(!S.draft.terms){S.draft.terms=TERMS1.map((_,k)=>k===8)}checklist(el,TERMS1.map((t,k)=>(k+1)+'. '+t),S.draft.terms);
  btn(el,'Accept',()=>{const s=S.draft.terms;
@@ -442,7 +442,7 @@ const BANK2=[
 {t:'On engines that have one, the choke is for:',o:['Richening the mixture for a cold start','Cooling the engine','Stopping the engine','Raising the deck'],w:'It enriches the mixture for cold starts.'},
 {t:'Blue smoke from the exhaust usually means:',o:['Burning oil','Burning fuel too rich','Just water vapour','Normal operation'],w:'Blue smoke is burning oil.'},
 {t:'Milky, creamy oil on the dipstick suggests:',o:['Water contamination','Fresh oil','Too much fuel','A full sump'],w:'Milky oil means water has got in.'},
-{t:'What does the governor do?',o:['Holds engine speed steady under load','Steers the mower','Sets the deck height','Limits Brodie\'s patience'],w:'It holds engine speed under load.'},
+{t:'What does the governor do?',o:['Holds engine speed steady under load','Steers the mower','Sets the deck height','Limits Hunt\'s patience'],w:'It holds engine speed under load.'},
 {t:'Before working on the blades or engine you should:',o:['Switch off, remove the key and disconnect the spark plug lead(s)','Just keep your hands clear','Work quickly while it idles','Wear gloves and hope'],w:'Switch off, key out, plug leads off.'},
 {t:'What battery voltage does a ride-on mower like the Z33 use?',o:['12 volt','6 volt','24 volt','240 volt'],w:'12 volt.'},
 {t:'The starter only clicks and will not crank. Most likely:',o:['A flat or weak battery, or a poor connection','Wrong fuel','Blunt blades','A dirty deck'],w:'Check the battery and connections.'},
@@ -451,7 +451,7 @@ const BANK2=[
 {t:'How should the spark plug gap be set?',o:["With a feeler gauge, to the manual's spec",'By eye','With a coin','It does not matter'],w:'Feeler gauge, manual spec.'},
 {t:'How do you care for a paper air filter element?',o:['Tap out loose dirt, replace when dirty, never oil it','Soak it in oil','Wash it in petrol','Blast it with a leaf blower'],w:'Tap it clean, replace it, never oil paper.'},
 {t:'How do you care for a foam pre-cleaner?',o:['Wash, dry fully, then lightly oil as per the manual','Never touch it','Soak it in diesel','Run it dry forever'],w:'Wash, dry, lightly oil.'},
-{t:'Safety interlocks should stop the engine starting unless:',o:['The brake is on and the blades are disengaged','The radio is on','The deck is clean','Brodie is watching'],w:'Brake on, blades off.'},
+{t:'Safety interlocks should stop the engine starting unless:',o:['The brake is on and the blades are disengaged','The radio is on','The deck is clean','Hunt is watching'],w:'Brake on, blades off.'},
 {t:'The engine is hot and the tank is low. You:',o:['Let it cool, refuel outdoors, no ignition sources','Refuel straight away','Refuel while it idles','Have a quick smoke first'],w:'Let it cool, refuel outdoors.'},
 {t:'Used engine oil should be:',o:['Taken to a proper collection point','Poured on the weeds','Tipped down the drain','Burned in the fire pit'],w:'Take it to a collection point.'},
 {t:'Which of these is NOT one of the four strokes?',o:['Reverse','Intake','Compression','Exhaust'],w:'The strokes are intake, compression, power, exhaust.'},
@@ -477,41 +477,41 @@ add('bac',{q:()=>'What is your legal blood alcohol limit?',sub:'Select your exac
   verdict({why:v==='0.05%'?'That is the general driving limit. The Z33 limit is stricter. Zero means zero.':'Wrong. Alcohol and a Z33 mix like fuel and a campfire.'})},'g3')}});
 
 /* ---------- LICENCE ---------- */
-add('licence',{q:()=>'Upload a copy of your driver licence.',sub:'Must be a clear photo of a valid, current licence. Not expired, not suspended, not disqualified. It stays on your device and is not sent anywhere. Brodie will inspect the original at handover.',render(el){
+add('licence',{q:()=>'Upload a copy of your driver licence.',sub:'Must be a clear photo of a valid, current licence. Not expired, not suspended, not disqualified. It stays on your device and is not sent anywhere. Hunt will inspect the original at handover.',render(el){
  const f=document.createElement('input');f.type='file';f.accept='image/*';f.style.cssText='width:100%;padding:12px;border:1.5px dashed #d5dcd0;border-radius:10px;background:#fff';el.appendChild(f);
  btn(el,'Submit licence',()=>{const file=f.files&&f.files[0];
   if(!file)return verdict({why:'No licence attached. You cannot drive a mower on vibes.'});
   if(!file.type.startsWith('image/'))return verdict({why:'That is not a photo. Licences are plastic, not a PDF of a cat.'});
   if(file.size<20000)return verdict({why:'Image too small to read. Take a proper photo of the front.'});
   S.licURL=URL.createObjectURL(file);el.innerHTML='';const p=h('p','sub','Scanning licence…');p.style.textAlign='center';el.appendChild(p);
-  const L=['Scanning licence…','Checking expiry date…','Checking status…','Handing over to Brodie for the final say…'];let k=0;
+  const L=['Scanning licence…','Checking expiry date…','Checking status…','Handing over to Hunt for the final say…'];let k=0;
   const iv=setInterval(()=>{k++;if(k<L.length)p.textContent=L[k];else{clearInterval(iv);pass()}},1400);timers.push(iv)})}});
 
 /* ---------- FINISH ---------- */
 function finish(){clearTimers();qEl.textContent='Submitting your request…';subEl.textContent='';body.innerHTML='';showNote('');bar.style.width='100%';$('#mq').textContent='Almost done';
  const p=h('p','sub','');body.appendChild(p);
- const L=['Contacting Brodie…','Checking you are not an AI…','Reviewing your reflexes…','Brodie is not answering. Retrying…','Verifying lawn dimensions…','Checking the mower still has fuel…','Cross-referencing 400 previous refusals…','Approving…'];let k=0;
+ const L=['Contacting Hunt…','Checking you are not an AI…','Reviewing your reflexes…','Hunt is not answering. Retrying…','Verifying lawn dimensions…','Checking the mower still has fuel…','Cross-referencing 400 previous refusals…','Approving…'];let k=0;
  const iv=setInterval(()=>{if(k<L.length)p.textContent=L[k++];else{clearInterval(iv);done()}},1200);timers.push(iv)}
 function done(){
  const A=S.a,ref='Z33-'+Math.random().toString(36).slice(2,8).toUpperCase(),secs=Math.round((Date.now()-S.t0)/1000);
  const date=A.date.toLocaleDateString('en-AU',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
- const txt=['Z33 BOOKING: CONFIRMED (ALL 3 PARTS)','Ref: '+ref,'Date: '+date,'Start: '+fmt12(A.start)+' for '+fmtDur(A.dur)+' (back by '+fmt12(A.start+A.dur)+')','Lawn: '+A.area.toLocaleString()+' m² of '+A.type+', '+A.gh+' mm, cut at '+A.deck+' mm','Compensation: '+A.comp.join(', '),'Rejections endured: '+S.rej+' in '+Math.floor(secs/60)+'m '+(secs%60)+'s','','Valid driver licence: to be inspected in person by Brodie before the keys are released.','','Brodie must hand over the keys. No further questions.'].join('\n');
- qEl.textContent='Booking confirmed.';subEl.textContent='You did it. Show this to Brodie. He has to honour it.';body.innerHTML='';
+ const txt=['Z33 BOOKING: CONFIRMED (ALL 3 PARTS)','Ref: '+ref,'Date: '+date,'Start: '+fmt12(A.start)+' for '+fmtDur(A.dur)+' (back by '+fmt12(A.start+A.dur)+')','Lawn: '+A.area.toLocaleString()+' m² of '+A.type+', '+A.gh+' mm, cut at '+A.deck+' mm','Compensation: '+A.comp.join(', '),'Rejections endured: '+S.rej+' in '+Math.floor(secs/60)+'m '+(secs%60)+'s','','Valid driver licence: to be inspected in person by Hunt before the keys are released.','','Hunt must hand over the keys. No further questions.'].join('\n');
+ qEl.textContent='Booking confirmed.';subEl.textContent='You did it. Show this to Hunt. He has to honour it.';body.innerHTML='';
  const cert=h('div','cert');
  const add2=(t,c)=>cert.appendChild(h('p',c||null,t));
  cert.appendChild(h('h2',null,'Certificate of Mower Authorisation'));
- add2("Issued by Brodie's Mowing",'fine');
+ add2("Issued by Hunt's Mowing",'fine');
  add2('Ref: '+ref);
  add2(date+', '+fmt12(A.start)+' for '+fmtDur(A.dur));
  add2(A.area.toLocaleString()+' m² of '+A.type+' at '+A.deck+' mm. Back by '+fmt12(A.start+A.dur)+'.');
  add2('The holder has survived '+S.rej+' rejections, 11 skill tests, three exams and an engine mechanical, and is hereby cleared to operate one (1) John Deere Z33, once.');
  if(S.licURL){const box=h('div',null);box.style.cssText='margin:10px auto 0;max-width:260px';const im=document.createElement('img');im.src=S.licURL;im.alt='Licence photo';im.style.cssText='width:100%;border:1px solid #d5dcd0;border-radius:6px';box.appendChild(im);box.appendChild(h('p','fine','Licence photo submitted. Kept on this device only. Cover the licence number before sharing a screenshot.'));cert.appendChild(box)}
- const sg=h('div','sig');['Operator signature','Date signed','Brodie sighted this'].forEach(t=>sg.appendChild(h('div',null,t)));cert.appendChild(sg);
- add2('Print, sign and show Brodie before the keys are released, along with the original of a valid driver licence (not suspended, not disqualified). Invalid if unsigned, reused from a previous booking, or crumpled. Full tank, clean deck, no new dents.','fine');
+ const sg=h('div','sig');['Operator signature','Date signed','Hunt sighted this'].forEach(t=>sg.appendChild(h('div',null,t)));cert.appendChild(sg);
+ add2('Print, sign and show Hunt before the keys are released, along with the original of a valid driver licence (not suspended, not disqualified). Invalid if unsigned, reused from a previous booking, or crumpled. Full tank, clean deck, no new dents.','fine');
  body.appendChild(cert);
  const pb=btn(body,'Print certificate',()=>{try{window.print()}catch(e){}pb.textContent='If nothing happened: open this page in your browser and press Print (Ctrl or Cmd + P)'});pb.classList.add('noprint');
  const pre=h('pre','noprint',txt);body.appendChild(pre);
- const b=btn(body,'Copy booking summary',()=>{try{navigator.clipboard.writeText(txt).then(()=>{b.textContent='Copied. Now send it to Brodie.'},()=>{b.textContent='Copy blocked. Select the text above and copy it.'})}catch(e){b.textContent='Copy blocked. Select the text above and copy it.'}});b.classList.add('noprint');
+ const b=btn(body,'Copy booking summary',()=>{try{navigator.clipboard.writeText(txt).then(()=>{b.textContent='Copied. Now send it to Hunt.'},()=>{b.textContent='Copy blocked. Select the text above and copy it.'})}catch(e){b.textContent='Copy blocked. Select the text above and copy it.'}});b.classList.add('noprint');
  showNote('Approved. Against all odds.',true)}
 const PI={r:at('react'),e:at('eng_order1'),f:at('review')};
 steps.forEach((s,k)=>{s.part=k>=PI.f?'Final checks':k>=PI.e?'Part 3 of 3: Engine':k>=PI.r?'Part 2 of 3: Safety':'Part 1 of 3: Booking'});

@@ -360,7 +360,7 @@ function bookView(){var box=el("div");
  if(!S.events)return box.appendChild(el("p",{class:"sub",text:"Loading\u2026"})),box;
  var oid=openEventId(),e=oid&&ev(oid);
  if(!e){box.appendChild(el("div",{class:"msg",text:"No Mind Garden is open for booking yet."}));return box;}
- if(S.canWrite===false){box.appendChild(el("div",{class:"msg",text:"You can look but not book yet. Write to mindgarden1313@gmail.com and Brodie will sort it."}));}
+ if(S.canWrite===false){box.appendChild(el("div",{class:"msg",text:"You can look but not book yet. Write to mindgarden1313@gmail.com and Hunt will sort it."}));}
  var cap=e.cap||CAP,left=cap-evUsed(oid);
  box.appendChild(el("h2",{text:fmtDate(e.date)}));
  box.appendChild(el("p",{class:"mute",text:left>0?(left+" of "+cap+" places left. Door 6am\u20136pm."):"This one is full."}));

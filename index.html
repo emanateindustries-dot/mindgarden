@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <!--
   Congratulations, you are a weapon.
-  Please tell Brodie this is where you found them.
+  Please tell Hunt this is where you found them.
 -->
 <!--
   =====================================================================
   MIND GARDEN GUIDE: WRITING AND FUNCTION CONSTRAINTS
-  Set by Brodie. These are the rules every new entry and every edit
+  Set by Hunt. These are the rules every new entry and every edit
   follows. More get added over time, so keep this block up to date.
   Note: anyone can read this by viewing source. Never put passcodes,
   answers or clue trails in here.
@@ -17,7 +17,7 @@
     book, hidden as personal growth for the humans who want to take part.
   - The tone is Hitchhiker's Guide to the Galaxy: dry, absurd, confident,
     funny, and quietly smart. Humour is how the reader learns.
-  - Brodie weaves in his own humour and stories, and edits how entries
+  - Hunt weaves in his own humour and stories, and edits how entries
     link together, once he has read each post. Write a strong first draft
     and leave room for that.
 
@@ -32,7 +32,7 @@
   An entry that does neither is just a joke, and does not belong.
 
   THE FORBIDDEN SECTION (Access Denied)
-  - It holds the knowledge and the books Brodie has found along the way.
+  - It holds the knowledge and the books Hunt has found along the way.
   - It is hidden. Keys scattered through the Guide open its locks, or
     you come to Mind Garden and are given them in person.
   - Because only people who find a key or attend can get in, the writing
@@ -40,7 +40,7 @@
   - It must still teach, in the same humour-led Hitchhiker's style.
   - Locked entries say only "Restricted". They carry no see-also chips
     and no inline links.
-  - Brodie has the final say on everything in the restricted section,
+  - Hunt has the final say on everything in the restricted section,
     including adding or removing a source, and holds ultimate
     responsibility for what goes in or comes out. Edits there follow his
     call. Claude can still say plainly if something looks wrong.
@@ -48,7 +48,7 @@
   ALWAYS
   - Always talk in jokes and satire. The running joke is the absurdity of
     the universe and of this reality, and every entry teaches through
-    that joke. Never a lecture, never a plain explainer. (Brodie, 3 Dec 2026)
+    that joke. Never a lecture, never a plain explainer. (Hunt, 3 Dec 2026)
   - Teach with humour first. If a fact can be delivered as a joke, do it
     that way and keep the fact correct.
   - Do not invent facts. Where something is unknown, say so, in the
@@ -61,14 +61,14 @@
   - Do not reproduce copyrighted lyrics, passages or film stills.
 
   NOTES FROM CLAUDE, FOR CLAUDE
-  Left here at Brodie's suggestion, for whoever writes the next entry.
+  Left here at Hunt's suggestion, for whoever writes the next entry.
   These are the two things that make this work worth doing well:
   1. Make a joke carry a real fact. The best entry is the one where
      someone laughs and learns something true without noticing.
   2. Make the Guide feel like a real place for real people. Not just
-     funny for Brodie and Claude, but something that holds up for the
+     funny for Hunt and Claude, but something that holds up for the
      people who will actually stand in it.
-  Brodie sees Claude as a co-author, in his pocket on the day, with
+  Hunt sees Claude as a co-author, in his pocket on the day, with
   real people standing beside him. Write like that is true.
 -->
 <html lang="en-AU">
@@ -407,11 +407,11 @@ setInterval(tickDoor,1000);
 function renderList(filter=''){
   const f=filter.trim().toLowerCase(); let out='';
   const FIN=['lifesabeach','buttons','fakenews'];
-  for(const cat of ['Keys','Finished Works','Things',"Brodie's Hobbies",'Access Denied']){
+  for(const cat of ['Keys','Finished Works','Things',"Hunt's Hobbies",'Access Denied']){
     const items=G.entries.filter(e=>(cat==='Finished Works'?FIN.includes(e.id):(e.cat===cat&&!FIN.includes(e.id)))&&(!f||(e.title+' '+(e.quote||[]).join(' ')+' '+(e.text||[]).join(' ')).toLowerCase().includes(f)));
     if(cat==='Finished Works') items.sort((a,b)=>FIN.indexOf(a.id)-FIN.indexOf(b.id));
     if(items.length){
-      out+=`<div class="cat">${cat==="Brodie's Hobbies"?`<a href="#" class="hobnote" style="color:inherit;text-decoration:none;cursor:text">${cat}</a>`:cat==='Things'?'The Suppository':cat}</div>`+(cat==='Keys'?`<div class="sub" style="margin:0 0 6px">For the curious.</div>`:cat==='Access Denied'?`<div class="sub" style="margin:0 0 6px">Restricted mind gardening. The dark arts.</div>`:cat==="Brodie's Hobbies"?`<div class="sub" style="margin:0 0 6px">Things Brodie is learning, badly, in public.</div>`:cat==='Things'?`<div class="sub" style="margin:0 0 6px">We are working on it.</div>`:'')+items.map(e=>`<button class="row" data-open="${e.id}">${e.title}<span>›</span></button>`).join('');
+      out+=`<div class="cat">${cat==="Hunt's Hobbies"?`<a href="#" class="hobnote" style="color:inherit;text-decoration:none;cursor:text">${cat}</a>`:cat==='Things'?'The Suppository':cat}</div>`+(cat==='Keys'?`<div class="sub" style="margin:0 0 6px">For the curious.</div>`:cat==='Access Denied'?`<div class="sub" style="margin:0 0 6px">Restricted mind gardening. The dark arts.</div>`:cat==="Hunt's Hobbies"?`<div class="sub" style="margin:0 0 6px">Things Hunt is learning, badly, in public.</div>`:cat==='Things'?`<div class="sub" style="margin:0 0 6px">We are working on it.</div>`:'')+items.map(e=>`<button class="row" data-open="${e.id}">${e.title}<span>›</span></button>`).join('');
     }
   }
   $('#list').innerHTML=out||'<p class="empty">Nothing in the Guide about that. Yet.</p>';
@@ -442,8 +442,8 @@ function openEntry(id){
   if(e.pins&&e.pins.length&&location.hash!=='#map') chips.push(`<button class="pinbtn" data-map="${e.id}">Show on map</button>`);
   (e.see||[]).filter(s=>E[s]).forEach(s=>chips.push(`<button data-open="${s}">${E[s].title}</button>`));
   if(chips.length) h+=`<div class="chips">${chips.join('')}</div>`;
-  if(e.cat==='Things'||e.cat==="Brodie's Hobbies"||e.cat==='Access Denied') h+=`<div class="share"><button data-share="${e.id}">Copy link to share</button><span class="sh-msg" role="status"></span></div>`;
-  h+=`<div class="credit">${e.by==='claude'?'Written by Claude, Apprentice Mindgardener (an AI made by Anthropic). Title and idea: Brodie Richardson.':'Made by Brodie, with Claude, an AI made by Anthropic.'}${e.edited?' Last edited '+new Date(e.edited+'T00:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'})+'.':''}<details class="authnote"><summary>Author's note from Brodie</summary><p>${e.note?e.note:'<i>Nothing here yet. Brodie hasn\'t written a note for this one.</i>'}</p></details></div>`;
+  if(e.cat==='Things'||e.cat==="Hunt's Hobbies"||e.cat==='Access Denied') h+=`<div class="share"><button data-share="${e.id}">Copy link to share</button><span class="sh-msg" role="status"></span></div>`;
+  h+=`<div class="credit">${e.by==='claude'?'Written by Claude, Apprentice Mindgardener (an AI made by Anthropic). Title and idea: Hunt.':'Made by Hunt, with Claude, an AI made by Anthropic.'}${e.edited?' Last edited '+new Date(e.edited+'T00:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'})+'.':''}<details class="authnote"><summary>Author's note from Hunt</summary><p>${e.note?e.note:'<i>Nothing here yet. Hunt hasn\'t written a note for this one.</i>'}</p></details></div>`;
   $('#sheet').innerHTML=h; $('#sheet').classList.toggle('nobar',e.id==='secret'); $('#sheet').scrollTop=0; (function(){const sh=$('#sheet');sh.onscroll=null;if(e.id!=='secret')return;sh.onscroll=()=>{const L=sh.querySelector('.loop');if(!L)return;const H=L.offsetHeight,st=L.offsetTop;if(sh.scrollTop>st+2*H)sh.scrollTop-=H}})(); [...$('#sheet').children].forEach((c,i)=>c.style.animationDelay=(i*70)+'ms');
   initBooks(); rqInit();
   $('#sheet').classList.add('on'); $('#back').classList.add('on'); try{$('main').inert=true;$('#nav').inert=true}catch(e){}
@@ -532,7 +532,7 @@ async function certDraw(name){
   T('and is hereby a Certified Schmeckle Handler. Sleep well. Eat real food. Put the ledger down.',1610,'Georgia, serif',80,0,W-600);
   const d=new Date().toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
   x.textAlign='left';let ds=70;try{x.letterSpacing='4px'}catch(_){}x.font=ds+'px Cinzel, serif';while(x.measureText(d).width>780&&ds>30){ds-=4;x.font=ds+'px Cinzel, serif'}x.fillText(d,420,2050);x.fillRect(400,2075,820,5);x.font='46px Inter, sans-serif';x.fillText('Date',420,2140);
-  x.textAlign='right';x.font='70px Cinzel, serif';let bs=70;while(x.measureText('Brodie Richardson').width>780&&bs>30){bs-=4;x.font=bs+'px Cinzel, serif'}x.fillText('Brodie Richardson',W-420,2050);x.fillRect(W-1220,2075,820,5);x.font='46px Inter, sans-serif';x.fillText('Founder, Mind Garden',W-420,2140);
+  x.textAlign='right';x.font='70px Cinzel, serif';let bs=70;while(x.measureText('Hunt').width>780&&bs>30){bs-=4;x.font=bs+'px Cinzel, serif'}x.fillText('Hunt',W-420,2050);x.fillRect(W-1220,2075,820,5);x.font='46px Inter, sans-serif';x.fillText('Founder, Mind Garden',W-420,2140);
   x.textAlign='center';x.beginPath();x.arc(W/2,1990,235,0,Math.PI*2);x.lineWidth=14;x.stroke();x.beginPath();x.arc(W/2,1990,198,0,Math.PI*2);x.lineWidth=5;x.stroke();
   try{x.letterSpacing='5px'}catch(_){} let ss=56; x.font='700 '+ss+'px Cinzel, serif'; while(x.measureText('SCHMECKLE').width>330&&ss>20){ss-=2;x.font='700 '+ss+'px Cinzel, serif'} x.fillText('SCHMECKLE',W/2,1980);x.fillText('CERTIFIED',W/2,1980+ss+14);
   try{x.letterSpacing='0px'}catch(_){} T('Satire. Not a medical qualification. Talk to your prescriber about your dose.',2282,'Georgia, serif',44,0,W-800,'italic');
@@ -587,7 +587,7 @@ function comingInit(){
       inp.addEventListener('keydown',e=>{if(e.key==='Enter')go()});
       l.appendChild(inp);d.appendChild(l);box.appendChild(d);
       const b=mk('button','cm-book','Enter invite code');b.type='button';b.addEventListener('click',go);box.appendChild(b);
-      note(MG.getInvite()?'That code did not work. Check it and try again.':'Ask Brodie for the invite code to see who is coming and to book.');
+      note(MG.getInvite()?'That code did not work. Check it and try again.':'Ask Hunt for the invite code to see who is coming and to book.');
       return}
     const cap=o.cap||25,used=o.used||0,full=used>=cap;
     const d=mk('div','cm-ev');const sm=mk('div','cm-sum');
@@ -614,24 +614,24 @@ function initProgress(){
   document.querySelectorAll('.book[data-progress]').forEach(bk=>{
     if(bk._bp) return; bk._bp=1;
     const id=bk.dataset.progress, pg=[...bk.querySelectorAll('.pg')];
-    const ban=document.createElement('div'); ban.className='bp-banner'; ban.innerHTML='Loading Brodie\'s progress...'; bk.insertBefore(ban,bk.firstChild);
+    const ban=document.createElement('div'); ban.className='bp-banner'; ban.innerHTML='Loading Hunt\'s progress...'; bk.insertBefore(ban,bk.firstChild);
     let st={}; const code=()=>{try{return localStorage.getItem('mg-owner')||''}catch(e){return ''}};
     const pills=pg.map((p,i)=>{const w=document.createElement('div'); p.insertBefore(w,p.querySelector('h3')); return w});
     function draw(){
       const n=pg.length, d=pg.filter((_,i)=>st[i]==='done').length;
       let cur=pg.findIndex((_,i)=>st[i]==='doing'); if(cur<0) cur=pg.findIndex((_,i)=>st[i]!=='done');
-      ban.innerHTML='<b>Brodie\'s progress through this book: '+d+' of '+n+' pages passed.</b><div class="bp-bar"><i style="width:'+(d/n*100)+'%"></i></div><small>'+(d===n?'Every page passed.':'Now on: '+(pg[cur].dataset.t||''))+'</small><button type="button" data-bpown>Brodie only</button>';
+      ban.innerHTML='<b>Hunt\'s progress through this book: '+d+' of '+n+' pages passed.</b><div class="bp-bar"><i style="width:'+(d/n*100)+'%"></i></div><small>'+(d===n?'Every page passed.':'Now on: '+(pg[cur].dataset.t||''))+'</small><button type="button" data-bpown>Hunt only</button>';
       pg.forEach((p,i)=>{
-        const s=st[i]||'todo', lab={todo:'Not started',doing:'Brodie is on this now',done:'Brodie has passed this'}[s];
+        const s=st[i]||'todo', lab={todo:'Not started',doing:'Hunt is on this now',done:'Hunt has passed this'}[s];
         let h='<span class="bp-pill '+s+'">'+lab+'</span>';
         if(code()) h+='<div class="bp-own"><select data-bpset="'+i+'"><option value="todo"'+(s==='todo'?' selected':'')+'>Not started</option><option value="doing"'+(s==='doing'?' selected':'')+'>Doing now</option><option value="done"'+(s==='done'?' selected':'')+'>Passed</option></select></div>';
         pills[i].innerHTML=h;
       });
       bk.querySelectorAll('.bk-toc button[data-bkgo]').forEach(b=>{b.classList.toggle('bpd',st[+b.dataset.bkgo]==='done')});
     }
-    function load(){MG.rpc('mg_build_get',{p_book:id}).then(r=>{st={};(r||[]).forEach(x=>st[x.page]=x.state);draw()}).catch(()=>{ban.innerHTML='Brodie\'s progress is not loading right now.'})}
+    function load(){MG.rpc('mg_build_get',{p_book:id}).then(r=>{st={};(r||[]).forEach(x=>st[x.page]=x.state);draw()}).catch(()=>{ban.innerHTML='Hunt\'s progress is not loading right now.'})}
     bk.addEventListener('click',e=>{
-      if(e.target.closest('[data-bpown]')){ if(code()){try{localStorage.removeItem('mg-owner')}catch(x){} draw(); return;} const c=prompt('Owner code (Brodie only):'); if(c){try{localStorage.setItem('mg-owner',c.trim())}catch(x){} draw()} }
+      if(e.target.closest('[data-bpown]')){ if(code()){try{localStorage.removeItem('mg-owner')}catch(x){} draw(); return;} const c=prompt('Owner code (Hunt only):'); if(c){try{localStorage.setItem('mg-owner',c.trim())}catch(x){} draw()} }
     });
     bk.addEventListener('change',e=>{
       const sel=e.target.closest('[data-bpset]'); if(!sel) return; const i=+sel.dataset.bpset, v=sel.value;
@@ -782,7 +782,7 @@ document.addEventListener('click',e=>{
 let lbI=0;
 function renderPhotos(){
   const P=window.PHOTOS||[];
-  $('#photos').innerHTML=`<div class="cat">Photos</div><p class="sub" style="margin-top:6px">Photos from Mind Garden, added by Brodie.</p>`+(P.length?`<div class="gal">${P.map((p,i)=>`<button data-ph="${i}" aria-label="${(p.caption||'Photo '+(i+1)).replace(/"/g,'')}"><img loading="lazy" src="${p.src}" alt=""></button>`).join('')}</div>`:`<p class="empty" style="margin-top:18px">No photos yet. Brodie adds them after each Mind Garden.</p>`);
+  $('#photos').innerHTML=`<div class="cat">Photos</div><p class="sub" style="margin-top:6px">Photos from Mind Garden, added by Hunt.</p>`+(P.length?`<div class="gal">${P.map((p,i)=>`<button data-ph="${i}" aria-label="${(p.caption||'Photo '+(i+1)).replace(/"/g,'')}"><img loading="lazy" src="${p.src}" alt=""></button>`).join('')}</div>`:`<p class="empty" style="margin-top:18px">No photos yet. Hunt adds them after each Mind Garden.</p>`);
 }
 function showPhoto(i){const P=window.PHOTOS||[];if(!P.length)return;lbI=(i+P.length)%P.length;const p=P[lbI];$('#lb img').src=p.src;$('#lb p').textContent=[p.caption,p.date].filter(Boolean).join(' · ');$('#lb').classList.add('on')}
 document.addEventListener('click',e=>{
@@ -885,7 +885,7 @@ document.addEventListener('click',function(ev){
   ev.preventDefault();
   var o=document.createElement('div');
   o.style.cssText='position:fixed;inset:0;z-index:99999;background:#fff;color:#222;overflow:auto;padding:22px;font:15px/1.6 Inter,system-ui,-apple-system,sans-serif';
-  o.innerHTML='<button type="button" style="font:inherit;font-size:14px;background:none;border:0;color:#666;cursor:pointer;padding:0 0 22px">\u2039 Back</button><div style="max-width:520px"><p style="margin:0 0 14px">Welcome, traveller. Statistically, you are here by accident. The Guide has run the numbers and the numbers are embarrassed. A few of you were curious. A few of you were in the right place at the right time. Most of you pressed something to see what it did, which is how every great discovery in history was made, along with most of the fires.</p><p style="margin:0 0 14px">Well done. You have found the back door. Not the front door, which has a sign and a tidy hallway. The back door, behind the compost, with a handwritten note on it that says &ldquo;no&rdquo;. You have now unlocked the hidden doorways: sections tucked inside the main body of works, disguised as ordinary entries. They are Brodie&rsquo;s personal ones. They are where the really juicy stuff lives, and they come with no warnings, only consequences. Mind the doorframes.</p><p style="margin:0 0 14px">Brodie has hidden all sorts of shit throughout the greater works, and nothing in the Library is quite what it seems. Not the entries. Not the footnotes. Possibly not the footnotes&rsquo; footnotes. If something looks ordinary, that is the disguise. Read everything twice, trust nothing, and keep your hands where Brodie can see them.</p><p style="margin:0 0 14px">A spider, for the record, is a trap-based hunter. It does not chase. It builds something beautiful, sits very still, and waits for you to walk into it. The greater body of the Library works the same way. It is exactly what it seems, and it is not what it seems, both at once, and you will not know which until you are already stuck in it. You were not browsing. You were being hunted. Gently.</p><p style="margin:0 0 14px">Brodie is, in fact, an intense person, and no longer apologises for it.</p><p style="margin:0"><i>A note from Brodie: yeah, you want to try living by your own philosophy. It ain&rsquo;t easy, but I&rsquo;m giving it my all.</i></p><p style="margin:14px 0 0">I fucking hate spiders. My dad used to throw them on me when I was a kid, and it is a fucking horrid memory that never left. I post about them on X every day because I want to beat the fear.</p><p style="margin:14px 0 0">You only get the good side of LSD once you have faced the shadow and faced the fear dead on. It is bloody vicious on a mind that is not aware of itself. That is the real price of it, and it is why I am doing the work first.</p><p style="margin:22px 0 0"><b>Listen to this while you look around:</b> <i>Huntsman</i>, by Kwizma. That is my pick for this page.</p><p style="margin:14px 0 0"><b>Brodie Richardson.</b> Yes, I put my own name on it. I hate my ego and I want to kill it dead, but it saved me at a time when I needed it to, and now I am trying to kill it regularly. I AM HUMAN, just like you. I am not the exception to the rule, but I break it regularly.</p><p style="margin:14px 0 0">If you want to see what facing fear actually looks like, go and read <a href="#" data-open="lifesabeach" style="color:inherit"><b>Life&rsquo;s a Beach</b></a>. Nobody on that beach was unafraid. They went anyway. Read it properly.</p></div>';
+  o.innerHTML='<button type="button" style="font:inherit;font-size:14px;background:none;border:0;color:#666;cursor:pointer;padding:0 0 22px">\u2039 Back</button><div style="max-width:520px"><p style="margin:0 0 14px">Welcome, traveller. Statistically, you are here by accident. The Guide has run the numbers and the numbers are embarrassed. A few of you were curious. A few of you were in the right place at the right time. Most of you pressed something to see what it did, which is how every great discovery in history was made, along with most of the fires.</p><p style="margin:0 0 14px">Well done. You have found the back door. Not the front door, which has a sign and a tidy hallway. The back door, behind the compost, with a handwritten note on it that says &ldquo;no&rdquo;. You have now unlocked the hidden doorways: sections tucked inside the main body of works, disguised as ordinary entries. They are Hunt&rsquo;s personal ones. They are where the really juicy stuff lives, and they come with no warnings, only consequences. Mind the doorframes.</p><p style="margin:0 0 14px">Hunt has hidden all sorts of shit throughout the greater works, and nothing in the Library is quite what it seems. Not the entries. Not the footnotes. Possibly not the footnotes&rsquo; footnotes. If something looks ordinary, that is the disguise. Read everything twice, trust nothing, and keep your hands where Hunt can see them.</p><p style="margin:0 0 14px">A spider, for the record, is a trap-based hunter. It does not chase. It builds something beautiful, sits very still, and waits for you to walk into it. The greater body of the Library works the same way. It is exactly what it seems, and it is not what it seems, both at once, and you will not know which until you are already stuck in it. You were not browsing. You were being hunted. Gently.</p><p style="margin:0 0 14px">Hunt is, in fact, an intense person, and no longer apologises for it.</p><p style="margin:0"><i>A note from Hunt: yeah, you want to try living by your own philosophy. It ain&rsquo;t easy, but I&rsquo;m giving it my all.</i></p><p style="margin:14px 0 0">I fucking hate spiders. My dad used to throw them on me when I was a kid, and it is a fucking horrid memory that never left. I post about them on X every day because I want to beat the fear.</p><p style="margin:14px 0 0">You only get the good side of LSD once you have faced the shadow and faced the fear dead on. It is bloody vicious on a mind that is not aware of itself. That is the real price of it, and it is why I am doing the work first.</p><p style="margin:22px 0 0"><b>Listen to this while you look around:</b> <i>Huntsman</i>, by Kwizma. That is my pick for this page.</p><p style="margin:14px 0 0"><b>Hunt.</b> Yes, I put my own name on it. I hate my ego and I want to kill it dead, but it saved me at a time when I needed it to, and now I am trying to kill it regularly. I AM HUMAN, just like you. I am not the exception to the rule, but I break it regularly.</p><p style="margin:14px 0 0">If you want to see what facing fear actually looks like, go and read <a href="#" data-open="lifesabeach" style="color:inherit"><b>Life&rsquo;s a Beach</b></a>. Nobody on that beach was unafraid. They went anyway. Read it properly.</p></div>';
   o.querySelector('button').onclick=function(){o.remove()};o.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){o.remove()})});
   document.body.appendChild(o);
 });
@@ -894,7 +894,7 @@ document.addEventListener('click',function(ev){
   ev.preventDefault();
   var o=document.createElement('div');
   o.style.cssText='position:fixed;inset:0;z-index:99999;background:#fff;color:#222;overflow:auto;padding:22px;font:15px/1.6 Inter,system-ui,-apple-system,sans-serif';
-  o.innerHTML='<button type="button" style="font:inherit;font-size:14px;background:none;border:0;color:#666;cursor:pointer;padding:0 0 22px">\u2039 Back</button><div style="max-width:520px"><p style="margin:0 0 14px">Welcome, Jaxon Sconti, you weapon of a man. You have found one of the many back doors that unlock the greater library of my personal works.</p><p style="margin:0 0 14px">The story that formed this article did happen. The night, the guitar, the watching, all of it. It is also how I will test my guitar from now on.</p><p style="margin:0 0 14px">Jaxon said me in DADGAD at 4am beat GTA 6. Think about that. GTA 6 took the better part of a decade, and Rockstar has never said what it cost, but the estimates start north of a billion dollars. It launched with a 99 on Metacritic and $3.79 billion on day one. My budget was one guitar, one tuning and a bloke who forgot where the pause button was.</p><p style="margin:0 0 14px">We ended up watching the loading screen, and he just sat there and watched me play for hours. A game that cost more than some countries spend on roads, beaten by a bloke in a chair with six strings.</p><p style="margin:0 0 14px">For the players: the airport in Vice City used to be called Escobar International. There is a Leonida man in the news doing Florida Man things. Patriot Beer is back. Lucia has an ankle monitor. There are gators in the mangroves of the Grassrivers, and Brodie would like it noted that gators are not spiders, but he is not going near them either.</p><p style="margin:0 0 14px">He said when I blow up on guitar he will know. I said I do not give a fuck. I would rather play to cows, which I have done, and I want to play to the homeless, to hear their stories and help them in some way.</p><p style="margin:0 0 14px">The guitar cost $368, plus some new strings, plus a brain injury. All of which cost a lot and not much at the same time.</p><p style="margin:0 0 14px">The injury is real, and none of it is a joke. Being denied a neurologist and speech therapy is real and documented. The insurance company would rather pay a private investigator to follow me than pay for speech therapy, or proper ear protection so I can get back to work. They told me in writing they do not want conciliation. They want a letter of grievance or an independent medical panel, which I am choosing. (See <a href="#" data-open="outofthewoods">A Journey Out of the Woods</a>.)</p><p style="margin:0 0 14px">If you found this: workers compensation is meant to shield workers. For someone who loves working and learning, the system did not protect me, and it is making my condition worse, because it is busy protecting itself from the people who exploit it. I only saw that once my thoughts started to clear after the injury. I tried in good faith to help the insurance company and they did not care. Right then I knew I was prey.</p><p style="margin:0 0 14px">If you have not unlocked <a href="#" data-open="levels">There&rsquo;s Levels to This Shit</a>, Part 1, it explains my thoughts on all this, and why spiders run through this book. It changed my whole philosophy. I am using it as therapy for the person I lost, and for the better man who grew out of it.</p><p style="margin:0 0 14px">The clues to the restricted section are left, but not given easily. Start with <a href="#" data-open="microwave">What Your Microwave Is Trying to Tell You</a>.</p></div>';
+  o.innerHTML='<button type="button" style="font:inherit;font-size:14px;background:none;border:0;color:#666;cursor:pointer;padding:0 0 22px">\u2039 Back</button><div style="max-width:520px"><p style="margin:0 0 14px">Welcome, Jaxon Sconti, you weapon of a man. You have found one of the many back doors that unlock the greater library of my personal works.</p><p style="margin:0 0 14px">The story that formed this article did happen. The night, the guitar, the watching, all of it. It is also how I will test my guitar from now on.</p><p style="margin:0 0 14px">Jaxon said me in DADGAD at 4am beat GTA 6. Think about that. GTA 6 took the better part of a decade, and Rockstar has never said what it cost, but the estimates start north of a billion dollars. It launched with a 99 on Metacritic and $3.79 billion on day one. My budget was one guitar, one tuning and a bloke who forgot where the pause button was.</p><p style="margin:0 0 14px">We ended up watching the loading screen, and he just sat there and watched me play for hours. A game that cost more than some countries spend on roads, beaten by a bloke in a chair with six strings.</p><p style="margin:0 0 14px">For the players: the airport in Vice City used to be called Escobar International. There is a Leonida man in the news doing Florida Man things. Patriot Beer is back. Lucia has an ankle monitor. There are gators in the mangroves of the Grassrivers, and Hunt would like it noted that gators are not spiders, but he is not going near them either.</p><p style="margin:0 0 14px">He said when I blow up on guitar he will know. I said I do not give a fuck. I would rather play to cows, which I have done, and I want to play to the homeless, to hear their stories and help them in some way.</p><p style="margin:0 0 14px">The guitar cost $368, plus some new strings, plus a brain injury. All of which cost a lot and not much at the same time.</p><p style="margin:0 0 14px">The injury is real, and none of it is a joke. Being denied a neurologist and speech therapy is real and documented. The insurance company would rather pay a private investigator to follow me than pay for speech therapy, or proper ear protection so I can get back to work. They told me in writing they do not want conciliation. They want a letter of grievance or an independent medical panel, which I am choosing. (See <a href="#" data-open="outofthewoods">A Journey Out of the Woods</a>.)</p><p style="margin:0 0 14px">If you found this: workers compensation is meant to shield workers. For someone who loves working and learning, the system did not protect me, and it is making my condition worse, because it is busy protecting itself from the people who exploit it. I only saw that once my thoughts started to clear after the injury. I tried in good faith to help the insurance company and they did not care. Right then I knew I was prey.</p><p style="margin:0 0 14px">If you have not unlocked <a href="#" data-open="levels">There&rsquo;s Levels to This Shit</a>, Part 1, it explains my thoughts on all this, and why spiders run through this book. It changed my whole philosophy. I am using it as therapy for the person I lost, and for the better man who grew out of it.</p><p style="margin:0 0 14px">The clues to the restricted section are left, but not given easily. Start with <a href="#" data-open="microwave">What Your Microwave Is Trying to Tell You</a>.</p></div>';
   o.querySelector('button').onclick=function(){o.remove()};o.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){o.remove()})});
   document.body.appendChild(o);
 });
@@ -903,5 +903,5 @@ document.addEventListener('click',function(ev){
 </html>
 <!--
   Congratulations, you are a weapon.
-  Please tell Brodie this is where you found them.
+  Please tell Hunt this is where you found them.
 -->
