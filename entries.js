@@ -94,7 +94,7 @@ window.GUIDE = {
         `<div class="short">If you didn't pack it, the only way to buy it is with <b>Neil's Bigcoin.</b></div>`,
         `<div class="sec">The Short Answer</div>`,
         `You should have read the Guide. The only way to buy anything you didn't pack is to buy some of <a href="#" data-open="neilbigcoin"><b>Neil's Bigcoin</b></a>. It is meant to be a <b>working currency,</b> and <b>we are working on it.</b>`,
-        `Once again, it is a <b>community effort.</b> If you run out of water, like Hunt always does, he usually makes a trade with MG for some. If you are short on anything else, ask around and work it out with the people beside you. <b>If Bigcoin is up and running,</b> you can accept a trade with it through the app, and it should be easy. Hunt thinks so, anyway. He has not built it yet.`,
+        `Once again, it is a <b>community effort.</b> If you run out of water, like Hunt always does, he usually makes a trade with Leatherman for some. If you are short on anything else, ask around and work it out with the people beside you. <b>If Bigcoin is up and running,</b> you can accept a trade with it through the app, and it should be easy. Hunt thinks so, anyway. He has not built it yet.`,
         `<b>The one exception is the hammock.</b> You <b>cannot rent or trade your hammock</b> with anyone. If you did not pack one, <b>the Mind Garden bus is the only place you can buy one,</b> and it is <b>not bought with Neil's Bigcoin.</b> It has to be purchased inside the bus, and only if <a href="#" data-open="listeningroom"><b>the bus</b></a> is actually there.`,
         `<div class="sec">What That Means Right Now</div>`,
         `Cards, cash and phone payments are no use out here. Bigcoin is the way, and it is still being built. Until it is, the Guide's honest advice is the boring one: <b>pack what you need.</b> Everything you need for the day goes in with you and comes out with you.`,
@@ -316,35 +316,35 @@ window.GUIDE = {
       text:[
         `G. Schwechten Ridge is a ridge. It is a perfectly good ridge, with a view, and some trees, and a gradient. It is also, the Guide is obliged to report, the site of the most spectacular thing that did not happen at Mind Garden.`,
         `<div class="sec">The Piano</div>`,
-        `At one point Hunt set out to put something near Mind Garden that would absolutely blow every visitor's mind. The idea was a grand piano, deep in the woods, on this ridge. This was not a drunken notion, as both Hunt and Matt rarely drink. Hunt and Matt had an entire plan: logistics, routes, a method. They could have flown the piano onto the ridge. Ask them about it. It was going to happen. It would have been unforgettable.`,
+        `At one point Hunt set out to put something near Mind Garden that would absolutely blow every visitor's mind. The idea was a grand piano, deep in the woods, on this ridge. This was not a drunken notion, as both Hunt and Leatherman rarely drink. Hunt and Leatherman had an entire plan: logistics, routes, a method. They could have flown the piano onto the ridge. Ask them about it. It was going to happen. It would have been unforgettable.`,
         `Part of what made it feel like fate is how the piano turned up. A piano like this is <b>fucking rare</b> to find anywhere, and this one was found in our own local town, <b>for free.</b> Nobody finds a piano of this quality for nothing. It happens about as often as a good idea at a bad time.`,
         `When they went to pick her up, they also came away with <b>some guitars</b> from the same man. The guitars are Hunt's, and they are not part of the rebuild.`,
         `During the negotiation, Hunt also asked the man whether his <b>wife</b> was for sale as well. The Guide has not been told the answer, and it would like the record to show that it was a joke.`,
         `Then Hunt listened to Alan Watts, while on LSD. (That was Hunt's dose, not a recommendation. See: respect your dose.) Somewhere in the middle of it, he realised that hauling a grand piano into the bush would be a destructive act, and that doing it would cut directly against the ethos of Mind Garden, and so violate the whole point of it. It would have been possibly his most destructive act yet. It was disrespectful to the land, to the piano, and to his friendship with Matthew.`,
         `<div class="sec">The Plan</div>`,
-        `Both Hunt and Matt had the plan fully laid out. The Guide has not reproduced it here. If you want to know how they came to it, ask them. They will tell you, in detail, and with some regret that it was <b>so fucking good even Kevin was impressed.</b>`,
+        `Both Hunt and Leatherman had the plan fully laid out. The Guide has not reproduced it here. If you want to know how they came to it, ask them. They will tell you, in detail, and with some regret that it was <b>so fucking good even Kevin was impressed.</b>`,
         `<div class="sec">The Lesson</div>`,
         `Sometimes the lesson life is trying to teach is a few more experiences down the road. And sometimes stopping and waiting is a better guide to what to do than the plan you were certain about. This ridge stands for that. It is the place where something got stopped on purpose.`,
-        `Mind Garden isn't about Hunt or MG. It is not about hauling a piano through the bush to impress people they already know are impressed by them. Impressing your friends is not how you fill your cup. Spending time in the bush sharing a cup of cold donkey piss with a weary traveller will do it. So will holding someone who needs support, or simply sitting in the mud when life gets brutal in the most vicious of ways. That is the best form of impression, and the piano could not have done any of it.`,
-        `<div class="short">Sometimes it's best to leave your clippers at home. Not everything needs to be conquered.<br>— MG</div>`,
+        `Mind Garden isn't about Hunt or Leatherman. It is not about hauling a piano through the bush to impress people they already know are impressed by them. Impressing your friends is not how you fill your cup. Spending time in the bush sharing a cup of cold donkey piss with a weary traveller will do it. So will holding someone who needs support, or simply sitting in the mud when life gets brutal in the most vicious of ways. That is the best form of impression, and the piano could not have done any of it.`,
+        `<div class="short">Sometimes it's best to leave your clippers at home. Not everything needs to be conquered.<br>— Leatherman</div>`,
         `<div class="sec">Where the Piano Is Now</div>`,
         `The piano lives at Neil's house, as a testament to all of the above. It sits in the heart of the home, above Neil's most treasured painting, the one from his mum. Yes, <b>Hunt still has not re-hung the painting,</b> but he will when he is there next. You are welcome to visit Neil and play it. Play it gently. It has been through a lot of thinking.`,
         `<div class="sec">A Dedication</div>`,
-        `G. Schwechten Ridge is dedicated to Matthew Guillot.`,
+        `G. Schwechten Ridge is dedicated to Leatherman.`,
         `Two ancient cherry trees stand on this ridge. On the original journey that became Mind Garden, when Hunt was following the fence line, he stopped here and had one of the best solo dance parties of his life, under those trees, with nobody watching. The ridge was already special before the piano was ever a thought.`,
-        `One of the two cherry trees belongs to MG and the other belongs to Hunt. The Guide is not saying which is which. See if you can guess.`,
-        `But the story of the ridge is really a story about a friend. Matt was willing to find the piano, locate it, buy it, and get ready to fly it into the section, all to prove a point. It turns out the point was never the piano. The point was that you can have a friend who will listen to your crazy plan, humour it, and take action once they see the passion in your eyes, even when it is, at the time, completely unhinged.`,
+        `One of the two cherry trees belongs to Leatherman and the other belongs to Hunt. The Guide is not saying which is which. See if you can guess.`,
+        `But the story of the ridge is really a story about a friend. Leatherman was willing to find the piano, locate it, buy it, and get ready to fly it into the section, all to prove a point. It turns out the point was never the piano. The point was that you can have a friend who will listen to your crazy plan, humour it, and take action once they see the passion in your eyes, even when it is, at the time, completely unhinged.`,
         `The Guide considers that a rare thing, and rarer than any grand piano. If you have a friend like that, stand under the trees for a minute and think of them. If you don't have one yet, be one.`,
         `This one's for you, MG. Love, your lifelong friend.`,
         `<i>P.S. If you find Matthew on the trail, ask him if he knows where his clippers are.</i>`,
         `<div class="sec">The Old Girl</div>`,
-        `Hunt and Matt are rebuilding her. This is the piano as she stands today, before the work starts.`,
-        `<div class="pf"><img loading="lazy" src="photos/schwechten-piano.jpg" alt="The old girl, with MG, before the rebuild"><span>The old girl, with MG, before the rebuild</span></div>`,
+        `Hunt and Leatherman are rebuilding her. This is the piano as she stands today, before the work starts.`,
+        `<div class="pf"><img loading="lazy" src="photos/schwechten-piano.jpg" alt="The old girl, with Leatherman, before the rebuild"><span>The old girl, with Leatherman, before the rebuild</span></div>`,
         `<div class="sec">The Maker</div>`,
         `She is a <b>G. Schwechten</b>, built in Berlin. The nameplate reads <i>Hof-Piano-Forte-Fabrikant, Berlin</i>, which means piano maker to the royal court. Georg Schwechten set up his Berlin workshop in the early 1850s (1853 or 1854, depending on who you ask) and the firm made pianos through to the 1920s. Schwechtens are rare now, <b>as rare as rocking horse shit,</b> and collectors rate them among the finest pianos of the nineteenth century.`,
         `<div class="pf"><img loading="lazy" src="photos/schwechten-nameplate.jpg" alt="The nameplate and ivory keys"><span>The nameplate and ivory keys</span></div>`,
         `<div class="sec">The Voyage</div>`,
-        `She did not fly to Australia. She came by <b>steamship</b>, shipped halfway round the world in the days when that was the only way a piano could make the trip. Which makes the plan to fly her onto the ridge a little funnier, because the old girl had already done the hard part of the journey. The Guide does not have her route, the year she landed, or whose parlour she first stood in. If Hunt, Neil or Matt knows, the Guide would like to hear it.`,
+        `She did not fly to Australia. She came by <b>steamship</b>, shipped halfway round the world in the days when that was the only way a piano could make the trip. Which makes the plan to fly her onto the ridge a little funnier, because the old girl had already done the hard part of the journey. The Guide does not have her route, the year she landed, or whose parlour she first stood in. If Hunt, Neil or Leatherman knows, the Guide would like to hear it.`,
         `The ship would most probably have been burning <a href="#" data-open="hardworkingman"><b>clean coal.</b></a> The Guide has been told this by a reliable source, and has not been able to verify it.`,
         `<div class="sec">What the Label Says</div>`,
         `Inside, under the keyboard, there is a printed maker's label: <i>G. Schwechten, Hof-Pianoforte-Fabrikant J.K.H. der Frau Prinzessin Carl von Preussen</i>. That is piano maker to Her Royal Highness Princess Carl of Prussia. The address is <b>61 Koch-Strasse, Berlin</b>. Around the crest runs a row of exhibition medals, including what looks like Vienna 1873 and London 1862, plus an honourable mention. The serial number starts <b>2920</b>, and the last digit is cut off in the photo.`,
@@ -352,7 +352,7 @@ window.GUIDE = {
         `<div class="sec">The Details</div>`,
         `<ul><li><b>Type:</b> upright (vertical) piano.</li><li><b>Case:</b> dark rosewood-toned frame with burr walnut panels. Fine gilt line work and a gilt scroll motif sit on the upper panels, with fainter ones on the lower panels.</li><li><b>Carving:</b> turned and carved legs, pillars and capitals, with diamond-faceted blocks at the corners.</li><li><b>Brass:</b> long brass hinges, key escutcheons, and a pair of swing-out brass candle sconces on the front.</li><li><b>Keys:</b> ivory-topped white keys with ebony sharps, and red felt cloth under the key lid.</li><li><b>Pedals:</b> two brass pedals.</li><li><b>Music desk:</b> a folding ledge on the burr walnut fall.</li></ul>`,
         `<div class="sec">The Rebuild</div>`,
-        `Hunt and Matt are bringing her back. The Guide will add the rebuild notes and progress photos here as the work happens.`,
+        `Hunt and Leatherman are bringing her back. The Guide will add the rebuild notes and progress photos here as the work happens.`,
         `<div class="sec">The Company: G. Schwechten, Berlin</div>`,
         `The old girl comes from a family business. The Schwechten line of pianos is said to have begun in <b>1839</b>, with the shop of an elder brother, <b>Heinrich Schwechten</b>. <b>Georg Schwechten</b> set up his own Berlin workshop in the early 1850s. The sources split on the year, with one saying 1853 and another saying 1854, which is why the Guide gives the decade.`,
         `<div class="sec">How to Say It</div>`,
@@ -381,7 +381,7 @@ window.GUIDE = {
         `<div class="sec">The Rebuild, Step by Step</div>`,
         `<ol><li><b>Document and assess.</b> Photos, notes, measurements and the full condition check. Decide the level of work.</li><li><b>Strip the case.</b> Remove the lid, the fall, the panels, the candle sconces and the brass. Keep the screws with their parts. Take the ivory keys out as a set, in order.</li><li><b>Remove the action.</b> Take the whole action out as a unit. It is delicate and will need its own bench. Mark the position of every hammer and damper.</li><li><b>De-tension the strings.</b> This is dangerous. The strings together hold a pull of many tonnes. Never cut one. Let them down slowly with the tuning lever, a little on each, working across the piano, so the frame is never loaded unevenly. Wear eye protection and keep your face clear of the strings.</li><li><b>Remove the strings and the plate.</b> Record the stringing first. The cast-iron plate is very heavy, and needs two people and a proper lift. This is the point where a technician earns their fee.</li><li><b>Repair the soundboard and bridges.</b> A soundboard with small cracks can be repaired by splining. A failed one needs replacing, which is a specialist job. Cracked bridges need repair or recapping.</li><li><b>Replace the pin block if it is loose.</b> The new block is fitted, drilled and pinned with new tuning pins of the right size. This is the part that decides whether the tune will hold.</li><li><b>Restring.</b> Fit the plate, then new strings from the recorded gauges, then new bass strings made to your measurements. Bring everything up to pitch in stages, never in one go.</li><li><b>Restore the action.</b> Replace the hammers or re-cover them, replace the felts and cloths, fit new bushings and centre pins, and check every moving part. Re-cover or repair the keys, and keep the ivory if it can be saved.</li><li><b>Restore the case.</b> Repair lifting veneer, clean the gilt, and decide on the finish. The kindest option is to clean and revive the original finish before deciding to strip it.</li><li><b>Reassemble.</b> Fit the action back, set the keyboard, connect the pedals, and check every note before the case closes.</li><li><b>Pitch settling.</b> A freshly strung piano drifts down quickly. Expect several tunings over the first weeks, a pitch raise to start, and a settling period of months.</li><li><b>Regulate and voice.</b> The finish. Even out the touch, then shape the tone note by note.</li><li><b>Final tuning, and the first-year plan.</b> Tune every few weeks to begin with, then twice a year. The care routine in the next guide takes over from here.</li></ol>`,
         `<div class="sec">Who Does What</div>`,
-        `<div class="maths"><div class="tw"><table><thead><tr><th>Hunt and Matt can do</th><th>Leave to the specialist</th></tr></thead><tbody>
+        `<div class="maths"><div class="tw"><table><thead><tr><th>Hunt and Leatherman can do</th><th>Leave to the specialist</th></tr></thead><tbody>
 <tr><td>Photos, notes and measurements</td><td>Removing and refitting the plate</td></tr>
 <tr><td>Stripping the case and removing the keys</td><td>Soundboard and bridge repair</td></tr>
 <tr><td>Cleaning the case, brass and ivory</td><td>Fitting a new pin block and pins</td></tr>
@@ -481,10 +481,10 @@ window.GUIDE = {
         `The Bend is deep, and it is a river. If you bring children, a sober carer must supervise them at all times, in and out of the water. See <a href="#" data-open="children">Bringing Children</a>.`,
         `<div class="sec">Jonah's Pool</div>`,
         `A swim spot. Bring bathers.`,
-        `The Guide has been told the full story of Jonah's Pool, and it has been told it is not the Guide's to tell. Ask Matt about this one.`,
+        `The Guide has been told the full story of Jonah's Pool, and it has been told it is not the Guide's to tell. Ask Leatherman about this one.`,
         `<div class="sec">WWA</div>`,
         `<i>"WWA" or weight of the world above me.</i> Up near the Trench.`,
-        `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Matt about this one.`
+        `The Guide has been told the full story of WWA, and it has been told it is not the Guide's to tell. Ask Leatherman about this one.`
       ],
       see:["leave","recovery","children"] },
     { id:"easy", edited:"2026-12-06", cat:"Places", title:"Easy Street", pins:[[49.7,68.0]],
@@ -526,7 +526,7 @@ window.GUIDE = {
         `<div class="sec">Marketing 101</div>`,
         `Two of the three yellow zones carry this name. The third, up the top, is unlabelled. Make of that what you will.`,
         `<div class="sec">Marketing 101: Where It Came From</div>`,
-        `On the second unofficial run through Mind Garden, Hunt and Matt were pushing through dense forest, and Hunt had the best marketing lesson of his life. It did not come from a book, a podcast, or a man in a lanyard. It came from a gully. Hunt was sitting in a dense, hidden gem of a spot that no human had been to for a very long time, crying with laughter, with tears of joy running down his face. In that instant came the understanding of marketing: experienced, not learnt.`,
+        `On the second unofficial run through Mind Garden, Hunt and Leatherman were pushing through dense forest, and Hunt had the best marketing lesson of his life. It did not come from a book, a podcast, or a man in a lanyard. It came from a gully. Hunt was sitting in a dense, hidden gem of a spot that no human had been to for a very long time, crying with laughter, with tears of joy running down his face. In that instant came the understanding of marketing: experienced, not learnt.`,
         `<div class="sec">Marketing 101: The Lesson</div>`,
         `<b>Gullies are competitive markets.</b>`,
         `Consider the gully. It is resource rich: water, shade, soil, everything a living thing could want. So everything living wants it. The result is dense, crowded and fiercely competitive. Every plant is fighting every other plant for the same sliver of light. Nothing is easy to push through, and nothing is easy to find a place in. If you are a seedling in a gully, you are a small business in a saturated market, offering the same product as ten thousand neighbours, with a lot of overheads and not much sky.`,
@@ -605,10 +605,10 @@ window.GUIDE = {
         `The real reason is personal. Hunt loves talking. He always has. Now he has <a href="#" data-open="outofthewoods">FND</a> and a stutter, and talking costs him more than it used to. Every sentence is work, and a long conversation can wear him out. So the day has to run itself. The schedule does the talking, so he doesn't have to explain it a hundred times. That is why he's so bent on it running on time, like the Tokyo train system.`,
         `And there is a second reason, which is simpler. <b>Time is the only resource that can't be bought.</b> Money comes back, and so do tools and plans. An hour spent is gone for good, and life is going to kill you anyway. So the clock gets kept. That's why there are strikes on the <a href="#" data-open="door">Door</a>. Each strike is one Mind Garden finished before 18:00, a day spent once and counted for good.`,
         `<div class="sec">Who to Ask</div>`,
-        `Come to Mind Garden and ask Matt.`,
-        `Matt is the best person in the known universe to explain it, and the Guide would like the reasons on the record. He owns the Door. He holds one of the only three keys that open it, and it is his alone. He is the person on whom the whole idea of a schedule depends, because a door that opens and shuts on time needs a person who opens it and shuts it on time. The Guide has found that people explain best the things that they are personally responsible for, and he is more personally responsible for this than anyone.`,
-        `He is also a gardener, and a gardener understands better than most that the day does not wait. A garden does not care what time you meant to arrive. You can find him and sit down with him, and when you have got to know him a little, ask. The answer will be better than anything the Guide could write, and it will come with a piece of <a href="#" data-open="matt">slice</a> if you ask in the right order.`,
-        `<i>Ask Matt. <b>Check.</b></i>`,
+        `Come to Mind Garden and ask Leatherman.`,
+        `Leatherman is the best person in the known universe to explain it, and the Guide would like the reasons on the record. He owns the Door. He holds one of the only three keys that open it, and it is his alone. He is the person on whom the whole idea of a schedule depends, because a door that opens and shuts on time needs a person who opens it and shuts it on time. The Guide has found that people explain best the things that they are personally responsible for, and he is more personally responsible for this than anyone.`,
+        `He is also a gardener, and a gardener understands better than most that the day does not wait. A garden does not care what time you meant to arrive. You can find him and sit down with him, and when you have got to know him a little, ask. The answer will be better than anything the Guide could write, and it will come with a piece of <a href="#" data-open="leatherman">slice</a> if you ask in the right order.`,
+        `<i>Ask Leatherman. <b>Check.</b></i>`,
         `<div class="sec">Who Not to Ask</div>`,
         `<b>Do not ask Hunt.</b> Not at the Door, not on the trail, and not once. It isn't that he's unwilling. He's busy keeping to the schedule, and he is the person the schedule is being kept on. He is in the middle of the very thing you'd be asking him to explain.`,
         `If you do ask, he'll be delighted to talk about it, which is the problem. You'll both lose track of the time, and the schedule will have been broken by a conversation about the importance of the schedule. The Guide has seen it happen. It wasn't on time.`,
@@ -640,7 +640,7 @@ window.GUIDE = {
         `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`,
         `There's a story behind the line. Hunt's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Hunt get it. But now you all know. Welcome, brothers.`
       ],
-      see:["door","matt","late"] },
+      see:["door","leatherman","late"] },
     { id:"shedding", edited:"2026-12-11", cat:"Things", title:"The Hidden Costs of Shedding Your Skin",
       quote:["Nobody claps for the blind week."],
       text:[
@@ -675,7 +675,7 @@ window.GUIDE = {
         `Just don't expect applause for the blind week. The applause comes later, mostly from people you haven't met yet, and the good ones from the old days will show up quietly and stay. Keep those.`,
         `<i>Hide. Rub. Shed. Pay the bill. <b>Check.</b></i>`
       ],
-      see:["kevin","hunt","door","matt"] },
+      see:["kevin","hunt","door","leatherman"] },
     { id:"tusko", edited:"2026-12-18", cat:"Things", title:"Tusko the elephant",
       quote:["He was the biggest subject in the study and the only one who did not get a say."],
       text:[
@@ -801,29 +801,29 @@ window.GUIDE = {
         `Channel and video details are from the <a href="https://www.youtube.com/@maxinomics" target="_blank" rel="noopener">Maxinomics channel page</a> and the <a href="https://www.youtube.com/watch?v=Vi2NovsCHpk" target="_blank" rel="noopener">video's own page</a>. Subscriber, view and upload figures come from <a href="https://vidiq.com/youtube-stats/channel/@maxinomics/" target="_blank" rel="noopener">vidIQ</a>, and the channel tagline from its <a href="https://tv.apple.com/us/show/maxinomics/umc.cmc.5m0wyk0uu7i3h21whexwrsok1" target="_blank" rel="noopener">Apple TV listing</a>.`
       ],
       see:["musictaste","rubenqubit","listeningroom","lifesabeach","schedule"] },
-    { id:"matt", edited:"2026-12-05", cat:"Things", title:"Can I Follow Matt? I Hear He's Quite the Gardener",
-      quote:["Ask Matt. He will tell you. Sit down first."],
+    { id:"leatherman", edited:"2026-12-05", cat:"Things", title:"Can I Follow Leatherman? I Hear He's Quite the Gardener",
+      quote:["Ask Leatherman. He will tell you. Sit down first."],
       note:`Perfect is the enemy of done.`,
       text:[
-        `The short answer is yes, and the Guide would encourage it. The long answer is that following Matt is a different thing from following <a href="#" data-open="hunt">Hunt</a>, and the person who has tried both will tell you that they feel nothing alike. Hunt leads by the steepest and most indirect route available. Matt arrives where he is going, and you find that you have come along without noticing the walk.`,
+        `The short answer is yes, and the Guide would encourage it. The long answer is that following Leatherman is a different thing from following <a href="#" data-open="hunt">Hunt</a>, and the person who has tried both will tell you that they feel nothing alike. Hunt leads by the steepest and most indirect route available. Leatherman arrives where he is going, and you find that you have come along without noticing the walk.`,
         `<div class="sec">The Gardener</div>`,
-        `What you have heard is true. Matt is quite the gardener, and the Guide means this in the full sense of the word. He tends the place. He knows which things want leaving alone and which rock not to take home (the Guide has a whole entry on this, <a href="#" data-open="rock">Can I Take This Rock Home?</a>), and he has never mistaken the one for the other. You will notice that he does not appear to be doing very much. This is what the best gardening looks like from the outside.`,
+        `What you have heard is true. Leatherman is quite the gardener, and the Guide means this in the full sense of the word. He tends the place. He knows which things want leaving alone and which rock not to take home (the Guide has a whole entry on this, <a href="#" data-open="rock">Can I Take This Rock Home?</a>), and he has never mistaken the one for the other. You will notice that he does not appear to be doing very much. This is what the best gardening looks like from the outside.`,
         `<div class="sec">The Door</div>`,
-        `What you have heard about the Door is also true. Matt owns it. There are only three keys in the world that open the <a href="#" data-open="door">Door</a>, and one of them belongs to Matt, and to Matt alone. Not shared, not lent out, not left under a rock. The Guide does not say who holds the other two, and has never been tempted to.`,
-        `There is a quiet point here that is easy to miss. A door that opens at six and closes at six depends on somebody who can open it and close it. In a place that says it runs on trust, somebody had to be trusted with the key, and Matt is the one who was.`,
-        `And Matt did more than hold the key. He hung the Door himself. It came with him to the second Mind Garden, the one where they actually found the place. He had kept that old door for years without ever knowing what to do with it, and it sat waiting for something. Then he trusted Hunt enough to carry the real, physical door out there and hang it that very day, in the spot the two of them had picked together. The Guide thinks that's what trust looks like. It is a door, and it came out of someone's life and into the bush because a friend said yes.`,
+        `What you have heard about the Door is also true. Leatherman owns it. There are only three keys in the world that open the <a href="#" data-open="door">Door</a>, and one of them belongs to Leatherman, and to Leatherman alone. Not shared, not lent out, not left under a rock. The Guide does not say who holds the other two, and has never been tempted to.`,
+        `There is a quiet point here that is easy to miss. A door that opens at six and closes at six depends on somebody who can open it and close it. In a place that says it runs on trust, somebody had to be trusted with the key, and Leatherman is the one who was.`,
+        `And Leatherman did more than hold the key. He hung the Door himself. It came with him to the second Mind Garden, the one where they actually found the place. He had kept that old door for years without ever knowing what to do with it, and it sat waiting for something. Then he trusted Hunt enough to carry the real, physical door out there and hang it that very day, in the spot the two of them had picked together. The Guide thinks that's what trust looks like. It is a door, and it came out of someone's life and into the bush because a friend said yes.`,
         `One more thing, and the Guide will be brief, because it's a secret. Hunt knew what the Door was for all along. He knew its intended purpose from the start, long before the old door was lifted off its hinges and carried into the bush. The Guide knows too, and neither of them is going to tell you. A good story doesn't give away its ending to people who haven't seen it yet. Hunt has form for this kind of knowing. He knew James needed a get-well-soon card before there was any way to know it, and that story is told in <a href="#" data-open="synchronicities">Synchronicities: Carl Jung and the Universe's Habit of Winking</a>. Go through the Door and find out.`,
         `<div class="sec">The Slice</div>`,
-        `Now to the important part. Matt's wife, Sarah, makes the official Mind Garden slice.`,
+        `Now to the important part. Leatherman's wife, Sarah, makes the official Mind Garden slice.`,
         `The Guide has examined the slice, in the way the Guide examines most things, which is to say with respect and at some length. It is the best slice in existence for mind gardening. This is not an exaggeration and it is not marketing. The Guide has no particular standing to rank slices, and it ranks this one first anyway, because nothing it has been offered since has changed its mind.`,
-        `Here is the thing, and it is the whole point of this entry. The slice is not for sale, it is not left out on a table, and it is not handed over to people who walk up and ask for it. If you want some, at Mind Garden, you will have to go and find Matt. You will have to sit down. You will have to get to know him, which is not hard, since he is easy to talk to and has a few stories the Guide is not allowed to tell. And then, once the two of you have been talking long enough that it feels natural, you may ask him for a piece.`,
+        `Here is the thing, and it is the whole point of this entry. The slice is not for sale, it is not left out on a table, and it is not handed over to people who walk up and ask for it. If you want some, at Mind Garden, you will have to go and find Leatherman. You will have to sit down. You will have to get to know him, which is not hard, since he is easy to talk to and has a few stories the Guide is not allowed to tell. And then, once the two of you have been talking long enough that it feels natural, you may ask him for a piece.`,
         `He may say yes. The Guide cannot promise it. What the Guide can promise is that it will taste better because you waited for it, which is the oldest trick in the book and still the only one that works.`,
         `A word on seconds. Eating more than your fair share of the Mind Garden slice has an intended effect. The Guide will not say what it is, here or anywhere else. That one is for asking about at the garden, in person, and the garden alone. It is also one to ask <b>before</b> you go back for more, never after. Nobody at Mind Garden should find anything out by surprise.`,
         `<div class="sec">The Recipe</div>`,
         `Nobody knows it. This includes <a href="#" data-open="neil">Neil</a> and it includes Hunt, who has been trying for some time. The recipe belongs to Sarah, and the Guide has respectfully decided to keep it that way. If you ever find yourself in possession of it, you have either been trusted with something very serious or you have made a mistake, and in either case you should go and talk to Sarah.`,
         `<div class="sec">What to Do</div>`,
-        `<ul><li>Yes, you can follow Matt.</li><li>If you want to know the story of <a href="#" data-open="trench">Jonah's Pool</a> or <a href="#" data-open="trench">WWA</a>, ask him. The Guide has been told that it is not the Guide's to tell.</li><li>If you want the slice, sit down, talk, and wait. In that order.</li><li>If you find him on the trail, ask if he has found his clippers.</li></ul>`,
-        `<div class="short">The key is Matt's. The slice is Sarah's. The recipe is nobody's.</div>`
+        `<ul><li>Yes, you can follow Leatherman.</li><li>If you want to know the story of <a href="#" data-open="trench">Jonah's Pool</a> or <a href="#" data-open="trench">WWA</a>, ask him. The Guide has been told that it is not the Guide's to tell.</li><li>If you want the slice, sit down, talk, and wait. In that order.</li><li>If you find him on the trail, ask if he has found his clippers.</li></ul>`,
+        `<div class="short">The key is Leatherman's. The slice is Sarah's. The recipe is nobody's.</div>`
       ],
       see:["door","schwechten","trench","hunt","rock","synchronicities"] },
     { id:"dyslexia", edited:"2026-11-25", cat:"Things", title:"Hlp, I'm Dslxc nd Cn't Rd. Cn I Stll Entr Wthot a Bk?",
@@ -1762,7 +1762,7 @@ window.GUIDE = {
         `<div class="sec">The Guide's Position</div>`,
         `The Guide would like to be clear: the scientific community does not accept this. Egyptologists and chemists have looked at it, and have remained with tombs. The Guide is not telling you that pyramids made fertiliser. The Guide is telling you that a man on the internet has put in several years of work arguing they did, and that the sheer commitment is the point.`,
         `<div class="sec">Why This Is in the Guide</div>`,
-        `Because it is a good example of what happens when a person stands in front of the largest thing they have ever seen and decides that the usual answer is not enough. You may disagree with him. You may think he is wrong. You may find yourself, by the end of a long afternoon in the Trench, with a theory of your own about something. The Guide recommends saying it out loud. Matt will humour it.`,
+        `Because it is a good example of what happens when a person stands in front of the largest thing they have ever seen and decides that the usual answer is not enough. You may disagree with him. You may think he is wrong. You may find yourself, by the end of a long afternoon in the Trench, with a theory of your own about something. The Guide recommends saying it out loud. Leatherman will humour it.`,
         `<div class="sec">Answer to the Question</div>`,
         `What the fuck is the pyramids? Nobody here knows. Possibly tombs. Possibly, if you go with the man on the internet, a very large garden centre.`
       ],
@@ -3135,12 +3135,12 @@ window.GUIDE = {
         `<div class="sec">The Card, Part Four: The Night Before</div>`,
         `Right. Here it is, and the Guide asks that you read this bit slowly.`,
         `The night before the card arrived, <b>James was knocked off his motorbike</b>. He got up, and, being James, he <b>turned up to work the next day</b> anyway. And when he sat down at his desk, there it was, finally, after three and a half weeks of wandering the one town between Nicholson and Lakes Entrance: <b>a get well soon card, sitting right there, on his desk</b>.`,
-        `James found it very funny. <a href="#" data-open="matt">Matt</a>, who was there, found it very funny. Hunt, who had been in the post office on the day, following a hunch he could not explain, and who had been quietly certain the whole time that it would turn up when it was needed, did not find it surprising at all.`,
+        `James found it very funny. <a href="#" data-open="leatherman">Leatherman</a>, who was there, found it very funny. Hunt, who had been in the post office on the day, following a hunch he could not explain, and who had been quietly certain the whole time that it would turn up when it was needed, did not find it surprising at all.`,
         `The Guide does not offer an explanation. It offers the facts: a card sent on a feeling, a delay with no known cause, and a delivery on the one day it mattered. Make up your own mind. Jung would have understood.`,
         `The Guide wishes James a very speedy recovery.`,
         `<div class="short">This one's for you, James, and free dog. Love, Hunt.</div>`
       ],
-      see:["microwave","closingsong","kernel","sandtalks","fortytwo","outofthewoods","matt"] },
+      see:["microwave","closingsong","kernel","sandtalks","fortytwo","outofthewoods","leatherman"] },
     { id:"infinityhotel", edited:"2026-12-11", cat:"Things", title:"Please Stop Getting Hunt to Explain Infinity. He Has a Speech Injury and Might Actually Choke and Die",
       quote:["Sorry, we're full. Actually, hang on."],
       text:[
@@ -3326,7 +3326,7 @@ window.GUIDE = {
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`,
         `<div class="short">Thank you. You know who you are.</div>`
       ],
-      see:["kevin","substances","kholes","hunt","outofthewoods","matt"] },
+      see:["kevin","substances","kholes","hunt","outofthewoods","leatherman"] },
     { id:"lostproperty", edited:"2026-11-15", cat:"Things", title:"Lost Property",
       text:[
         `<ul><li><b>Guitar pick</b></li><li><b>Sunglasses</b></li><li><b>Clippers</b></li><li><b>Time</b></li></ul>`,
@@ -3399,13 +3399,13 @@ window.GUIDE = {
           <li><b>A small hammock.</b> For resting, or dancing, at Mind Garden.</li>
           <li><b>Good hiking shoes, not boots.</b> A personal choice, and Hunt will defend it. The Guide notes only that a shoe that is comfortable at kilometre one is still comfortable at kilometre ten.</li>
           <li><b>Some lollies.</b> For morale. A small sugar hit at the right moment on a climb is worth more than a motivational speech.</li>
-          <li><b>His trail slice.</b> Packed with good intentions. In practice, he usually tries to grab the Mind Garden slice from <a href="#" data-open="matt">Matt</a> instead, which is the better slice, and which he has to ask for like everybody else.</li>
+          <li><b>His trail slice.</b> Packed with good intentions. In practice, he usually tries to grab the Mind Garden slice from <a href="#" data-open="leatherman">Leatherman</a> instead, which is the better slice, and which he has to ask for like everybody else.</li>
           <li><b>Donkey piss.</b> See <a href="#" data-open="donkeypiss">donkey piss</a>.</li>
           <li><b>Sambar slice.</b> Hunt makes it himself. He is not sure on the ingredients yet, so the Guide will not guess.</li>
           <li><b>Venison jerky.</b> Salty, chewy and made to last in a bag all day.</li>
         </ul>`
       ],
-      see:["hunt","leave","savealife","kevin","matt","donkeypiss"] },
+      see:["hunt","leave","savealife","kevin","leatherman","donkeypiss"] },
     { id:"hiredmower", edited:"2026-11-18", cat:"Things", title:"So I've Hired Hunt's Mower. What Next?",
       text:[
         `Don't panic. And, before anything else, <b>well done</b>.`,
@@ -3428,7 +3428,7 @@ window.GUIDE = {
         `When you have worked it out, <b>email Hunt</b>. Put your binary answer in the subject line, and put your Z33 booking reference in the message, because the reference is how he will know it was really you. He will deliver your reward <b>by hand</b>, for being so awesome.`,
         `<div class="short">The mower, the printer and the puzzle all have the same answer. You get out of them exactly as much as you put in.</div>`
       ],
-      see:["hunt","matt","rock"] },
+      see:["hunt","leatherman","rock"] },
     { id:"tankpump", edited:"2026-11-15", cat:"Things", title:"How to Buy a 10,000 Litre Tank and a Single Phase Pump",
       quote:["Water is heavy, and everything about it is expensive to move."],
       text:[
@@ -3529,7 +3529,7 @@ window.GUIDE = {
         `<i>But never tell Timmy that if you see him at Mind Garden.</i>`,
         `<div style="margin:14px 0;padding:10px 16px;border-left:3px solid var(--ink);background:#f7f4ee;font:italic 16px/1.7 Georgia,serif">“I love you Timmy and always will.”<div style="font:12px/1.5 Georgia,serif;opacity:.7;margin-top:4px;font-style:normal">Hunt</div></div>`
       ],
-      see:["reptilekingdom","matt","panopticon","mirror"] },
+      see:["reptilekingdom","leatherman","panopticon","mirror"] },
     { id:"garyloiters", edited:"2026-11-17", cat:"Things", title:"Why Is Gary Always Loitering Around Tim's Reptile Kingdom?",
       text:[
         `Don't panic. The Guide gets asked this more than almost anything else, and would like to begin with an admission: it has been looking into it for some time, and it has got nowhere.`,
@@ -5719,7 +5719,7 @@ window.GUIDE = {
         `The Guide has been asked to make this part heavy, so it will.`,
         `Some of the symptoms are vicious. They are not an inconvenience or a bad mood. They arrive without asking and take the day, and on the worst ones there is nothing to do but ride them out. The Guide will not list them, because they are his to list, but it will say that "vicious" is the right word and the Guide has not chosen it lightly.`,
         `That is why, sometimes, Hunt wants to come to your events and cannot. He wants to be there. He has built the thing, he loves the people in it, and he would be at every one of them if he could. When he is not, it is for a good reason, and it is not a lack of care. It is the opposite. Please do not take it personally, and please do not ask him to explain.`,
-        `And the Door will not be left shut. Hunt plans to always make it, but if he cannot, there are <b>three keys</b> into Mind Garden and three custodians to hold them. Hunt holds one and <a href="#" data-open="matt">Matt</a> holds one. The third goes to whoever can <a href="mower.html">book Hunt's mower</a>, even once, and in doing so finds out <a href="#" data-open="secret">the secret to life</a>, even once. So, for the next ten years, the Door will be open on the dates, with or without him.`,
+        `And the Door will not be left shut. Hunt plans to always make it, but if he cannot, there are <b>three keys</b> into Mind Garden and three custodians to hold them. Hunt holds one and <a href="#" data-open="leatherman">Leatherman</a> holds one. The third goes to whoever can <a href="mower.html">book Hunt's mower</a>, even once, and in doing so finds out <a href="#" data-open="secret">the secret to life</a>, even once. So, for the next ten years, the Door will be open on the dates, with or without him.`,
         `It has also cost him moments he can never have back. He missed a lot of family moments early on: the birthdays, the dinners, the ordinary evenings that nobody thinks of as precious until they have gone. There is no good way to write that sentence, and the Guide will not try to make it better than it is.`,
         `And there were the early mornings. Many, many hours of them, before the light, alone, letting the tears do the healing. Nobody was watching and nobody clapped. That is the part of the story that does not appear in the diary, and it is perhaps the part the diary was for.`,
         `If you want to understand why the Guide says the day has to end, and why that is a kindness and not a cruelty, go and read <a href="#" data-open="closingsong">why there is a closing song</a>. It is about all good things coming to an end, and that none of them are lost for having ended. A man who has sat in the dark until morning understands that better than most.`,
