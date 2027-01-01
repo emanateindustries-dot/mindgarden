@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mortadella Standards Authority</title>
+<style>
+:root{--navy:#14274a;--navy2:#0d1b36;--gold:#9a7b2f;--gold2:#c9a94f;--paper:#fbfaf6;--ink:#1d1d1f;--mute:#5d6470;--line:#cfd3da;--soft:#eef1f6;--red:#8b1c1c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+a{color:#0b4a9e}
+.strip{background:var(--navy2);color:#e6ebf5;font-size:12.5px;padding:6px 14px;text-align:center;letter-spacing:.01em}
+.strip b{color:var(--gold2)}
+header{background:var(--navy);color:#fff;border-bottom:5px solid var(--gold)}
+.hd{max-width:1000px;margin:0 auto;padding:20px 16px;display:flex;gap:18px;align-items:center}
+.hd svg{flex:none;width:92px;height:92px}
+.hd .org{font:700 12px Arial;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.hd h1{font:400 30px/1.12 Georgia,"Times New Roman",serif;margin:4px 0 2px}
+.hd .tag{font:italic 15px Georgia,serif;opacity:.85}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav div{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2px 2px;padding:0 10px}
+nav a{display:block;padding:14px 12px;font:700 13px Arial;color:var(--navy);text-decoration:none;letter-spacing:.02em}
+nav a:hover{background:var(--soft);box-shadow:inset 0 -3px var(--gold)}
+main{max-width:1000px;margin:0 auto;padding:0 16px 40px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:22px;margin:26px 0 8px}
+.hero h2{font:400 28px/1.2 Georgia,serif;color:var(--navy);margin:0 0 10px;border:0;padding:0}
+.hero p{margin:0 0 12px;color:#2c3340}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font:700 15px Arial;padding:12px 20px;border:0;border-radius:3px;cursor:pointer}
+.btn:hover{background:var(--navy2)}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--navy);padding:10px 18px}
+.facts{background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--gold);padding:14px 16px}
+.facts h3{margin:0 0 8px;font:700 12px Arial;letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
+.facts dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:14.5px}
+.facts dt{color:var(--mute)}
+.facts dd{margin:0;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums}
+h2{font:400 25px/1.2 Georgia,serif;color:var(--navy);margin:40px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--navy)}
+h2 small{font:700 12px Arial;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:3px}
+h3.c{font:700 15px Arial;color:var(--navy);margin:22px 0 4px}
+.lead{color:var(--mute);margin:8px 0 14px}
+.form{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:16px}
+.form .g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form label{display:block;font:700 13px Arial;color:var(--navy);margin:0 0 4px}
+.form .hint{font-weight:400;color:var(--mute);font-size:12px}
+.form input,.form select{width:100%;font:16px Arial;padding:10px 11px;border:1px solid #8a93a3;border-radius:3px;background:#fff;color:var(--ink)}
+.form input:focus,.form select:focus{outline:3px solid #9ab8ea;border-color:var(--navy)}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;align-items:center;font-size:13px;color:var(--mute)}
+.pre button{font:13px Arial;background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:5px 11px;cursor:pointer;color:var(--navy)}
+.pre button:hover{background:#e0e6f1}
+.full{grid-column:1/-1}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft);color:var(--navy);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+ol.cl{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.cl>li{counter-increment:s;margin:14px 0}
+ol.cl>li>b:first-child::before{content:counter(s) ".  ";color:var(--gold)}
+ol.cl ol{list-style:none;counter-reset:ss;padding:0 0 0 0;margin:6px 0 0}
+ol.cl ol li{counter-increment:ss;margin:5px 0;padding-left:38px;position:relative;color:#2a303b}
+ol.cl ol li::before{content:counter(s) "." counter(ss);position:absolute;left:0;color:var(--mute);font-variant-numeric:tabular-nums}
+.notice{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);padding:11px 14px;margin:10px 0;font-size:14.5px}
+.notice b{color:var(--navy)}
+.notice .ref{display:block;font:700 11.5px Arial;letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+details{background:#fff;border:1px solid var(--line);margin:8px 0;padding:0}
+summary{cursor:pointer;padding:12px 14px;font-weight:700;color:var(--navy);list-style:none}
+summary::after{content:"+";float:right;color:var(--gold);font-size:20px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:0;padding:0 14px 14px;color:#2a303b}
+#vres{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-left:5px solid var(--navy);background:#fff;display:none}
+footer{background:var(--navy2);color:#c9d2e3;margin-top:30px;border-top:5px solid var(--gold)}
+footer div{max-width:1000px;margin:0 auto;padding:22px 16px;font-size:13.5px}
+footer b{color:#fff}
+footer a{color:#9ec0ff}
+.sat{margin-top:10px;padding-top:10px;border-top:1px solid #2b3c63;color:#e8eefb}
+/* certificate */
+#certwrap{display:none;margin-top:22px}
+.cert{position:relative;background:#fffef9;border:3px double var(--navy);outline:1px solid var(--gold);outline-offset:-10px;padding:34px 30px 26px;overflow:hidden;max-width:820px;margin:0 auto}
+.cert::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='24'%3E%3Cpath d='M0 12 Q15 0 30 12 T60 12' fill='none' stroke='%2314274a' stroke-opacity='.07'/%3E%3Cpath d='M0 12 Q15 24 30 12 T60 12' fill='none' stroke='%239a7b2f' stroke-opacity='.10'/%3E%3C/svg%3E");pointer-events:none}
+.cert>*{position:relative}
+.cert .wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg);font:900 78px Arial;color:rgba(139,28,28,.11);letter-spacing:.08em;white-space:nowrap;pointer-events:none;border:8px solid rgba(139,28,28,.11);padding:4px 24px}
+.cert .top{text-align:center}
+.cert .top svg{width:74px;height:74px}
+.cert .org{font:700 11px Arial;letter-spacing:.26em;color:var(--gold);text-transform:uppercase;margin-top:4px}
+.cert h4{font:400 26px/1.2 Georgia,serif;color:var(--navy);margin:4px 0 2px;letter-spacing:.02em}
+.cert .sub{font:italic 14px Georgia,serif;color:var(--mute)}
+.cert .big{text-align:center;margin:18px 0 6px;font:400 15px Georgia,serif;color:#333}
+.cert .mach{text-align:center;font:700 26px Georgia,serif;color:var(--ink);border-bottom:1px solid var(--navy);display:inline-block;padding:0 14px 2px;margin-bottom:2px}
+.cert .rating{text-align:center;margin:14px 0 12px}
+.cert .rating .v{font:700 44px/1.05 Georgia,serif;color:var(--navy);font-variant-numeric:tabular-nums}
+.cert .rating .c{display:inline-block;margin-top:6px;background:var(--navy);color:#fff;font:700 13px Arial;letter-spacing:.12em;padding:5px 12px;text-transform:uppercase}
+.cert dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px;margin:14px auto 6px;max-width:560px}
+.cert dt{color:var(--mute)}
+.cert dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.cert .sig{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-top:22px;font-size:12.5px;color:var(--mute)}
+.cert .sig svg.sg{width:170px;height:44px;display:block}
+.cert .sig .l{border-top:1px solid #444;padding-top:3px;min-width:180px}
+.cert .fine{margin-top:16px;padding-top:9px;border-top:1px solid var(--line);font:700 11px Arial;letter-spacing:.06em;color:var(--red);text-align:center;text-transform:uppercase}
+.cacts{display:flex;gap:10px;justify-content:center;margin:14px 0 0}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.hd h1{font-size:23px}.hd svg{width:68px;height:68px}.form .g{grid-template-columns:1fr}.cert .wm{font-size:44px}.cert .rating .v{font-size:34px}nav a{padding:12px 9px;font-size:12.5px}.cert{padding:28px 16px 20px}}
+@media print{body{background:#fff}.strip,header,nav,main>*:not(#apply),footer,.form,.cacts,#apply>h2,#apply>.lead,.pre{display:none!important}#apply{display:block!important}main{padding:0}#certwrap{display:block!important;margin:0}.cert{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<div class="strip">An official website of an authority that does not exist. <b>Here is how you know:</b> it has a crest.</div>
+
+<header>
+ <div class="hd">
+  <svg viewBox="0 0 200 200" aria-label="Seal of the Mortadella Standards Authority" role="img">
+   <defs><path id="sc" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+   <circle cx="100" cy="100" r="97" fill="#0d1b36" stroke="#c9a94f" stroke-width="3"/>
+   <circle cx="100" cy="100" r="68" fill="#14274a" stroke="#c9a94f" stroke-width="1.5"/>
+   <text font-family="Arial" font-weight="700" font-size="12.5" fill="#e9d9a6" letter-spacing="1.2"><textPath href="#sc" textLength="500" lengthAdjust="spacing">MORTADELLA STANDARDS AUTHORITY ✦ NIHIL SIGNIFICAT ✦</textPath></text>
+   <circle cx="100" cy="100" r="44" fill="#f2b7b0" stroke="#d98c84" stroke-width="3"/>
+   <g fill="#fff6ee"><rect x="80" y="78" width="6" height="6" rx="1"/><rect x="108" y="84" width="6" height="6" rx="1"/><rect x="92" y="112" width="6" height="6" rx="1"/><rect x="116" y="108" width="6" height="6" rx="1"/><rect x="74" y="104" width="6" height="6" rx="1"/><rect x="98" y="66" width="6" height="6" rx="1"/><rect x="104" y="126" width="6" height="6" rx="1"/></g>
+   <g fill="#7ba05b"><circle cx="90" cy="94" r="3.2"/><circle cx="116" cy="98" r="3.2"/><circle cx="84" cy="120" r="3.2"/><circle cx="106" cy="104" r="3.2"/><circle cx="124" cy="120" r="3.2"/><circle cx="100" cy="86" r="3.2"/></g>
+  </svg>
+  <div>
+   <div class="org">Established on the understanding that it would be</div>
+   <h1>Mortadella Standards Authority</h1>
+   <div class="tag">Rating the world's machines in the unit of the Mortadella (M)</div>
+  </div>
+ </div>
+</header>
+
+<nav><div>
+ <a href="#home">Home</a><a href="#apply">Certification</a><a href="#standard">The Standard</a><a href="#verify">Verify</a><a href="#fees">Fees</a><a href="#notices">Notices</a><a href="#faq">Enquiries</a>
+</div></nav>
+
+<main id="home">
+
+ <section class="hero">
+  <div>
+   <h2>Certification of machines in the unit of the Mortadella</h2>
+   <p>The Authority assesses the energy a machine uses, expresses it in <b>Mortadellas (M)</b>, and issues a certificate stating so. The certificate is printed on one side of a page and cannot be used for anything.</p>
+   <p>Applications are processed while you wait. You will be waiting.</p>
+   <p><a class="btn" href="#apply">Apply for a certificate</a> &nbsp; <a class="btn alt" href="#standard">Read the Standard</a></p>
+  </div>
+  <aside class="facts">
+   <h3>The Mortadella at a glance</h3>
+   <dl>
+    <dt>Symbol</dt><dd>M</dd>
+    <dt>Quantity</dt><dd>Energy</dd>
+    <dt>In kilowatt-hours</dt><dd>1,025 kWh</dd>
+    <dt>In gigajoules</dt><dd>3.69 GJ</dd>
+    <dt>In horsepower-hours</dt><dd>1,374 hp&middot;h</dd>
+    <dt>Defined as</dt><dd>The cost of making one tonne of mortadella</dd>
+    <dt>Recognised by</dt><dd>The Authority</dd>
+   </dl>
+  </aside>
+ </section>
+
+ <section id="apply">
+  <h2><small>Form MSA-1</small>Apply for a Mortadella Rating Certificate</h2>
+  <p class="lead">Enter the machine's rated power and how long it runs. The Authority will tell you what it is worth in Mortadellas. Fields marked with a tick in the mind are mandatory.</p>
+  <div class="form">
+   <div class="pre"><span>Not sure? Try a sample:</span>
+    <button type="button" data-p="Kettle|2.4|kW|0.1">Kettle</button>
+    <button type="button" data-p="Ride-on mower|18|hp|4">Ride-on mower</button>
+    <button type="button" data-p="Tractor|75|hp|8">Tractor</button>
+    <button type="button" data-p="One (1) horse|5.5|hp|8">A horse</button>
+    <button type="button" data-p="Mortadella plant|172|hp|8">Mortadella plant</button>
+   </div>
+   <div class="g">
+    <div class="full"><label for="mn">Name of machine <span class="hint">(or thing that believes it is a machine)</span></label><input id="mn" value="Kettle" maxlength="60"></div>
+    <div><label for="mp">Rated power</label><input id="mp" type="number" min="0" step="any" value="2.4"></div>
+    <div><label for="mu">Unit</label><select id="mu"><option value="kW">kilowatts (kW)</option><option value="hp">horsepower (hp)</option><option value="W">watts (W)</option></select></div>
+    <div class="full"><label for="mh">Hours of operation <span class="hint">(a full shift is 8)</span></label><input id="mh" type="number" min="0" step="any" value="0.1"></div>
+   </div>
+   <p style="margin:14px 0 0"><button class="btn" id="go" type="button">Assess and issue certificate</button></p>
+  </div>
+
+  <div id="certwrap">
+   <div class="cert" id="cert">
+    <div class="wm">SPECIMEN</div>
+    <div class="top">
+     <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="97" fill="#0d1b36" stroke="#c9a94f" stroke-width="5"/><circle cx="100" cy="100" r="48" fill="#f2b7b0" stroke="#d98c84" stroke-width="4"/><g fill="#fff6ee"><rect x="78" y="76" width="7" height="7" rx="1"/><rect x="110" y="84" width="7" height="7" rx="1"/><rect x="92" y="114" width="7" height="7" rx="1"/><rect x="118" y="110" width="7" height="7" rx="1"/><rect x="72" y="104" width="7" height="7" rx="1"/><rect x="98" y="62" width="7" height="7" rx="1"/></g><g fill="#7ba05b"><circle cx="90" cy="94" r="3.6"/><circle cx="118" cy="98" r="3.6"/><circle cx="84" cy="122" r="3.6"/><circle cx="106" cy="104" r="3.6"/><circle cx="126" cy="122" r="3.6"/></g></svg>
+     <div class="org">Mortadella Standards Authority</div>
+     <h4>Certificate of Mortadella Rating</h4>
+     <div class="sub">Issued under Clause 4 of the Standard, which has no force</div>
+    </div>
+    <div class="big" style="text-align:center">This is to certify that the machine known as</div>
+    <div style="text-align:center"><div class="mach" id="c-name"></div></div>
+    <div class="big" style="margin-top:8px">has been assessed at a rating of</div>
+    <div class="rating"><div class="v" id="c-val"></div><div class="c" id="c-class"></div></div>
+    <dl>
+     <dt>Certificate No.</dt><dd id="c-no"></dd>
+     <dt>Rated power</dt><dd id="c-pow"></dd>
+     <dt>Hours assessed</dt><dd id="c-hrs"></dd>
+     <dt>Energy used</dt><dd id="c-kwh"></dd>
+     <dt>Equivalent</dt><dd id="c-eq"></dd>
+     <dt>One Mortadella consumed in</dt><dd id="c-one"></dd>
+     <dt>Date of issue</dt><dd id="c-date"></dd>
+    </dl>
+    <div class="sig">
+     <div><svg class="sg" viewBox="0 0 170 44" aria-hidden="true"><path d="M4 30 C14 6 22 8 24 24 S34 40 44 16 S54 6 60 26 S72 36 84 20 S104 14 112 30 S138 34 164 12" fill="none" stroke="#1a2a55" stroke-width="2" stroke-linecap="round"/></svg><div class="l">Chief Calibrator (acting, indefinitely)</div></div>
+     <div style="text-align:right">Valid for one (1) moment.<br>Renews each time the present does.</div>
+    </div>
+    <div class="fine">Specimen &middot; satire &middot; not a real certificate &middot; certifies nothing &middot; do not show to an inspector</div>
+   </div>
+   <div class="cacts"><button class="btn alt" type="button" onclick="window.print()">Print certificate</button></div>
+  </div>
+ </section>
+
+ <section id="standard">
+  <h2><small>MSA Standard 1:0</small>The Standard for the Mortadella</h2>
+  <p class="lead">Normative. Please read in full before applying. Please do not read in full. The Authority has never been able to tell which is better.</p>
+  <ol class="cl">
+   <li><b>Scope</b>
+    <ol><li>This Standard defines the Mortadella, a unit of energy, and sets out how a machine is rated in it.</li>
+    <li>The Mortadella is the Authority's own label for something. It was made up. So was every other unit, and nobody has ever complained.</li></ol></li>
+   <li><b>Definition</b>
+    <ol><li>One Mortadella (1 M) is the energy required to produce one tonne of mortadella.</li>
+    <li>1 M = 1,025 kWh = 3.69 GJ = 1,374 horsepower-hours.</li>
+    <li>For convenience, 1,374 horsepower-hours is thirty-one real horses, at five and a half horsepower each, working a full eight-hour shift.</li></ol></li>
+   <li><b>Normative references</b>
+    <ol><li>Energy use in twenty Portuguese sausage factories. <a href="https://econpapers.repec.org/RePEc:eee:rensus:v:57:y:2016:i:c:p:393-411" target="_blank" rel="noopener">Renewable and Sustainable Energy Reviews</a>. Supplies 660 kWh of electricity per tonne of raw material, at about 82 per cent of all energy used.</li>
+    <li>Electricity consumption in the pork production chain, Western Region of Paran&aacute; State, Brazil. <a href="https://econpapers.repec.org/RePEc:ibn:jasjnl:v:11:y:2024:i:3:p:474" target="_blank" rel="noopener">Journal paper</a>. Supplies 0.22 kWh of electricity per kilogram of pig for slaughter.</li>
+    <li>One mechanical horsepower is 745.7 watts. This is the only number in the Standard that was not the Authority's idea.</li></ol></li>
+   <li><b>Method of rating</b>
+    <ol><li>Rating (in M) = rated power (kW) &times; hours of operation &divide; 1,025.</li>
+    <li>Horsepower is converted at 0.7457 kW per hp. Watts are converted by dividing by one thousand, which the Authority considers generous.</li>
+    <li>Ratings below one Mortadella are expressed in milli-Mortadellas (mM) or micro-Mortadellas (&micro;M), so that nobody has to say a decimal aloud.</li></ol></li>
+   <li><b>Classes</b>
+    <ol><li>Machines are placed in a class by their rating over a single eight-hour shift.</li></ol>
+    <table style="margin-top:8px"><tr><th>Class</th><th>Rating per shift</th><th>Description</th></tr>
+     <tr><td>AAA</td><td class="n">1 M or more</td><td>Heavy plant. Certified to make, or to be, a tonne.</td></tr>
+     <tr><td>AA</td><td class="n">0.1 M and above</td><td>Industrial.</td></tr>
+     <tr><td>A</td><td class="n">10 mM and above</td><td>Commercial. Includes one horse.</td></tr>
+     <tr><td>B</td><td class="n">1 mM and above</td><td>Domestic.</td></tr>
+     <tr><td>C</td><td class="n">0.1 mM and above</td><td>Decorative.</td></tr>
+     <tr><td>D</td><td class="n">Below 0.1 mM</td><td>Ornamental. Certified to exist.</td></tr></table></li>
+   <li><b>Limitations</b>
+    <ol><li>The figures are electricity only. The slaughter figure is per kilogram of pig, not per kilogram of product.</li>
+    <li>A tonne of raw meat is treated as a tonne of mortadella. This is generous to the mortadella, because cooking takes some water out.</li>
+    <li>Nothing in this Standard means anything.</li>
+    <li>Should any clause be found to mean something, see 6.3.</li></ol></li>
+   <li><b>Uncertainty</b>
+    <ol><li>All ratings carry an uncertainty of plus or minus one hundred per cent. The Authority regards this as its finest achievement.</li></ol></li>
+  </ol>
+ </section>
+
+ <section id="verify">
+  <h2><small>Public register</small>Verify a certificate</h2>
+  <p class="lead">Enter a certificate number to confirm that it exists.</p>
+  <div class="form"><div class="g"><div class="full"><label for="vn">Certificate number</label><input id="vn" placeholder="MSA-XXXX-XXXX" maxlength="40"></div></div>
+   <p style="margin:14px 0 0"><button class="btn" id="vgo" type="button">Verify</button></p></div>
+  <div id="vres" role="status"></div>
+ </section>
+
+ <section id="fees">
+  <h2><small>Schedule 1</small>Fees and forms</h2>
+  <table>
+   <tr><th>Item</th><th>Form</th><th>Fee</th></tr>
+   <tr><td>Application for a rating certificate</td><td>MSA-1</td><td>One shell</td></tr>
+   <tr><td>Re-assessment, for machines that feel they were rated harshly</td><td>MSA-2</td><td>Two shells</td></tr>
+   <tr><td>Appeal against a class</td><td>MSA-3</td><td>The Authority will need to see the form for a form</td></tr>
+   <tr><td>Replacement of a lost certificate</td><td>MSA-4</td><td>Not applicable. It was never lost. It is where it was.</td></tr>
+  </table>
+  <p style="font-size:14px;color:var(--mute)">Fees are paid in <b>Neil's Bigcoin</b> only. Cards, cash and phone payments are no use out here. Shells are valued by Neil, and Neil's word is final. A donated shell is gone for good.</p>
+ </section>
+
+ <section id="notices">
+  <h2><small>Gazette</small>Notices</h2>
+  <div class="notice"><span class="ref">NOTICE MSA-001</span><b>Horses are no longer accepted as calibration witnesses.</b> The horse has been informed, and has nodded.</div>
+  <div class="notice"><span class="ref">NOTICE MSA-002</span><b>The Authority has been asked to say nothing on the matter of the mortadella.</b> This notice is that nothing.</div>
+  <div class="notice"><span class="ref">NOTICE MSA-003</span><b>Sock puppets are not a recognised accrediting body.</b> The Authority has no knowledge of any lever.</div>
+  <div class="notice"><span class="ref">NOTICE MSA-004</span><b>Certificates are valid for one moment.</b> They are renewed automatically each time the present is regenerated. Applicants need take no action, and could not if they tried.</div>
+ </section>
+
+ <section id="faq">
+  <h2><small>Enquiries</small>Frequently asked questions</h2>
+  <details><summary>Is the Authority real?</summary><p>No. The Authority is a work of satire from <a href="index.html">A Mindgardener's Way</a>. It has no legal status, employs nobody, and certifies nothing. Certificates issued here are decorative and must not be shown to an inspector, regulator, insurer, employer or anyone who might believe them.</p></details>
+  <details><summary>Does the Authority certify mortadella?</summary><p>No. Mortadella is the unit, not the product. Certifying the product is the work of another authority, which has asked us not to say which.</p></details>
+  <details><summary>Can a horse be certified?</summary><p>A horse is not a machine. A horse is, however, five and a half horsepower, which the Authority finds confusing. Use the sample button on Form MSA-1. The horse is rated Class A and has not objected.</p></details>
+  <details><summary>My machine has a rating of zero. What does this mean?</summary><p>Either it does not exist or it is switched off. Both are acceptable under Class D.</p></details>
+  <details><summary>Who accredits the Authority?</summary><p>It was asked. The horse nodded.</p></details>
+  <details><summary>Where is the Authority's office?</summary><p>Geneva Annex, Unit 0. The Authority has checked and can confirm that there is no such unit, and no office in Geneva, which is exactly as much standing as the horsepower has.</p></details>
+ </section>
+
+</main>
+
+<footer><div>
+ <b>Mortadella Standards Authority</b> &middot; Geneva Annex, Unit 0 (no such unit) &middot; Enquiries: none accepted<br>
+ Forms MSA-1 to MSA-4 &middot; Standard 1:0 &middot; <a href="index.html">Return to the Guide</a>
+ <div class="sat">This page is satire, made for <a href="index.html">A Mindgardener's Way</a>. The Authority, its crest, its certificates and its standard do not exist outside this page and have no official status anywhere. Nothing issued here certifies any machine for any purpose.</div>
+</div></footer>
+
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ function fmt(m){
+  if(m>=1)return m.toPrecision(3)+" M";
+  if(m>=0.001)return (m*1e3).toPrecision(3)+" mM";
+  if(m>=1e-6)return (m*1e6).toPrecision(3)+" \u00B5M";
+  return m>0?"less than 1 \u00B5M":"0 M";
+ }
+ function dur(h){
+  if(!isFinite(h))return "never";
+  if(h<1)return Math.round(h*60)+" minutes";
+  if(h<48)return h.toFixed(1)+" hours";
+  var d=h/24;if(d<400)return Math.round(d)+" days";
+  var y=d/365.25;return (y<10?y.toFixed(1):Math.round(y).toLocaleString("en-AU"))+" years";
+ }
+ function cls(perShift){
+  if(perShift>=1)return "Class AAA \u00B7 Heavy plant";
+  if(perShift>=0.1)return "Class AA \u00B7 Industrial";
+  if(perShift>=0.01)return "Class A \u00B7 Commercial";
+  if(perShift>=0.001)return "Class B \u00B7 Domestic";
+  if(perShift>=0.0001)return "Class C \u00B7 Decorative";
+  return "Class D \u00B7 Ornamental";
+ }
+ function hash(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return h}
+ function b36(n,l){var t=n.toString(36).toUpperCase();while(t.length<l)t="0"+t;return t.slice(-l)}
+ function certNo(key){var a=hash(key),b=hash(key+"\u00B7M");return "MSA-"+b36(a,4)+"-"+b36(b,4)}
+ function nf(x,d){return x.toLocaleString("en-AU",{maximumFractionDigits:d})}
+ document.querySelectorAll(".pre button").forEach(function(b){
+  b.addEventListener("click",function(){
+   var p=b.getAttribute("data-p").split("|");
+   $("mn").value=p[0];$("mp").value=p[1];$("mu").value=p[2];$("mh").value=p[3];
+  });
+ });
+ var last="";
+ $("go").addEventListener("click",function(){
+  var name=($("mn").value||"").trim()||"Unnamed machine";
+  var p=parseFloat($("mp").value),h=parseFloat($("mh").value),u=$("mu").value;
+  if(!(p>=0)||!(h>=0)){alert("The Authority requires two numbers. They may be zero, but they must exist.");return}
+  var kw=u==="hp"?p*0.7457:(u==="W"?p/1000:p);
+  var kwh=kw*h, m=kwh/1025;
+  var shift=kw*8/1025;
+  var horses=kw/(5.5*0.7457);
+  var no=certNo(name+"|"+p+u+"|"+h);
+  last=no;
+  $("c-name").textContent=name;
+  $("c-val").textContent=fmt(m);
+  $("c-class").textContent=cls(shift);
+  $("c-no").textContent=no;
+  $("c-pow").textContent=nf(p,3)+" "+u+" ("+nf(kw,3)+" kW)";
+  $("c-hrs").textContent=nf(h,3)+" h";
+  $("c-kwh").textContent=nf(kwh,3)+" kWh";
+  $("c-eq").textContent=nf(kw*h/0.7457,1)+" horsepower-hours, or "+(horses<0.05?"a fraction of a horse":nf(horses,2)+" horse"+(Math.abs(horses-1)<0.005?"":"s"))+" at full stretch";
+  $("c-one").textContent=kw>0?dur(1025/kw):"never";
+  $("c-date").textContent=new Date().toLocaleDateString("en-AU",{day:"numeric",month:"long",year:"numeric"});
+  $("certwrap").style.display="block";
+  $("certwrap").scrollIntoView({behavior:"smooth",block:"start"});
+ });
+ $("vgo").addEventListener("click",function(){
+  var v=($("vn").value||"").trim().toUpperCase();
+  var r=$("vres");r.style.display="block";
+  if(!v){r.innerHTML="<b>No number entered.</b> The Authority cannot verify nothing, although it has tried.";return}
+  var safe=v.replace(/[<>&"]/g,"");
+  r.innerHTML="<b>Certificate "+safe+" has been located.</b><br>It exists. The Authority can confirm that someone, at some point, typed it. The Authority makes no statement about what it certifies, and a strongly worded note has been placed on the file."+(v===last?" <br><i>This is the certificate you issued a moment ago. It is in remarkably good condition.</i>":"");
+ });
+})();
+</script>
+</body>
+</html>
