@@ -1303,8 +1303,7 @@ window.GUIDE = {
         `The heat, the hum of the mower, the cold glass and a stranger's tireless generosity can all arrive at once, and they can mean everything. The Guide has not tried this. The Guide has heard about it from people it trusts, in a quiet voice.`,
         `<div class="sec">Why Your Local Legend Matters</div>`,
         `Every place has one: the person who mows the verge for free, runs the working bee, fills the sandbags and turns up when the sirens start. In country Victoria much of the fire service is run by volunteers, and fifty years of that is a life's work that never shows up on a payslip. Such people tend to be underpaid, overworked, and entirely fed up with anything that does not work reliably. They also tend to be the reason things work at all. Often nobody can say who is officially paid to do the job they are doing, and they do it anyway.`,
-        `The Guide holds no view on the council, the government or anybody's definition of a greenie. It does hold the view that you should <b>know your Wombat, and bring something cold.</b>`,
-        `<div class="short">Hand them something cold, in the shade, and ask no questions. Do not, under any circumstances, explain the name.</div>`
+        `The Guide holds no view on the council, the government or anybody's definition of a greenie. It does hold the view that you should <b>know your Wombat, and bring something cold.</b>`
       ],
       see:["donkeypiss","lsd","neilwild"] },
     { id:"budget", edited:"2026-12-01", cat:"Things", title:"she's making hard to make some sense but she ain't got a dime",
