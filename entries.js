@@ -1842,7 +1842,7 @@ window.GUIDE = {
           <li><b>You are always living slightly in the past.</b> Your senses are slow, and the signals take a fraction of a second to be processed. To make up for it, the brain constantly predicts what is about to happen and fills the gap. Some neuroscientists call perception a controlled hallucination, in which what you see is the brain's best guess, kept in check by the incoming data. Psychedelics are thought by some researchers to loosen that grip, which is an interesting thing to think about on a long walk.</li>
           <li><b>Every human language carries information at about the same speed.</b> A 2019 study across seventeen languages found that, whatever the language, people communicate roughly 39 bits of information a second. Fast languages pack less into each syllable, and slow ones pack more.</li>
           <li><b>More than 99 per cent of the species that ever lived are extinct.</b> Being here at all is the unusual outcome. Every one of your ancestors, in an unbroken line going back some four billion years, survived long enough to have offspring. Not one of them failed. That is a very strange thing to be the end of.</li>
-          <li><b>Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid.</b> The pyramid was already about 2,500 years old when she was born. And the University of Oxford was teaching students before the Aztec Empire was founded. Time is stranger than the way we are taught it, and it is the one thing on the <a href="#" data-open="lostproperty">Lost Property</a> list that nobody has ever recovered.</li>
+          <li><b>Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid.</b> The pyramid was already about 2,500 years old when she was born. And the University of Oxford was teaching students before the Aztec Empire was founded. Time is stranger than the way we are taught it, and it is the one thing on the Lost Property list that nobody has ever recovered.</li>
           <li><b>Days used to be shorter.</b> Fossil corals from about 400 million years ago record around 400 days to a year, because the Earth was spinning faster. The Moon is drifting away from us at a few centimetres a year, about as fast as a fingernail grows, and the days are getting slowly longer.</li>
           <li><b>Some cicadas wait a prime number of years.</b> Certain North American species emerge on a 13 or 17 year cycle. One leading hypothesis is that prime-numbered cycles make it hard for predators with regular life cycles to line up with them. If it is right, evolution has been doing number theory in the dirt for a very long time, without a single chip.</li>
           <li><b>An octopus thinks with its arms.</b> Most of its neurons are spread through its limbs and not in its head, which means that each arm has a large share of its own cleverness. Our last common ancestor lived more than half a billion years ago, so octopus intelligence is an entirely separate invention of the mind.</li>
@@ -3173,12 +3173,6 @@ window.GUIDE = {
         `<div class="short">Thank you. You know who you are.</div>`
       ],
       see:["kevin","substances","kholes","outofthewoods"] },
-    { id:"lostproperty", edited:"2026-11-15", cat:"Things", title:"Lost Property",
-      text:[
-        `<ul><li><b>Guitar pick</b></li><li><b>Sunglasses</b></li><li><b>Clippers</b></li><li><b>Time</b></li></ul>`,
-        `<div class="short">If you find any of these, do not remove them. Only graffiti on them.</div>`
-      ],
-      see:["rules"] },
     { id:"blackandwhite", edited:"2026-11-28", cat:"Things", title:"Black and White",
       quote:["Belief is what's left when the evidence has gone home.","The universe has never once checked whether you were ready."],
       text:[
