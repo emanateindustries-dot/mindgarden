@@ -3095,7 +3095,7 @@ window.GUIDE = {
         `<div class="sec">The Real Answer</div>`,
         `A piece of string is exactly as long as it needs to be to reach whatever you are trying to tie. If it is too short, it was too short. If it is too long, you cut it. Nobody in the history of the universe has needed to know its length in advance, because the only way to find out is to try. This is also a fair description of most of the things the Guide has seen people worry about at the fire.`,
         `<div class="sec">The Final Measurement</div>`,
-        `The Guide has measured one piece of string, personally, and it came to <b>one piece of string long</b>. The Guide stands by this. For the other kind of puzzle that cannot be answered by looking at it, see <a href="#" data-open="infinityhotel">the Infinity Hotel</a>, and for the other kind of puzzle that does not get easier when you keep going, see <a href="#" data-open="jonahfactorial">Jonah Factorial</a>.`
+        `The Guide has measured one piece of string, personally, and it came to <b>one piece of string long</b>. The Guide stands by this. For the other kind of puzzle that cannot be answered by looking at it, see <a href="#" data-open="infinityhotel">the Infinity Hotel</a>, and for the other kind of puzzle that does not get easier when you keep going, see Jonah Factorial.`
       ],
       see:["infinityhotel","neilfans"] },
     { id:"goblins", edited:"2026-12-11", cat:"Things", title:"Every Known Fact About Goblins (Followed by Financial Advice)",
