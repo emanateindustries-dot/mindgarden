@@ -91,7 +91,7 @@ window.GUIDE = {
     { id:"horsepower", edited:"2027-01-01", cat:"Things", title:"Nothing Means Anything, Least of All Horsepower, Which Isn't a Horse and Has Never Been Near One",
       quote:["Nothing means anything. Make it make sense."],
       text:[
-        `<div class="short">A horse does not contain one horse of power. A horse contains, on average, five to six horses. The Guide would like you to sit with that before the Door opens.</div>`,
+        `<div class="short">A horse does not contain one horse of power. A horse contains, on average, five to six horses. The Guide would like you to sit with that.</div>`,
         `The Guide does not normally begin a year with arithmetic, but <b>Hunt</b> walked in on the first of January with the face of a man who had seen the back of the universe, and said, very quietly, "one horsepower isn't even one horse." The Guide asked him to say it again. He said it again. Then he went and stood in the paddock for an hour looking at a real horse, which did not help either of them.`,
         `<div class="sec">The Finding</div>`,
         `Here is the finding, as best the Guide can reconstruct it. The unit called <b>horsepower</b> was invented to describe how much work a horse could do. It was then quietly redefined as a number, which is a thing you are allowed to do to a horse when the horse is not in the room. A single living horse, on the numbers, is capable of <b>five to six horsepower</b> at a good run. So the animal contains five or six horses' worth of power, and each of those horses, presumably, contains five or six more, and the Guide has started to feel the floor move.`,
