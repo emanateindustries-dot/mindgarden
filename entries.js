@@ -759,23 +759,6 @@ window.GUIDE = {
         `Channel and video details are from the <a href="https://www.youtube.com/@maxinomics" target="_blank" rel="noopener">Maxinomics channel page</a> and the <a href="https://www.youtube.com/watch?v=Vi2NovsCHpk" target="_blank" rel="noopener">video's own page</a>. Subscriber, view and upload figures come from <a href="https://vidiq.com/youtube-stats/channel/@maxinomics/" target="_blank" rel="noopener">vidIQ</a>, and the channel tagline from its <a href="https://tv.apple.com/us/show/maxinomics/umc.cmc.5m0wyk0uu7i3h21whexwrsok1" target="_blank" rel="noopener">Apple TV listing</a>.`
       ],
       see:["musictaste","rubenqubit","listeningroom","lifesabeach","schedule"] },
-    { id:"dyslexia", edited:"2026-11-25", cat:"Things", title:"Hlp, I'm Dslxc nd Cn't Rd. Cn I Stll Entr Wthot a Bk?",
-      quote:["Ask a mtae. Cmoe in anawyy."],
-      text:[
-        `Yes. You can sltil eentr Mnid Gderan. Ndooby has eevr been ternud aawy at the Door for not bineg albe to raed, and nbdooy eevr wlil be. The Giude is a book, not a tkiect.`,
-        `<div class="sec">The Sohrt Asewnr</div>`,
-        `You do not need to read the Gduie to cmoe in. You need to trun up, be soebr eonguh to wlak, saty wtih yuor bdudy, brnig wtear, and be bcak tgruohh the Door by 18:00. Taht is it. The rset is jsut the Gduie bnieg vrey plaesed wtih itelsf.`,
-        `<div class="sec">How It Wkros</div>`,
-        `Ask yuor bdduy to raed it to you. Or let the Gidue raed ielstf to you, whcih it deos blday. Or jsut letsin to waht poplee say aurnod the frie, bcsueae msot of waht is wietrtn hree is siad out luod sonoer or laetr, uallusy by Birode.`,
-        `<div class="sec">Waht Mreatts Msot</div>`,
-        `Look aetfr yuor bdoy. Look aetfr yuor metas. Rcseept yuor dsoe. Do not behotr aoynne who wtnas to be lfet alnoe. Say good tngihs out luod wehn you feel tehm. Laeve nihontg bheind but fpnorotits. Nnoe of taht is hddien in the slaml pnirt. All of it ftis in yuor haed.`,
-        `<div class="sec">The Auido Book Cuslae</div>`,
-        `Yes, an aduio book cnouts as a book. The Giude has ccheked. But to etner, you msut binrg a pischayl cpoy of it. Not the aduio book. The atucal book. The one wtih the peags. Yes, the one you cnoant raed. The Gduie knwos. The Gidue is eyoijnng tihs.`,
-        `Crary it turhgoh the Door, hlod it up, and be a lgeend. Ndooby wlil ask you to oepn it. Noobdy has eevr been teunrd aawy for not benig albe to raed, whcih is why the Gidue is aslo hpapy to let you in wtih it uidpse dwon.`,
-        `<div class="sec">A Wrod Form the Giude</div>`,
-        `The Gduie has awayls thhugot the bset bit of any book is the prat taht is not wtrtein dwon. Mnid Gedran was nveer abuot reidang. It is aobut bneig trhee. You are gonig to be fnie.`
-      ],
-      see:["beginners","rules","legal"] },
     { id:"panic", edited:"2026-12-05", cat:"Things", title:"Maybe We Should Panic",
       quote:["Not on the cover. Somewhere more useful."],
       text:[
@@ -3088,7 +3071,7 @@ window.GUIDE = {
         `<div class="sec">What the Guide Takes From It</div>`,
         `A full hotel can always take more. A finite thing that is full is full, and an infinite thing that is full is not. The mathematics has no problem with this, and the human brain, which evolved to count goats, has a great deal of trouble. If you find yourself sitting in the gully at 3pm thinking that you cannot possibly take any more in, and that every room in your head is booked, the Guide suggests that you may simply need to ask the guests in there to shuffle along.`,
         `<div class="sec">Where to Go Next</div>`,
-        `If this has opened a door in your head, the Guide knows exactly which book to point you to: <b>The Beginning of Infinity</b> by <b>David Deutsch</b>. Deutsch uses Hilbert's Hotel, along with a great deal else, to argue that there is no limit to how much we can come to understand, and that every problem is soluble given the right explanation. It is one of the best books on how knowledge grows that the Guide has come across. Read it, ideally somewhere with a view. Bring a physical copy. See <a href="#" data-open="dyslexia">the audio book clause</a> for why.`
+        `If this has opened a door in your head, the Guide knows exactly which book to point you to: <b>The Beginning of Infinity</b> by <b>David Deutsch</b>. Deutsch uses Hilbert's Hotel, along with a great deal else, to argue that there is no limit to how much we can come to understand, and that every problem is soluble given the right explanation. It is one of the best books on how knowledge grows that the Guide has come across. Read it, ideally somewhere with a view. Bring a physical copy.`
       ],
       see:["fortytwo","beginners"] },
     { id:"donkeypiss", edited:"2026-12-11", cat:"Things", title:"Why All Children Should Consume Donkey Piss",
