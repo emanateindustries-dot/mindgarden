@@ -1548,7 +1548,7 @@ window.GUIDE = {
         `This page used to teach you to read faster. The Guide has changed its mind. Read fewer books, read them slower, and make sure they are the right ones.`,
         `<div class="sec">The Flip</div>`,
         `An earlier version of this entry was a twenty-minute speed-reading drill, with a pen, a timer and a promise that you would get through books at three times the speed. It was somebody else's method, boiled down, and the Guide even admitted at the bottom that going faster costs you understanding on anything dense. That should have been the clue. If speed costs you the thing you picked up the book for, speed was never the problem.`,
-        `The problem is that most people are racing through the wrong books. Naval Ravikant, the same man the Guide already <a href="#" data-open="cantbuy">introduced</a> on the subject of money, has been saying the opposite for years. Reading is not a race, and the better the book, the more slowly it should be taken in.`,
+        `The problem is that most people are racing through the wrong books. Naval Ravikant has been saying the opposite for years. Reading is not a race, and the better the book, the more slowly it should be taken in.`,
         `<div class="sec">Finishing Is a Vanity Metric</div>`,
         `Naval calls the number of books you have completed a vanity metric. He says that the more you know, the more books you leave unfinished, because you stop spending time on pages that teach you nothing new. What he cares about instead is new ideas that explain how things work.`,
         `Count it the other way. Nobody has ever stood in the Trench at sunset and wished they had got through more books in 2026. They wish they had understood one of them properly.`,
@@ -1575,7 +1575,7 @@ window.GUIDE = {
         `<div class="sec">Anything by Nassim Nicholas Taleb</div>`,
         `Taleb's body of work is called the <i>Incerto</i>, and it is about luck, risk, randomness and how badly people understand all three. Start with <i>Fooled by Randomness</i> or <i>The Black Swan</i>, move on to <i>Antifragile</i> (things that get stronger from stress), and finish with <i>Skin in the Game</i> (never trust advice from people who do not carry the risk). He is blunt, he is funny, and he will change how you think about every forecast you have ever heard. The Guide recommends all of it.`,
         `<div class="sec">Anything by Naval Ravikant</div>`,
-        `Naval is the man the Guide has already introduced, in <a href="#" data-open="cantbuy">What Money Can't Buy</a>. His thinking on wealth, happiness, judgement and the long game is collected in <i>The Almanack of Naval Ravikant</i>, put together by Eric Jorgenson, and much of it is free to read online. His talks and essays are worth chasing down as well. If you only read one thing on this list on a first day off, make it his.`,
+        `Naval Ravikant's thinking on wealth, happiness, judgement and the long game is collected in <i>The Almanack of Naval Ravikant</i>, put together by Eric Jorgenson, and much of it is free to read online. His talks and essays are worth chasing down as well. If you only read one thing on this list on a first day off, make it his.`,
         `<div class="sec">Atomic Habits</div>`,
         `By <b>James Clear</b>. A book on how small, almost unnoticeable changes, repeated daily, compound into enormous ones. Clear argues for focusing on systems, not goals, and on becoming the kind of person who does the thing, rather than someone who is trying to. It is the most practical book on this list, and it is the one to read if you want to change something about your life next Tuesday and have no idea where to begin.`,
         `<div class="sec">Man's Search for Meaning</div>`,
@@ -1595,7 +1595,7 @@ window.GUIDE = {
         `<ul><li><i>LSD and the Mind of the Universe: Diamonds from Heaven</i>, Christopher M. Bache, Ph.D. (foreword by Ervin Laszlo). <b>Reading this one right now.</b></li><li><i>The 48 Laws of Power</i>, Robert Greene</li><li><i>The Laws of Human Nature</i>, Robert Greene</li><li><i>The Immortality Key</i>, Brian C. Muraresku</li><li><i>The Dichotomy of Leadership</i>, Jocko Willink and Leif Babin</li><li><i>Leadership Strategy and Tactics</i>, Jocko Willink</li><li><i>Principles: Life and Work</i>, Ray Dalio</li><li><i>Sacred Cow</i>, Diana Rodgers and Robb Wolf</li><li><i>Small Giants</i>, Bo Burlingham</li><li><i>The Laws of Creativity</i>, Joey Cofone</li><li><i>In the Realm of Hungry Ghosts</i>, Gabor Mat&eacute;</li><li><i>Pre-Suasion</i>, Robert Cialdini</li><li><i>Outliers</i>, Malcolm Gladwell</li><li><i>The Daily Stoic</i>, Ryan Holiday and Stephen Hanselman</li><li><i>Buddhism for Beginners</i></li><li><i>The Vital Question</i>, Nick Lane</li><li><i>Surely You're Joking, Mr. Feynman!</i>, Richard P. Feynman</li><li><i>Think and Grow Rich</i></li><li><i>The $100 Startup</i>, Chris Guillebeau</li><li><i>Side Hustle</i>, Chris Guillebeau</li><li><i>101 Ways to Save Money on Your Tax, Legally!</i></li></ul>`,
         `Do not read this entry. Read those.`
       ],
-      see:["cantbuy","schedule","ownthoughts","infinityhotel","panic","synchronicities"] },
+      see:["schedule","ownthoughts","infinityhotel","panic","synchronicities"] },
     { id:"artistfund", edited:"2026-11-27", cat:"Things", title:"Mind Garden's Go Fund Me to Pay Artists to Have a Day Off",
       quote:["You don't have to play. You don't have to be anyone. Just come."],
       text:[
@@ -5685,22 +5685,6 @@ window.GUIDE = {
         `So, ScubaSteve, wherever you are in America: someone is probably watching your numbers right now, and the Guide hopes they are good ones. We miss you here.`
       ],
       see:["mirror","kernel","microwave","sandonhunt"] },
-    { id:"cantbuy", edited:"2026-11-14", cat:"Things", title:"What Money Can't Buy",
-      quote:["A fit body, a calm mind, a house full of love. &mdash; Naval Ravikant"],
-      text:[
-        `The Guide would like to introduce Naval Ravikant. Naval is an entrepreneur and investor who knows a thing or two about money, and the Guide can report that he is the reason Hunt is who he is. Hunt read him, listened to him, and has never been the same since. Naval listed three things money cannot buy: <b>a fit body, a calm mind, and a house full of love.</b> They cannot be bought, he said. They have to be earned. The Guide has read a great many things, and it has not found a better description of what Mind Garden is for.`,
-        `<div class="sec">A Fit Body</div>`,
-        `You cannot pay someone to walk up the ridge for you. Nobody can climb the gully on your behalf, and nobody can carry your water. Every step down to the Trench is yours, and so is every step back out. That is the whole point of it.`,
-        `<div class="sec">A Calm Mind</div>`,
-        `You cannot buy a quiet head, either. You can buy a nice holiday and still bring your mind with you. A calm mind comes from sitting with yourself in a hammock, with some good tunes, and learning to breathe. That is the same lesson as <a href="#" data-open="panic">not panicking</a>, and it is free.`,
-        `<div class="sec">A House Full of Love</div>`,
-        `Nobody sells it. You get it by turning up for people, by saying the true thing out loud, and by holding your mate at the Door when the song plays. It is made out of small, repeated, unglamorous acts, and there is no shortcut to it.`,
-        `<div class="sec">What Else You Cannot Buy</div>`,
-        `A sunrise at the Door at 06:00. The view from the ridge. A mate you trust to be your buddy. A silence that two people can share. The first sip of water at the end of a hard walk. Hunt has looked for these in shops and has so far found none of them.`,
-        `<div class="sec">So</div>`,
-        `Mind Garden is where you practise earning them. It costs a book, a homemade goodie and a promise to grow, and every bit of the rest is up to you. See <a href="#" data-open="money">how to give Hunt your money</a> (you cannot), and <a href="#" data-open="closingsong">why there is a closing song</a>.`
-      ],
-      see:["money","closingsong","sober","panic"] },
     { id:"dedication", edited:"2026-11-14", cat:"Things", title:"For Those Who Couldn't Make It",
       quote:["Thank you for listening to your unhinged son."],
       text:[
@@ -5719,7 +5703,7 @@ window.GUIDE = {
         `Go and find your own people and tell them. If you can, ring your dad. If you cannot, say it somewhere quiet, out loud. Thank whoever it was that believed in a wild idea of yours when they had every reason not to.`,
         `<div class="short">Thank you, Dad. For listening to your unhinged son, and for buying the property. &mdash; Hunt</div>`
       ],
-      see:["closingsong","cantbuy","money"] },
+      see:["closingsong","money"] },
     { id:"closingsong", edited:"2026-12-24", cat:"Things", title:"Why There Is a Closing Song, and Why It Matters",
       quote:["All good things have to come to an end."],
       text:[
