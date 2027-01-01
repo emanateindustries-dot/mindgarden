@@ -319,7 +319,7 @@ window.GUIDE = {
         `<div class="sec">So, Is Any of This Legal?</div>`,
         `<b>Mostly.</b> The Guide has done its best to make this as thorough as a Guide can. But the Guide is a Guide, not a court, and it would be dishonest to say that entering a gate always makes a binding contract, or that a waiver can ever cover everything. Some things the law simply will not let anyone sign away. That is why clause 25 exists, and why the Guide would also like you to look at the gate notice. What the Guide can promise is the part that actually matters: everyone who walks through the Door has agreed, in spirit, to look after themselves, to look after each other, and to leave the place better than they found it. That part is binding on your conscience. Welcome in.`
       ],
-      see:["rules","substances","children","kevin","neil","beginners"] },
+      see:["rules","substances","children","kevin","neil"] },
     { id:"children", edited:"2026-12-11", cat:"Rules", title:"Bringing Children",
       quote:["Sober. Present. Yours."],
       text:[
@@ -358,7 +358,7 @@ window.GUIDE = {
         `Do not show Hunt that you donated. He does not actually care whether you did or not. Give quietly. That is a universal rule, and it applies to everything, not just this. You will understand why after enough Mind Gardens.`,
         `<div class="short">I love every single one of you, so so much. &mdash; Hunt</div>`
       ],
-      see:["closingsong","beginners"] },
+      see:["closingsong"] },
     { id:"door", edited:"2026-12-06", cat:"Places", title:"The Door", pin:"door", pins:[[53.8,91.6]],
       quote:["Mind Garden. Door."],
       text:[
@@ -1595,7 +1595,7 @@ window.GUIDE = {
         `<ul><li><i>LSD and the Mind of the Universe: Diamonds from Heaven</i>, Christopher M. Bache, Ph.D. (foreword by Ervin Laszlo). <b>Reading this one right now.</b></li><li><i>The 48 Laws of Power</i>, Robert Greene</li><li><i>The Laws of Human Nature</i>, Robert Greene</li><li><i>The Immortality Key</i>, Brian C. Muraresku</li><li><i>The Dichotomy of Leadership</i>, Jocko Willink and Leif Babin</li><li><i>Leadership Strategy and Tactics</i>, Jocko Willink</li><li><i>Principles: Life and Work</i>, Ray Dalio</li><li><i>Sacred Cow</i>, Diana Rodgers and Robb Wolf</li><li><i>Small Giants</i>, Bo Burlingham</li><li><i>The Laws of Creativity</i>, Joey Cofone</li><li><i>In the Realm of Hungry Ghosts</i>, Gabor Mat&eacute;</li><li><i>Pre-Suasion</i>, Robert Cialdini</li><li><i>Outliers</i>, Malcolm Gladwell</li><li><i>The Daily Stoic</i>, Ryan Holiday and Stephen Hanselman</li><li><i>Buddhism for Beginners</i></li><li><i>The Vital Question</i>, Nick Lane</li><li><i>Surely You're Joking, Mr. Feynman!</i>, Richard P. Feynman</li><li><i>Think and Grow Rich</i></li><li><i>The $100 Startup</i>, Chris Guillebeau</li><li><i>Side Hustle</i>, Chris Guillebeau</li><li><i>101 Ways to Save Money on Your Tax, Legally!</i></li></ul>`,
         `Do not read this entry. Read those.`
       ],
-      see:["cantbuy","schedule","ownthoughts","infinityhotel","panic","beginners","synchronicities"] },
+      see:["cantbuy","schedule","ownthoughts","infinityhotel","panic","synchronicities"] },
     { id:"artistfund", edited:"2026-11-27", cat:"Things", title:"Mind Garden's Go Fund Me to Pay Artists to Have a Day Off",
       quote:["You don't have to play. You don't have to be anyone. Just come."],
       text:[
@@ -2926,30 +2926,6 @@ window.GUIDE = {
 </section></div>`
       ],
       see:["spiders","huntpacks"] },
-    { id:"beginners", edited:"2026-12-06", cat:"Things", title:"Mind Gardening for Beginners",
-      quote:["Be here. Everyone else already is."],
-      text:[
-        `Mind gardening is the art of being exactly where you are. It is harder than it sounds and a great deal cheaper than it looks. The Guide has distilled it into a few principles, none of which require equipment.`,
-        `<div class="sec">Respect That Others Do Not Want to Be Bothered</div>`,
-        `The person walking beside you has come a long way to be alone with a gully. They may be having the best day of their life or a quiet, private reckoning. The Guide cannot tell which from the outside, and neither can you. So the default setting is <b>leave them be</b>. A nod is plenty. A smile is generous. A forty-minute story about your landlord is a crime.`,
-        `<div class="sec">Keep It in the Present</div>`,
-        `Nothing that is not happening right now. Not work, not the news, not your inbox, not what you are doing on Thursday. Mind Garden is the one place on the calendar where Thursday does not exist. If it is not in front of you, behind you or in your lungs, it can wait at the Door with the rest of the world, and it will be there when you get back, looking slightly less urgent.`,
-        `<div class="sec">What You Are Allowed to Say</div>`,
-        `The Guide has no objection to talking. It objects to talking about nothing. There is a short list of things worth saying out loud on this block, and they are all true:`,
-        `<ul>
-          <li><b>&ldquo;Fuck, I'm happy to be alive.&rdquo;</b></li>
-          <li><b>&ldquo;I love you.&rdquo;</b></li>
-          <li><b>&ldquo;Fuck, I'm proud to call you a friend.&rdquo;</b></li>
-        </ul>`,
-        `Say them as often as you like. Nobody has ever said one of these on the block and been told to keep it down.`,
-        `<div class="sec">The Right to Silence, and the Right to Dance</div>`,
-        `Both are protected at Mind Garden. Silence needs no justification. Dancing needs no audience, no rhythm and no shoes. If someone is silent, let them be silent. If someone is dancing, let them dance, and either join in properly or walk on quietly. Do not watch. Do not film. Do not ask what the song is.`,
-        `<div class="sec">The Sacred Places</div>`,
-        `<a href="#" data-open="gully">Mind Garden</a> and <a href="#" data-open="trench">the Trench</a> are sacred. They are sacred to you, as a Mind Gardener who has opened that Door, and sacred to everyone around you who opened it too. Treat them like the most important room you have ever been in, because for a lot of the people in them, they are. Lower your voice. Look where you step. Leave things exactly as you found them.`,
-        `<div class="sec">The Short Version</div>`,
-        `Be here. Be kind. Be quiet unless you have something true to say. Dance if the urge arrives. Leave everyone else to theirs. That is mind gardening, and the Guide has never found anything better.`
-      ],
-      see:["gully","trench","rules","panic"] },
     { id:"late", edited:"2026-12-06", cat:"Things", title:"When You're Late to Mind Garden",
       quote:["Sorry boss, I slept in again."],
       text:[
@@ -2963,7 +2939,7 @@ window.GUIDE = {
         `<div class="sec">Next Time</div>`,
         `Set two alarms. Put one across the room. Go to bed at a sensible time the night before. Come early, walk in with Hunt, and bring a hammock. Everything is better with the music, and the music is only there for the people who showed up for it.`
       ],
-      see:["losers","door","beginners"] },
+      see:["losers","door"] },
     { id:"whynot", edited:"2026-12-06", cat:"Things", title:"Why Deep Thought Was Wrong",
       quote:["The question is still missing. The answer is at the bottom, and you will have to read all of this to get there."],
       text:[
@@ -3075,7 +3051,7 @@ window.GUIDE = {
         `<div class="sec">Where to Go Next</div>`,
         `If this has opened a door in your head, the Guide knows exactly which book to point you to: <b>The Beginning of Infinity</b> by <b>David Deutsch</b>. Deutsch uses Hilbert's Hotel, along with a great deal else, to argue that there is no limit to how much we can come to understand, and that every problem is soluble given the right explanation. It is one of the best books on how knowledge grows that the Guide has come across. Read it, ideally somewhere with a view. Bring a physical copy.`
       ],
-      see:["beginners"] },
+      see:[] },
     { id:"donkeypiss", edited:"2026-12-11", cat:"Things", title:"Why All Children Should Consume Donkey Piss",
       quote:["If a child asks for donkey piss, you oblige."],
       text:[
@@ -3089,7 +3065,7 @@ window.GUIDE = {
         `<div class="sec">A Note for the Adults</div>`,
         `Mix it with water, as the bottle says. Bring enough, and bring it as well as your own water, not instead of it. The sober carer is still the sober carer. And if another adult asks for donkey piss, they may have it too. Nobody here is too old.`
       ],
-      see:["children","beginners"] },
+      see:["children"] },
     { id:"moldavite", edited:"2026-11-14", cat:"Things", title:"THE HIDDEN DANGERS OF MOLDAVITE",
       quote:["It is not a gentle stone."],
       text:[
@@ -5746,7 +5722,7 @@ window.GUIDE = {
         `<div class="sec">Respect Your Dose</div>`,
         `Zero is a dose, and the Guide respects it completely. It is the ultimate form of respect for Mind Garden.`
       ],
-      see:["substances","beginners"] },
+      see:["substances"] },
     { id:"beerhole", edited:"2026-11-16", cat:"Things", title:"HELP I'VE PUT TOO MANY BEERS IN MY BEER HOLE NOW MY LIFE'S RUINED",
       quote:["Not why the addiction. Why the pain."],
       text:[
@@ -5974,7 +5950,7 @@ window.GUIDE = {
         `If you need help understanding why, the Guide has only one piece of advice: do more Mind Gardens. You will eventually get it. Hunt did, on his first run through, when he discovered it. He did not get it from someone telling him. He got it from being there when it ended. You will too.`,
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`
       ],
-      see:["rules","beginners","savealife"] },
+      see:["rules","savealife"] },
     { id:"secret", edited:"2026-12-06", cat:"Things", title:"The Secret to Life",
       text:[`<div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;margin:0 -22px 10px;padding:10px 22px;background:var(--paper);border-bottom:1px solid var(--line);font:700 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)"><span>Easy way out</span><button onclick="closeSheet()" aria-label="Close" style="width:32px;height:32px;border-radius:50%;border:0;background:#e9e7df;font-size:20px;line-height:1;color:var(--ink)">&times;</button></div>`,`It begins with being able to <a href="mower.html">hire Hunt's mower</a>. The Guide can only report that Hunt lets absolutely anyone use his mower, that it is a totally free service, and that he takes a keen interest in who does. It is all booked through the app, because it is such a good community service. And the final answer is at the footnote of this page.`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`],
       see:[] },
