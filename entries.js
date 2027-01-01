@@ -124,7 +124,7 @@ window.GUIDE = {
       ],
       see:["hardworkingman","rubenqubit"] },
     { id:"sockpuppets", edited:"2027-01-01", cat:"Things", title:"The Sock Puppets Run the Universe",
-      quote:["They are not evil. They are just very, very busy not doing it."],
+      quote:["You have never been late, and you have never been early. You have only ever been held."],
       text:[
         `Behind the universe, past everything, there is a door. It is a perfectly ordinary door, the kind you would find on the back of a small office, with a slightly frosted window in the top half. Something on the other side of the glass is moving. The door is not locked. It has never been locked. Nobody has ever checked, because in all of time nobody has ever thought to knock.`,
         `<b>Hunt</b> knocked. It takes an awful lot of fractal geometry to get to the back of the universe, and he had been through all of it to reach the door, each pattern opening onto a smaller copy of itself, and each one a little more sure than the last that he should turn around. Each was more intense and more horrific than the one before it. Getting to the back of the universe takes a courage most minds cannot begin to fathom, let alone endure for long enough to stay sane. This is the part of his account the Guide has been trying to put off, because the Guide would very much like it to be untrue. He has since written it all down, in the order it happened, which is the only way he has ever been able to tell anything properly. The Guide has checked his account against everything it knows and found that it does not contradict it, which, as the Guide has previously noted, is not the comfort it sounds like.`,
