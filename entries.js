@@ -633,7 +633,7 @@ window.GUIDE = {
         `Time wins in the end. It always has. So the Guide shakes its hand, as you would after a long match, and says what gamers say when the game is over: <b>GG, time.</b> Good game.`,
         `There's a story behind the line. Hunt's lifelong friend Jake, who he has played World of Warcraft with for years, and who will make it to a garden one day, has a character called <b>GG Time</b>. Really only Jake and Hunt get it. But now you all know. Welcome, brothers.`
       ],
-      see:["door","leatherman","late"] },
+      see:["door","late"] },
     { id:"tusko", edited:"2026-12-18", cat:"Things", title:"Tusko the elephant",
       quote:["He was the biggest subject in the study and the only one who did not get a say."],
       text:[
@@ -759,31 +759,6 @@ window.GUIDE = {
         `Channel and video details are from the <a href="https://www.youtube.com/@maxinomics" target="_blank" rel="noopener">Maxinomics channel page</a> and the <a href="https://www.youtube.com/watch?v=Vi2NovsCHpk" target="_blank" rel="noopener">video's own page</a>. Subscriber, view and upload figures come from <a href="https://vidiq.com/youtube-stats/channel/@maxinomics/" target="_blank" rel="noopener">vidIQ</a>, and the channel tagline from its <a href="https://tv.apple.com/us/show/maxinomics/umc.cmc.5m0wyk0uu7i3h21whexwrsok1" target="_blank" rel="noopener">Apple TV listing</a>.`
       ],
       see:["musictaste","rubenqubit","listeningroom","lifesabeach","schedule"] },
-    { id:"leatherman", edited:"2026-12-05", cat:"Things", title:"Can I Follow Leatherman? I Hear He's Quite the Gardener",
-      quote:["Ask Leatherman. He will tell you. Sit down first."],
-      note:`Perfect is the enemy of done.`,
-      text:[
-        `The short answer is yes, and the Guide would encourage it. The long answer is that following Leatherman is a different thing from following Hunt, and the person who has tried both will tell you that they feel nothing alike. Hunt leads by the steepest and most indirect route available. Leatherman arrives where he is going, and you find that you have come along without noticing the walk.`,
-        `<div class="sec">The Gardener</div>`,
-        `What you have heard is true. Leatherman is quite the gardener, and the Guide means this in the full sense of the word. He tends the place. He knows which things want leaving alone and which rock not to take home (the Guide has a whole entry on this, <a href="#" data-open="rock">Can I Take This Rock Home?</a>), and he has never mistaken the one for the other. You will notice that he does not appear to be doing very much. This is what the best gardening looks like from the outside.`,
-        `<div class="sec">The Door</div>`,
-        `What you have heard about the Door is also true. Leatherman owns it. There are only three keys in the world that open the <a href="#" data-open="door">Door</a>, and one of them belongs to Leatherman, and to Leatherman alone. Not shared, not lent out, not left under a rock. The Guide does not say who holds the other two, and has never been tempted to.`,
-        `There is a quiet point here that is easy to miss. A door that opens at six and closes at six depends on somebody who can open it and close it. In a place that says it runs on trust, somebody had to be trusted with the key, and Leatherman is the one who was.`,
-        `And Leatherman did more than hold the key. He hung the Door himself. It came with him to the second Mind Garden, the one where they actually found the place. He had kept that old door for years without ever knowing what to do with it, and it sat waiting for something. Then he trusted Hunt enough to carry the real, physical door out there and hang it that very day, in the spot the two of them had picked together. The Guide thinks that's what trust looks like. It is a door, and it came out of someone's life and into the bush because a friend said yes.`,
-        `One more thing, and the Guide will be brief, because it's a secret. Hunt knew what the Door was for all along. He knew its intended purpose from the start, long before the old door was lifted off its hinges and carried into the bush. The Guide knows too, and neither of them is going to tell you. A good story doesn't give away its ending to people who haven't seen it yet. Hunt has form for this kind of knowing. He knew Jimmy Fridge needed a get-well-soon card before there was any way to know it, and that story is told in <a href="#" data-open="synchronicities">Synchronicities: Carl Jung and the Universe's Habit of Winking</a>. Go through the Door and find out.`,
-        `<div class="sec">The Slice</div>`,
-        `Now to the important part. The official Mind Garden slice is made by Leatherman's wife.`,
-        `The Guide has examined the slice, in the way the Guide examines most things, which is to say with respect and at some length. It is the best slice in existence for mind gardening. This is not an exaggeration and it is not marketing. The Guide has no particular standing to rank slices, and it ranks this one first anyway, because nothing it has been offered since has changed its mind.`,
-        `Here is the thing, and it is the whole point of this entry. The slice is not for sale, it is not left out on a table, and it is not handed over to people who walk up and ask for it. If you want some, at Mind Garden, you will have to go and find Leatherman. You will have to sit down. You will have to get to know him, which is not hard, since he is easy to talk to and has a few stories the Guide is not allowed to tell. And then, once the two of you have been talking long enough that it feels natural, you may ask him for a piece.`,
-        `He may say yes. The Guide cannot promise it. What the Guide can promise is that it will taste better because you waited for it, which is the oldest trick in the book and still the only one that works.`,
-        `A word on seconds. Eating more than your fair share of the Mind Garden slice has an intended effect. The Guide will not say what it is, here or anywhere else. That one is for asking about at the garden, in person, and the garden alone. It is also one to ask <b>before</b> you go back for more, never after. Nobody at Mind Garden should find anything out by surprise.`,
-        `<div class="sec">The Recipe</div>`,
-        `Nobody knows it. This includes <a href="#" data-open="neil">Neil</a> and it includes Hunt, who has been trying for some time. The recipe is hers, and the Guide has respectfully decided to keep it that way. If you ever find yourself in possession of it, you have either been trusted with something very serious or you have made a mistake, and in either case you should go and talk to her.`,
-        `<div class="sec">What to Do</div>`,
-        `<ul><li>Yes, you can follow Leatherman.</li><li>If you want to know the story of <a href="#" data-open="trench">Jonah's Pool</a> or <a href="#" data-open="trench">WWA</a>, ask him. The Guide has been told that it is not the Guide's to tell.</li><li>If you want the slice, sit down, talk, and wait. In that order.</li><li>If you find him on the trail, ask if he has found his clippers.</li></ul>`,
-        `<div class="short">The key is Leatherman's. The slice is his wife's. The recipe is nobody's.</div>`
-      ],
-      see:["door","schwechten","trench","rock","synchronicities"] },
     { id:"dyslexia", edited:"2026-11-25", cat:"Things", title:"Hlp, I'm Dslxc nd Cn't Rd. Cn I Stll Entr Wthot a Bk?",
       quote:["Ask a mtae. Cmoe in anawyy."],
       text:[
@@ -3092,12 +3067,12 @@ window.GUIDE = {
         `<div class="sec">The Card, Part Four: The Night Before</div>`,
         `Right. Here it is, and the Guide asks that you read this bit slowly.`,
         `The night before the card arrived, <b>Jimmy Fridge was knocked off his motorbike</b>. He got up, and, being Jimmy Fridge, he <b>turned up to work the next day</b> anyway. And when he sat down at his desk, there it was, finally, after three and a half weeks of wandering the one town between two small towns: <b>a get well soon card, sitting right there, on his desk</b>.`,
-        `Jimmy Fridge found it very funny. <a href="#" data-open="leatherman">Leatherman</a>, who was there, found it very funny. Hunt, who had been in the post office on the day, following a hunch he could not explain, and who had been quietly certain the whole time that it would turn up when it was needed, did not find it surprising at all.`,
+        `Jimmy Fridge found it very funny. Leatherman, who was there, found it very funny. Hunt, who had been in the post office on the day, following a hunch he could not explain, and who had been quietly certain the whole time that it would turn up when it was needed, did not find it surprising at all.`,
         `The Guide does not offer an explanation. It offers the facts: a card sent on a feeling, a delay with no known cause, and a delivery on the one day it mattered. Make up your own mind. Jung would have understood.`,
         `The Guide wishes Jimmy Fridge a very speedy recovery.`,
         `<div class="short">This one's for you, Jimmy Fridge, and free dog. Love, Hunt.</div>`
       ],
-      see:["microwave","closingsong","kernel","sandtalks","fortytwo","outofthewoods","leatherman"] },
+      see:["microwave","closingsong","kernel","sandtalks","fortytwo","outofthewoods"] },
     { id:"infinityhotel", edited:"2026-12-11", cat:"Things", title:"Please Stop Getting Hunt to Explain Infinity. He Has a Speech Injury and Might Actually Choke and Die",
       quote:["Sorry, we're full. Actually, hang on."],
       text:[
@@ -3283,7 +3258,7 @@ window.GUIDE = {
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`,
         `<div class="short">Thank you. You know who you are.</div>`
       ],
-      see:["kevin","substances","kholes","outofthewoods","leatherman"] },
+      see:["kevin","substances","kholes","outofthewoods"] },
     { id:"lostproperty", edited:"2026-11-15", cat:"Things", title:"Lost Property",
       text:[
         `<ul><li><b>Guitar pick</b></li><li><b>Sunglasses</b></li><li><b>Clippers</b></li><li><b>Time</b></li></ul>`,
@@ -3356,13 +3331,13 @@ window.GUIDE = {
           <li><b>A small hammock.</b> For resting, or dancing, at Mind Garden.</li>
           <li><b>Good hiking shoes, not boots.</b> A personal choice, and Hunt will defend it. The Guide notes only that a shoe that is comfortable at kilometre one is still comfortable at kilometre ten.</li>
           <li><b>Some lollies.</b> For morale. A small sugar hit at the right moment on a climb is worth more than a motivational speech.</li>
-          <li><b>His trail slice.</b> Packed with good intentions. In practice, he usually tries to grab the Mind Garden slice from <a href="#" data-open="leatherman">Leatherman</a> instead, which is the better slice, and which he has to ask for like everybody else.</li>
+          <li><b>His trail slice.</b> Packed with good intentions. In practice, he usually tries to grab the Mind Garden slice from Leatherman instead, which is the better slice, and which he has to ask for like everybody else.</li>
           <li><b>Donkey piss.</b> See <a href="#" data-open="donkeypiss">donkey piss</a>.</li>
           <li><b>Sambar slice.</b> Hunt makes it himself. He is not sure on the ingredients yet, so the Guide will not guess.</li>
           <li><b>Venison jerky.</b> Salty, chewy and made to last in a bag all day.</li>
         </ul>`
       ],
-      see:["leave","savealife","kevin","leatherman","donkeypiss"] },
+      see:["leave","savealife","kevin","donkeypiss"] },
     { id:"hiredmower", edited:"2026-11-18", cat:"Things", title:"So I've Hired Hunt's Mower. What Next?",
       text:[
         `Don't panic. And, before anything else, <b>well done</b>.`,
@@ -3385,7 +3360,7 @@ window.GUIDE = {
         `When you have worked it out, <b>email Hunt</b>. Put your binary answer in the subject line, and put your Z33 booking reference in the message, because the reference is how he will know it was really you. He will deliver your reward <b>by hand</b>, for being so awesome.`,
         `<div class="short">The mower, the printer and the puzzle all have the same answer. You get out of them exactly as much as you put in.</div>`
       ],
-      see:["leatherman","rock"] },
+      see:["rock"] },
     { id:"tankpump", edited:"2026-11-15", cat:"Things", title:"How to Buy a 10,000 Litre Tank and a Single Phase Pump",
       quote:["Water is heavy, and everything about it is expensive to move."],
       text:[
@@ -3486,7 +3461,7 @@ window.GUIDE = {
         `<i>But never tell Tim from Tim's Reptile Kingdom that if you see him at Mind Garden.</i>`,
         `<div style="margin:14px 0;padding:10px 16px;border-left:3px solid var(--ink);background:#f7f4ee;font:italic 16px/1.7 Georgia,serif">“I love you Tim from Tim's Reptile Kingdom and always will.”<div style="font:12px/1.5 Georgia,serif;opacity:.7;margin-top:4px;font-style:normal">Hunt</div></div>`
       ],
-      see:["reptilekingdom","leatherman","panopticon","mirror"] },
+      see:["reptilekingdom","panopticon","mirror"] },
     { id:"garyloiters", edited:"2026-11-17", cat:"Things", title:"Why Is Gary Always Loitering Around Tim's Reptile Kingdom?",
       text:[
         `Don't panic. The Guide gets asked this more than almost anything else, and would like to begin with an admission: it has been looking into it for some time, and it has got nowhere.`,
@@ -5676,7 +5651,7 @@ window.GUIDE = {
         `The Guide has been asked to make this part heavy, so it will.`,
         `Some of the symptoms are vicious. They are not an inconvenience or a bad mood. They arrive without asking and take the day, and on the worst ones there is nothing to do but ride them out. The Guide will not list them, because they are his to list, but it will say that "vicious" is the right word and the Guide has not chosen it lightly.`,
         `That is why, sometimes, Hunt wants to come to your events and cannot. He wants to be there. He has built the thing, he loves the people in it, and he would be at every one of them if he could. When he is not, it is for a good reason, and it is not a lack of care. It is the opposite. Please do not take it personally, and please do not ask him to explain.`,
-        `And the Door will not be left shut. Hunt plans to always make it, but if he cannot, there are <b>three keys</b> into Mind Garden and three custodians to hold them. Hunt holds one and <a href="#" data-open="leatherman">Leatherman</a> holds one. The third goes to whoever can <a href="mower.html">book Hunt's mower</a>, even once, and in doing so finds out <a href="#" data-open="secret">the secret to life</a>, even once. So, for the next ten years, the Door will be open on the dates, with or without him.`,
+        `And the Door will not be left shut. Hunt plans to always make it, but if he cannot, there are <b>three keys</b> into Mind Garden and three custodians to hold them. Hunt holds one and Leatherman holds one. The third goes to whoever can <a href="mower.html">book Hunt's mower</a>, even once, and in doing so finds out <a href="#" data-open="secret">the secret to life</a>, even once. So, for the next ten years, the Door will be open on the dates, with or without him.`,
         `It has also cost him moments he can never have back. He missed a lot of family moments early on: the birthdays, the dinners, the ordinary evenings that nobody thinks of as precious until they have gone. There is no good way to write that sentence, and the Guide will not try to make it better than it is.`,
         `And there were the early mornings. Many, many hours of them, before the light, alone, letting the tears do the healing. Nobody was watching and nobody clapped. That is the part of the story that does not appear in the diary, and it is perhaps the part the diary was for.`,
         `If you want to understand why the Guide says the day has to end, and why that is a kindness and not a cruelty, go and read <a href="#" data-open="closingsong">why there is a closing song</a>. It is about all good things coming to an end, and that none of them are lost for having ended. A man who has sat in the dark until morning understands that better than most.`,
