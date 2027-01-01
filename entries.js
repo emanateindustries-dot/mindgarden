@@ -138,7 +138,6 @@ window.GUIDE = {
         `<div class="sec">What This Means for You</div>`,
         `Every time you have said <i>one sec,</i> you have been working for them. Every time you have refreshed the page, stood in the queue, or decided to leave it until after lunch, you have been, in a small and unpaid way, a puppet. The Guide does not say this to upset you. The Guide is simply pointing out that the puppets have been very good at their jobs and that you have been very good at yours.`,
         `There is one known defence. A wasted hour is an hour you did not choose, and the lever only works on those. An hour you spend <b>on purpose</b>, on a hill, for no reason anyone can defend, with your phone off and your boots wet, is an hour the puppets cannot touch. They do not know what to do with it. They have been seen standing around it in a circle, whispering.`,
-        `This is also why <a href="#" data-open="door">the Door</a> has a closing time. It is the only thing in the whole universe that does, and the puppets regard it as showing off.`,
         `<div class="sec">Consulted Experts</div>`,
         `<a href="#" data-open="hardworkingman"><b>Wombat</b></a> listened to the whole thing without a word and then said, "Fuckin' socks. Fuckin' socks, mate. I've got a whole drawer of the cunts." He then went inside to have a look at the drawer. He has not said whether he came back the same size.`,
         `<a href="#" data-open="rubenqubit"><b>Ruben Von Qubit</b></a> answered with a riddle, and the Guide has written it down exactly: <i>"Where do the missing ones go?"</i> He did not say he meant it as a riddle. The Guide has chosen to take it as one, because the alternative is that he was asking.`,
@@ -146,7 +145,7 @@ window.GUIDE = {
         `The Guide went to the sock drawer the next morning to check. It is a very ordinary drawer. One sock near the back was facing the wall, and the Guide is almost certain that it had not been facing the wall the night before. The Guide closed the drawer quietly, and has been polite to the laundry ever since.`,
         `On the matter of how long this entry took to write, the Guide has been asked to say nothing, and would like to add that it is, somehow, still the same moment.`
       ],
-      see:["horsepower","door","hardworkingman","rubenqubit"] },
+      see:["horsepower","hardworkingman","rubenqubit"] },
     { id:"buying", edited:"2026-12-06", cat:"Things", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
       quote:["You didn't pack it, dumbass."],
       text:[
