@@ -88,7 +88,7 @@ window.GUIDE = {
         "<b>The only clue:</b> Mind Garden is near the public toilet."
       ],
       see:["gully"] },
-    { id:"horsepower", edited:"2027-01-01", cat:"Things", title:"One Horsepower Is Not One Horse, and Neither Are You: Mind Garden 2027",
+    { id:"horsepower", edited:"2027-01-01", cat:"Things", title:"A Horse Is Six Horses in a Horse Costume, So How Many of Me Just Walked Through the Door?",
       quote:["Nothing means anything. Make it make sense."],
       text:[
         `<div class="short">A horse does not contain one horse of power. A horse contains, on average, five to six horses. The Guide would like you to sit with that before the Door opens.</div>`,
@@ -111,7 +111,7 @@ window.GUIDE = {
         `<div class="sec">Consulted Experts</div>`,
         `<a href="#" data-open="hardworkingman"><b>Wombat</b></a> was asked for his view and said, and the Guide is quoting, "Fuck, so there's six of me, fuck, and not one of the cunts is pulling the fuckin' mower." The Guide considers this the most accurate summary of the situation.`,
         `<a href="#" data-open="rubenqubit"><b>Ruben Von Qubit</b></a> replied in a riddle, as always, and the Guide has written it down exactly: <i>"What has six horses in it, and nobody on its back?"</i> The Guide has thought about this for many hours and it believes the answer is <b>you, at 17:59.</b> Ruben has not confirmed this. He never does. He just looks at you like he has already lost and won.`,
-        `<div class="sec">Mind Garden 2027: Rules of Engagement</div>`,
+        `<div class="sec">Rules of Engagement</div>`,
         `<ul><li><b>Count yourselves at the Door.</b> All of you. Out loud. Agree on a number.</li><li><b>Do not let the sixth one drive.</b> If you find yourself doing something brave, stupid and beautiful, it was the sixth. Let it. Then take the keys back.</li><li><b>The horse is not a unit of measurement.</b> The garden does not run on horsepower. It runs on whoever turns up.</li><li><b>If you find a horse, do not look inside it.</b> The Guide mentions this only because somebody already did.</li></ul>`,
         `<div class="sec">The Point</div>`,
         `Nobody knows how many of them they are. That is the whole of the garden, and the whole of the year, and very possibly the whole of the horse. Walk in as one, and find out how many you brought.`,
