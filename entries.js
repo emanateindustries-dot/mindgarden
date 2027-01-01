@@ -301,14 +301,14 @@ window.GUIDE = {
         `Do not show Hunt that you donated. He does not actually care whether you did or not. Give quietly. That is a universal rule, and it applies to everything, not just this. You will understand why after enough Mind Gardens.`,
         `<div class="short">I love every single one of you, so so much. &mdash; Hunt</div>`
       ],
-      see:["closingsong","hunt","beginners"] },
+      see:["closingsong","beginners"] },
     { id:"door", edited:"2026-12-06", cat:"Places", title:"The Door", pin:"door", pins:[[53.8,91.6]],
       quote:["Mind Garden. Door."],
       text:[
         `Most doors are there to keep things out. This one exists to let you in, which makes it, in the opinion of the Guide, either the most generous door in the galaxy or the most suspicious. Possibly both. It is an ornate door, with multiple locks and a collection of old trinkets, and it stands at the top of the property, where the day begins.`,
         `<div class="sec">Opening and Closing</div>`,
         `Hunt opens the Door to Mind Garden at <b>06:00</b>, and closes it at <b>18:00</b>. We walk through together at the start, and Hunt leaves <b>both doors open for the duration of the day</b>. There is a second door, right next to the Mind Garden entry, and it is our exit for the day. Between the two is everything else.`,
-        `Running late? You are still welcome. People may attend Mind Garden late, and the doors stay open for them. Come through whenever you arrive, follow the music in (see: Following Hunt), and be back through before 18:00, or you lose Mind Garden. See: the Door of Losers.`,
+        `Running late? You are still welcome. People may attend Mind Garden late, and the doors stay open for them. Come through whenever you arrive, follow the music in, and be back through before 18:00, or you lose Mind Garden. See: the Door of Losers.`,
         `<div class="sec">The Right to Carve</div>`,
         `Everyone who passes through the Door has the right to carve their name into it. This is not a courtesy. It is a right, granted by the Door itself, and exercised by every guest who has ever made it through. Bring a steady hand and a good sense of where you want to be remembered.`,
         `<div class="sec">The One Rule of Carving</div>`,
@@ -321,7 +321,7 @@ window.GUIDE = {
         `<div class="sec">A Living Art Piece</div>`,
         `The Door is never finished. As the place changes, grows and evolves, so does the Door: a slow, ongoing, living art piece, made by everyone who has walked through it, and added to every time they do. It has no artist, only authors. The Guide considers this the correct way to make a door.`
       ],
-      see:["rules","losers","hunt","gully"] },
+      see:["rules","losers","gully"] },
     { id:"gully", edited:"2026-12-06", cat:"Places", title:"Mind Garden", pin:"gully", pins:[[40.3,80.0]],
       quote:["The hardest bloody place to find on the property."],
       text:[
@@ -584,43 +584,6 @@ window.GUIDE = {
       see:["schwechten","leave","losers"] },
 
     /* ================= THINGS ================= */
-    { id:"hunt", edited:"2026-12-05", cat:"Things", title:"Following Hunt",
-      quote:["Hunt will start at the door at 6 am. People are welcome to follow me into Mind Garden, but Mind Garden is so hard to find even Hunt misses it at times."],
-      text:[
-        `Every expedition needs a leader. Every leader needs a plan. Hunt has the first, and takes a relaxed and deeply personal view of the second.`,
-        `<div class="sec">The Plan</div>`,
-        `Hunt starts at the Door at <b>06:00</b>. From there he heads for Mind Garden by the shortest route he knows, which is also, by any ordinary standard, the hardest, steepest and most indirect route available. You are welcome to follow. He knows these hills better than anyone alive. Whether this helps you is a separate question.`,
-        `<div class="sec">A Note on Reliability</div>`,
-        `Mind Garden is so hard to find that even Hunt misses it at times. The Guide regards this as an honest feature rather than a flaw. A guide who occasionally walks straight past the destination is simply the most accurate possible description of the destination.`,
-        `<div class="sec">If You're Late</div>`,
-        `Late? Then follow the music in. Mind Garden has a sound, and once it's going, it carries. Music stops at 12:00. After that, nobody knows, including us. Be warned that following sound through thick bush is a skill, and the bush has opinions about it.`,
-        `<div class="sec">The Residents</div>`,
-        `Mind Garden is beautiful. It is also a wild place, and its residents were not consulted about your itinerary. There is a clear and known danger on the property, and it comes in several forms:`,
-        `<ul>
-          <li><b>Kevin</b>, the red-bellied black snake. See his entry. Kevin has relatives: tiger snakes, brown snakes and copperheads also live in this part of Victoria. Nearly all Victorian snakes are venomous. None of them want anything to do with you.</li>
-          <li><b>Eagles and hawks.</b> Overhead, with an excellent view of you. Keep well clear of any nest.</li>
-          <li><b>Victorian funnel-web spiders.</b> A relative of the famous Sydney funnel-web, living in silk-lined burrows in the ground, ferns, stumps and tree trunks. Best treated with respect, and a bandage if it goes wrong.</li>
-          <li><b>Scorpions.</b> Under bark, logs and rocks. Small, and sulky.</li>
-          <li><b>Ants.</b> Bull ants in particular, who regard your ankle as a personal insult. Some people are seriously allergic to stings.</li>
-          <li><b>Everything else.</b> Redbacks, centipedes, wasps and bees, falling branches, heat, steep ground, and tired legs at the end of the day.</li>
-        </ul>`,
-        `<div class="sec">What To Do About It</div>`,
-        `<ol>
-          <li>Long pants and sturdy boots. Walk with a bit of noise: most snakes and many other creatures will retreat when they hear you coming.</li>
-          <li>Look before you put hands or feet anywhere you can't see. Logs, rocks, tree stumps and hollows are homes.</li>
-          <li>Check the tree before you clip your hammock to it, and check your boots before you put them back on.</li>
-          <li>Look, don't touch, and don't try to be a hero. If you see something, back away and tell the others.</li>
-        </ol>`,
-        `<b>If someone is bitten:</b>`,
-        `<ul>
-          <li><b>Snake or funnel-web spider:</b> keep them completely still, call <b>000</b>, and apply a pressure bandage over the bite and up the limb. Splint the limb. Don't wash the bite.</li>
-          <li><b>Redback or other spiders:</b> wash the area and apply a cold pack for 15 minutes or more, and get medical help. No bandage for these.</li>
-          <li><b>Ants, scorpions, wasps and bees:</b> cold pack on the sting. Trouble breathing or a swelling face or throat means <b>000</b>.</li>
-          <li><b>Never</b> cut a bite or use a tourniquet.</li>
-        </ul>`,
-        `Poisons Information: <b>13 11 26</b>. The Guide is not a doctor and nor, for the record, is Hunt.`
-      ],
-      see:["find","gully","kevin"] },
     { id:"schedule", edited:"2026-12-11", cat:"Things", title:"Why Keeping to a Schedule Is Important",
       note:`one last pass and add in a trap or key`,
       quote:["Do not ask Hunt. Not once. He is busy keeping to it."],
@@ -705,7 +668,7 @@ window.GUIDE = {
         `Just don't expect applause for the blind week. The applause comes later, mostly from people you haven't met yet, and the good ones from the old days will show up quietly and stay. Keep those.`,
         `<i>Hide. Rub. Shed. Pay the bill. <b>Check.</b></i>`
       ],
-      see:["kevin","hunt","door","leatherman"] },
+      see:["kevin","door","leatherman"] },
     { id:"tusko", edited:"2026-12-18", cat:"Things", title:"Tusko the elephant",
       quote:["He was the biggest subject in the study and the only one who did not get a say."],
       text:[
@@ -835,7 +798,7 @@ window.GUIDE = {
       quote:["Ask Leatherman. He will tell you. Sit down first."],
       note:`Perfect is the enemy of done.`,
       text:[
-        `The short answer is yes, and the Guide would encourage it. The long answer is that following Leatherman is a different thing from following <a href="#" data-open="hunt">Hunt</a>, and the person who has tried both will tell you that they feel nothing alike. Hunt leads by the steepest and most indirect route available. Leatherman arrives where he is going, and you find that you have come along without noticing the walk.`,
+        `The short answer is yes, and the Guide would encourage it. The long answer is that following Leatherman is a different thing from following Hunt, and the person who has tried both will tell you that they feel nothing alike. Hunt leads by the steepest and most indirect route available. Leatherman arrives where he is going, and you find that you have come along without noticing the walk.`,
         `<div class="sec">The Gardener</div>`,
         `What you have heard is true. Leatherman is quite the gardener, and the Guide means this in the full sense of the word. He tends the place. He knows which things want leaving alone and which rock not to take home (the Guide has a whole entry on this, <a href="#" data-open="rock">Can I Take This Rock Home?</a>), and he has never mistaken the one for the other. You will notice that he does not appear to be doing very much. This is what the best gardening looks like from the outside.`,
         `<div class="sec">The Door</div>`,
@@ -855,7 +818,7 @@ window.GUIDE = {
         `<ul><li>Yes, you can follow Leatherman.</li><li>If you want to know the story of <a href="#" data-open="trench">Jonah's Pool</a> or <a href="#" data-open="trench">WWA</a>, ask him. The Guide has been told that it is not the Guide's to tell.</li><li>If you want the slice, sit down, talk, and wait. In that order.</li><li>If you find him on the trail, ask if he has found his clippers.</li></ul>`,
         `<div class="short">The key is Leatherman's. The slice is his wife's. The recipe is nobody's.</div>`
       ],
-      see:["door","schwechten","trench","hunt","rock","synchronicities"] },
+      see:["door","schwechten","trench","rock","synchronicities"] },
     { id:"dyslexia", edited:"2026-11-25", cat:"Things", title:"Hlp, I'm Dslxc nd Cn't Rd. Cn I Stll Entr Wthot a Bk?",
       quote:["Ask a mtae. Cmoe in anawyy."],
       text:[
@@ -913,7 +876,7 @@ window.GUIDE = {
         `Neil looked up from his tea. He put the cup down, slowly, onto the table, on top of something that was clearly very important. He looked at the Guide for what felt like several minutes. Then he took a breath, and said:`,
         `<p style="font-size:22px;letter-spacing:.3em;margin-top:18px">&ldquo;Well, it's&hellip;</p>`
       ],
-      see:["neil","hunt","trench"] },
+      see:["neil","trench"] },
     { id:"butterfly89", edited:"2026-12-05", cat:"Things", title:"The Number 89 Butterfly",
       quote:["Nobody told the butterfly. It has been wearing a number for millions of years."],
       text:[
@@ -987,7 +950,7 @@ window.GUIDE = {
         `<div class="sec">What Mind Garden Is</div>`,
         `Mind Garden is about walking into the bush scared, with almost no plan. <b>Facing the fear is the core lesson Mind Garden teaches.</b> Neil can teach you a great deal, and he will do it gently, in comfort. Mind Garden will teach you something else, and it will do it somewhere uphill.`
       ],
-      see:["gully","find","hunt"] },
+      see:["gully","find"] },
     { id:"neilwild", edited:"2026-11-14", cat:"Things", title:"I've Encountered Neil in the Wild",
       quote:["Sightings are rare. Sightings of Neil standing still are rarer."],
       text:[
@@ -1796,7 +1759,7 @@ window.GUIDE = {
         `<div class="sec">Answer to the Question</div>`,
         `What the fuck is the pyramids? Nobody here knows. Possibly tombs. Possibly, if you go with the man on the internet, a very large garden centre.`
       ],
-      see:["trench","schwechten","hunt"] },
+      see:["trench","schwechten"] },
     { id:"angkor", edited:"2026-11-27", cat:"Things", title:"Actually Fuck the Pyramids this is way cooler",
       quote:["The Guide has nothing against the pyramids. It simply has a better one, and nobody ever talks about it."],
       text:[
@@ -1857,7 +1820,7 @@ window.GUIDE = {
         `Making a thinking rock takes enormous amounts of electricity and water, and the data centres that run the largest models are some of the heaviest loads on the grid. The sand is thinking hard, and somebody is paying the power bill. A person who is serious about this should hold the awe and the worry at the same time, the way you do on a good walk in the bush.`,
         `<div class="short">We found the stuff on the beach that was best at being a switch, and we are still working out what we have asked it to do.</div>`
       ],
-      see:["kernel","hunt","rabbitholes","fortytwo"] },
+      see:["kernel","rabbitholes","fortytwo"] },
     { id:"kernel", edited:"2026-12-11", cat:"Things", title:"The Kernel",
       quote:["Free to use, free to change, free to share."],
       text:[
@@ -1878,7 +1841,7 @@ window.GUIDE = {
         `Like Linux, nobody owns it and everyone adds to it. You did not start it, and you will not finish it. You get your turn at the tip, so write something worth keeping for whoever comes after.`,
         `<div class="short">A kernel is the seed at the middle of the thing. You are at the growing end of it, right now.</div>`
       ],
-      see:["hunt","fortytwo","rabbitholes"] },
+      see:["fortytwo","rabbitholes"] },
     { id:"dolphins", edited:"2026-11-15", cat:"Things", title:"Why Dolphins Might Be Smarter Than the Sand Humans Made Think",
       quote:["The dolphin was never asked to think. It just did."],
       text:[
@@ -1990,7 +1953,7 @@ window.GUIDE = {
         `A man who has been through something and has decided to turn it into a place for other people. The Guide's quiet engine is the dedication to Neil, the bush block and a son who sent a property to his father and was listened to. Everything funny in this book is standing on top of that, and I think that he knows it.`,
         `<div class="short">He is not building a festival. He is building a door, and he is holding it open for whoever needs one.</div>`
       ],
-      see:["sandtalks","hunt","dedication","neil","sober","outofthewoods","savealife","bowbible","goodshit2026","spiders","listeningroom","hardworkingman","artistfund","musictaste"] },
+      see:["sandtalks","dedication","neil","sober","outofthewoods","savealife","bowbible","goodshit2026","spiders","listeningroom","hardworkingman","artistfund","musictaste"] },
     { id:"rubenqubit", edited:"2026-11-27", cat:"Things", title:"Ruben Von Qubit",
       quote:["He writes nothing down. You have to be there."],
       text:[
@@ -3067,7 +3030,7 @@ window.GUIDE = {
       text:[
         `It happens to the best of travellers. The alarm went off, you negotiated with it, and you lost. The Guide is not going to lecture you. You are still welcome. People may attend Mind Garden late, and the doors stay open for them.`,
         `<div class="sec">What You Can Still Do</div>`,
-        `Come through whenever you arrive, and follow Hunt's trail in. See <a href="#" data-open="hunt">Following Hunt</a> for how that goes. Take your time, drink your water, and keep your buddy close, because it is a lot harder to find your own way in at 10:00 than at 06:00.`,
+        `Come through whenever you arrive, and follow Hunt's trail in. Take your time, drink your water, and keep your buddy close, because it is a lot harder to find your own way in at 10:00 than at 06:00.`,
         `<div class="sec">The Music</div>`,
         `Here is the part nobody likes. <b>You cannot actually get music in unless you arrive early and walk in with Hunt.</b> That is the only way it goes in. Nobody carries a speaker in behind him later on, because it does not work, and the Guide would be very grateful if you did not try. If you turn up late, you are coming in without your own sound. You can still hear Hunt's, if it carries. Headphones are fine, and the rest is up to the bush.`,
         `<div class="sec">The Clock Does Not Care</div>`,
@@ -3075,7 +3038,7 @@ window.GUIDE = {
         `<div class="sec">Next Time</div>`,
         `Set two alarms. Put one across the room. Go to bed at a sensible time the night before. Come early, walk in with Hunt, and bring a hammock. Everything is better with the music, and the music is only there for the people who showed up for it.`
       ],
-      see:["hunt","losers","door","beginners"] },
+      see:["losers","door","beginners"] },
     { id:"whynot", edited:"2026-12-06", cat:"Things", title:"Why Deep Thought Was Wrong",
       quote:["The question is still missing. The answer is at the bottom, and you will have to read all of this to get there."],
       text:[
@@ -3315,7 +3278,7 @@ window.GUIDE = {
         `A claim counts for more when it costs the speaker something to make it. Rabbits dig easily in loose sandy or loamy ground and badly in heavy wet clay. Ten sources that all got the story from the same place are really only one source. The does do much of the work, especially when they are getting ready to breed. Doubt works best as a dial and not a switch, so hold your beliefs as percentages. A pregnant doe digs a short dead-end burrow of her own, called a stop, away from the main warren. When a good new reason turns up, move the number a little and not all the way. She lines the nest at the end of it with grass and with fur pulled from her own belly. A cynic who rejects everything is as lazy as the person who accepts everything. When she leaves she plugs the entrance with soil so that nothing can find the nest.`,
         `The strongest trap is looking only for the things that agree with what you already think. In 1859 Thomas Austin released 24 rabbits near Winchelsea in Victoria. When a belief makes you feel clever, treat that feeling as a warning and not as proof. Their descendants went on to dig warrens across most of the continent. Argue the other side as well as the person who holds it, and see whether your view survives. Farmers fight them by ripping warrens with a tractor tine, which collapses the tunnels. Extraordinary claims require extraordinary evidence, as Carl Sagan put it. That only works if every single entrance is found. So weigh it all, keep your doubt in proportion, and stay willing to change your mind. A warren that survives is simply reopened and used again by the next generation of rabbits.`
       ],
-      see:["whatnottoread","moldavite","jonahfactorial","hunt"] },
+      see:["whatnottoread","moldavite","jonahfactorial"] },
     { id:"savealife", edited:"2026-12-11", cat:"Things", title:"How to Save a Life (and How to Actually Save One)",
       quote:["By the book."],
       text:[
@@ -3355,13 +3318,13 @@ window.GUIDE = {
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`,
         `<div class="short">Thank you. You know who you are.</div>`
       ],
-      see:["kevin","substances","kholes","hunt","outofthewoods","leatherman"] },
+      see:["kevin","substances","kholes","outofthewoods","leatherman"] },
     { id:"lostproperty", edited:"2026-11-15", cat:"Things", title:"Lost Property",
       text:[
         `<ul><li><b>Guitar pick</b></li><li><b>Sunglasses</b></li><li><b>Clippers</b></li><li><b>Time</b></li></ul>`,
         `<div class="short">If you find any of these, do not remove them. Only graffiti on them.</div>`
       ],
-      see:["rules","hunt"] },
+      see:["rules"] },
     { id:"blackandwhite", edited:"2026-11-28", cat:"Things", title:"Black and White",
       quote:["Belief is what's left when the evidence has gone home.","The universe has never once checked whether you were ready."],
       text:[
@@ -3434,7 +3397,7 @@ window.GUIDE = {
           <li><b>Venison jerky.</b> Salty, chewy and made to last in a bag all day.</li>
         </ul>`
       ],
-      see:["hunt","leave","savealife","kevin","leatherman","donkeypiss"] },
+      see:["leave","savealife","kevin","leatherman","donkeypiss"] },
     { id:"hiredmower", edited:"2026-11-18", cat:"Things", title:"So I've Hired Hunt's Mower. What Next?",
       text:[
         `Don't panic. And, before anything else, <b>well done</b>.`,
@@ -3457,7 +3420,7 @@ window.GUIDE = {
         `When you have worked it out, <b>email Hunt</b>. Put your binary answer in the subject line, and put your Z33 booking reference in the message, because the reference is how he will know it was really you. He will deliver your reward <b>by hand</b>, for being so awesome.`,
         `<div class="short">The mower, the printer and the puzzle all have the same answer. You get out of them exactly as much as you put in.</div>`
       ],
-      see:["hunt","leatherman","rock"] },
+      see:["leatherman","rock"] },
     { id:"tankpump", edited:"2026-11-15", cat:"Things", title:"How to Buy a 10,000 Litre Tank and a Single Phase Pump",
       quote:["Water is heavy, and everything about it is expensive to move."],
       text:[
@@ -3509,7 +3472,7 @@ window.GUIDE = {
         `<div class="sec">The Short Version</div>`,
         `Decide what the water is for. Buy a certified round poly tank of about 10,000 litres. Build the base properly. Check the shire's rules, then match a single-phase pump to your flow and head, with a pressure switch, run-dry protection and a pressure vessel. Have a plumber do the connections, and then enjoy the sound of a full tank, which is the sound of a very large quiet argument you have won against the dry.`
       ],
-      see:["hunt","huntpacks"] },
+      see:["huntpacks"] },
     { id:"reptilekingdom", edited:"2026-12-06", cat:"Things", title:"Tim's Reptile Kingdom",
       quote:["The block was theirs first."],
       text:[
@@ -5858,7 +5821,7 @@ window.GUIDE = {
         `<div class="sec">Respect Your Dose</div>`,
         `Zero is a dose, and the Guide respects it completely. It is the ultimate form of respect for Mind Garden.`
       ],
-      see:["substances","beginners","hunt"] },
+      see:["substances","beginners"] },
     { id:"beerhole", edited:"2026-11-16", cat:"Things", title:"HELP I'VE PUT TOO MANY BEERS IN MY BEER HOLE NOW MY LIFE'S RUINED",
       quote:["Not why the addiction. Why the pain."],
       text:[
@@ -6047,7 +6010,7 @@ window.GUIDE = {
         `Go and find your own people and tell them. If you can, ring your dad. If you cannot, say it somewhere quiet, out loud. Thank whoever it was that believed in a wild idea of yours when they had every reason not to.`,
         `<div class="short">Thank you, Dad. For listening to your unhinged son, and for buying the property. &mdash; Hunt</div>`
       ],
-      see:["closingsong","cantbuy","money","hunt"] },
+      see:["closingsong","cantbuy","money"] },
     { id:"closingsong", edited:"2026-12-24", cat:"Things", title:"Why There Is a Closing Song, and Why It Matters",
       quote:["All good things have to come to an end."],
       text:[
@@ -6086,7 +6049,7 @@ window.GUIDE = {
         `If you need help understanding why, the Guide has only one piece of advice: do more Mind Gardens. You will eventually get it. Hunt did, on his first run through, when he discovered it. He did not get it from someone telling him. He got it from being there when it ended. You will too.`,
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`
       ],
-      see:["rules","beginners","hunt","savealife"] },
+      see:["rules","beginners","savealife"] },
     { id:"secret", edited:"2026-12-06", cat:"Things", title:"The Secret to Life",
       text:[`<div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;margin:0 -22px 10px;padding:10px 22px;background:var(--paper);border-bottom:1px solid var(--line);font:700 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)"><span>Easy way out</span><button onclick="closeSheet()" aria-label="Close" style="width:32px;height:32px;border-radius:50%;border:0;background:#e9e7df;font-size:20px;line-height:1;color:var(--ink)">&times;</button></div>`,`It begins with being able to <a href="mower.html">hire Hunt's mower</a>. The Guide can only report that Hunt lets absolutely anyone use his mower, that it is a totally free service, and that he takes a keen interest in who does. It is all booked through the app, because it is such a good community service. And the final answer is at the footnote of this page.`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`],
       see:[] },
