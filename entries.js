@@ -88,7 +88,7 @@ window.GUIDE = {
         "<b>The only clue:</b> Mind Garden is near the public toilet."
       ],
       see:["gully"] },
-    { id:"horsepower", edited:"2027-01-01", cat:"Things", title:"A Horse Is Six Horses in a Horse Costume, So How Many of Me Just Walked Through the Door?",
+    { id:"horsepower", edited:"2027-01-01", cat:"Things", title:"If Nothing Means Anything, Does Nothing Mean Itself? I Asked Nothing and Got a Reply Addressed to Someone Else",
       quote:["Nothing means anything. Make it make sense."],
       text:[
         `<div class="short">A horse does not contain one horse of power. A horse contains, on average, five to six horses. The Guide would like you to sit with that before the Door opens.</div>`,
