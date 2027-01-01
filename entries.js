@@ -817,23 +817,6 @@ window.GUIDE = {
         `Everything else can wait. You have a map, some water, some company, a very good view and some epic trail snacks to share with those around you. <b>Maybe we should panic. Then breathe, and have a snack.</b>`
       ],
       see:["kevin","find"] },
-    { id:"fortytwo", edited:"2026-11-25", cat:"Things", title:"42",
-      quote:["The answer is 42. This is not up for debate. The question, on the other hand, is."],
-      text:[
-        `Somebody will ask you what the answer is. They always do. They will ask it at the Door, in the Trench, or just after Kevin, and they will ask it as if you had it on you. You do. It is 42.`,
-        `<div class="sec">What the Number Means</div>`,
-        `Forty-two is the answer to the Ultimate Question of Life, the Universe and Everything. It has been worked out. It has been checked. By all accounts it is correct, and the Guide has no reason to doubt it. The Guide would like you to take a moment with that, because most people have spent their entire lives believing the answer to everything was going to be bigger.`,
-        `<div class="sec">Where You Will See It</div>`,
-        `Everywhere, once you start looking. Count the entries in the Guide. Count your steps from the Door to the first gully. Count the number of times someone tells you "it's not far now". The Guide has counted them all, and the total is always suspiciously close.`,
-        `<div class="sec">What Hunt Says</div>`,
-        `Hunt says that he has been hanging out with Neil for a lifetime, and has put a lot of thought into this. He has found that if you ask Neil what 42 means, Neil will answer straight away, without a pause. It is a very good answer. Hunt will not repeat it. Hunt says you had to be there.`,
-        `<div class="sec">The Difficulty</div>`,
-        `The difficulty with 42 is not the answer. It is that nobody, at any point in the history of the universe, has been entirely sure what the question was. It is an inconvenient detail. It means that every person who has ever got to the end of the day, lain down in the sand at the bottom of the Trench, looked up and thought "oh, <i>that's</i> it" has been working with half the information.`,
-        `So the Guide did what any serious guide would do. It went to Neil, in the middle of the afternoon, at the house, with the piano going in the background, and asked him directly. It said: <i>Neil, if the answer is 42, what is the question?</i>`,
-        `Neil looked up from his tea. He put the cup down, slowly, onto the table, on top of something that was clearly very important. He looked at the Guide for what felt like several minutes. Then he took a breath, and said:`,
-        `<p style="font-size:22px;letter-spacing:.3em;margin-top:18px">&ldquo;Well, it's&hellip;</p>`
-      ],
-      see:["neil","trench"] },
     { id:"butterfly89", edited:"2026-12-05", cat:"Things", title:"The Number 89 Butterfly",
       quote:["Nobody told the butterfly. It has been wearing a number for millions of years."],
       text:[
@@ -859,7 +842,7 @@ window.GUIDE = {
         `You will not find one on the block. They are Neotropical, and the block is in Gippsland, which has plenty of butterflies and no eighty-eights. The Guide has checked the entire place, mostly by accident, and it is a disappointment to report that every butterfly out here is wearing nothing but its own colours. If you are ever in the right forest in the right continent, look for a small black butterfly with a blue band. Wait for it to land. Wait for it to fold its wings. Then tilt your head. It does not matter which way. The point is that you looked.`,
         `<div class="short">Somewhere in the Americas a butterfly is sitting on a leaf with 89 on its back and no idea. This is as close as the Guide can get to a religion.</div>`
       ],
-      see:["fortytwo","rubenqubit","synchronicities"] },
+      see:["rubenqubit","synchronicities"] },
     { id:"kevin", edited:"2026-11-25", cat:"Things", title:"What to Do If You Find Yourself Running Into Kevin", pins:[[43.3,33.6],[43.4,52.8]],
       quote:["Kevin sighted."],
       text:[
@@ -1770,7 +1753,7 @@ window.GUIDE = {
         `Making a thinking rock takes enormous amounts of electricity and water, and the data centres that run the largest models are some of the heaviest loads on the grid. The sand is thinking hard, and somebody is paying the power bill. A person who is serious about this should hold the awe and the worry at the same time, the way you do on a good walk in the bush.`,
         `<div class="short">We found the stuff on the beach that was best at being a switch, and we are still working out what we have asked it to do.</div>`
       ],
-      see:["kernel","rabbitholes","fortytwo"] },
+      see:["kernel","rabbitholes"] },
     { id:"kernel", edited:"2026-12-11", cat:"Things", title:"The Kernel",
       quote:["Free to use, free to change, free to share."],
       text:[
@@ -1791,7 +1774,7 @@ window.GUIDE = {
         `Like Linux, nobody owns it and everyone adds to it. You did not start it, and you will not finish it. You get your turn at the tip, so write something worth keeping for whoever comes after.`,
         `<div class="short">A kernel is the seed at the middle of the thing. You are at the growing end of it, right now.</div>`
       ],
-      see:["fortytwo","rabbitholes"] },
+      see:["rabbitholes"] },
     { id:"dolphins", edited:"2026-11-15", cat:"Things", title:"Why Dolphins Might Be Smarter Than the Sand Humans Made Think",
       quote:["The dolphin was never asked to think. It just did."],
       text:[
@@ -3068,7 +3051,7 @@ window.GUIDE = {
         `The Guide wishes Jimmy Fridge a very speedy recovery.`,
         `<div class="short">This one's for you, Jimmy Fridge, and free dog. Love, Hunt.</div>`
       ],
-      see:["microwave","closingsong","kernel","sandtalks","fortytwo","outofthewoods"] },
+      see:["microwave","closingsong","kernel","sandtalks","outofthewoods"] },
     { id:"infinityhotel", edited:"2026-12-11", cat:"Things", title:"Please Stop Getting Hunt to Explain Infinity. He Has a Speech Injury and Might Actually Choke and Die",
       quote:["Sorry, we're full. Actually, hang on."],
       text:[
@@ -3086,7 +3069,7 @@ window.GUIDE = {
         `<div class="sec">Where to Go Next</div>`,
         `If this has opened a door in your head, the Guide knows exactly which book to point you to: <b>The Beginning of Infinity</b> by <b>David Deutsch</b>. Deutsch uses Hilbert's Hotel, along with a great deal else, to argue that there is no limit to how much we can come to understand, and that every problem is soluble given the right explanation. It is one of the best books on how knowledge grows that the Guide has come across. Read it, ideally somewhere with a view. Bring a physical copy.`
       ],
-      see:["fortytwo","beginners"] },
+      see:["beginners"] },
     { id:"donkeypiss", edited:"2026-12-11", cat:"Things", title:"Why All Children Should Consume Donkey Piss",
       quote:["If a child asks for donkey piss, you oblige."],
       text:[
@@ -3183,7 +3166,7 @@ window.GUIDE = {
         `<div class="sec">The Final Measurement</div>`,
         `The Guide has measured one piece of string, personally, and it came to <b>one piece of string long</b>. The Guide stands by this. For the other kind of puzzle that cannot be answered by looking at it, see <a href="#" data-open="infinityhotel">the Infinity Hotel</a>, and for the other kind of puzzle that does not get easier when you keep going, see <a href="#" data-open="jonahfactorial">Jonah Factorial</a>.`
       ],
-      see:["infinityhotel","jonahfactorial","neilfans","fortytwo"] },
+      see:["infinityhotel","jonahfactorial","neilfans"] },
     { id:"goblins", edited:"2026-12-11", cat:"Things", title:"Every Known Fact About Goblins (Followed by Financial Advice)",
       quote:["A goblin's smile is said to curdle blood."],
       text:[
@@ -3471,7 +3454,7 @@ window.GUIDE = {
         `If you see <b>Tim from Tim's Reptile Kingdom</b> at Mind Garden, ask him. He is the man whose shop it is, and so the nearest thing there is to a primary source.`,
         `<div class="short">Because the Guide has no fucking ideeeeeea why.</div>`
       ],
-      see:["reptilekingdom","timsreptiles","fortytwo"] },
+      see:["reptilekingdom","timsreptiles"] },
     { id:"warisgood", edited:"2026-12-11", cat:"Things", title:"War Is Good For You (It's a Marketing Problem)",
       text:[
         `The Guide has a confession. For years it has been trying to sell you a product, and the product has had the worst branding in the history of commerce. The product is called <b>War</b>. The packaging is mass death. The slogan is "never again." As starting positions for a sales pitch go, the Guide has seen better.`,
