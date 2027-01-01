@@ -91,7 +91,7 @@ window.GUIDE = {
     { id:"horsepower", edited:"2027-01-01", cat:"Things", title:"Nothing Means Anything, Least of All Horsepower, Which Isn't a Horse and Has Never Been Near One",
       quote:["Nothing means anything. Make it make sense."],
       text:[
-        `<div class="short">A horse does not contain one horse of power. A horse contains, on average, five to six horses. The Guide would like you to sit with that.</div>`,
+        `A horse does not contain one horse of power. A horse contains, on average, five to six horses. The Guide would like you to sit with that.`,
         `The Guide does not normally begin a year with arithmetic, but <b>Hunt</b> walked in on the first of January with the face of a man who had seen the back of the universe, and said, very quietly, "one horsepower isn't even one horse." The Guide asked him to say it again. He said it again. Then he went and stood in the paddock for an hour looking at a real horse, which did not help either of them.`,
         `<div class="sec">The Finding</div>`,
         `Here is the finding, as best the Guide can reconstruct it. The unit called <b>horsepower</b> was invented to describe how much work a horse could do. It was then quietly redefined as a number, which is a thing you are allowed to do to a horse when the horse is not in the room. A single living horse, on the numbers, is capable of <b>five to six horsepower</b> at a good run. So the animal contains five or six horses' worth of power, and each of those horses, presumably, contains five or six more, and the Guide has started to feel the floor move.`,
@@ -115,7 +115,7 @@ window.GUIDE = {
         `<ul><li><b>Count yourselves at the Door.</b> All of you. Out loud. Agree on a number.</li><li><b>Do not let the sixth one drive.</b> If you find yourself doing something brave, stupid and beautiful, it was the sixth. Let it. Then take the keys back.</li><li><b>The horse is not a unit of measurement.</b> The garden does not run on horsepower. It runs on whoever turns up.</li><li><b>If you find a horse, do not look inside it.</b> The Guide mentions this only because somebody already did.</li></ul>`,
         `<div class="sec">The Point</div>`,
         `Nobody knows how many of them they are. That is the whole of the garden, and the whole of the year, and very possibly the whole of the horse. Walk in as one, and find out how many you brought.`,
-        `<div class="short">One horsepower is not one horse. One person is not one person. Make it make sense, or do not, and carve your name in the Door.</div>`
+        `One horsepower is not one horse. One person is not one person. Make it make sense, or do not, and carve your name in the Door.`
       ],
       see:["door","losers","hardworkingman","rubenqubit"] },
     { id:"buying", edited:"2026-12-06", cat:"Things", title:"How Do I Buy Something at Mind Garden? I Didn't Read the Guide and Shit in My Brain Again. Please Help.",
