@@ -6964,7 +6964,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<div class="short">The sand made the numbers for you to see. You just have to look.</div>`
       ],
       see:["pyramids","whynot","kernel","sand","sandtalks"] },
-    { id:"panopticon", edited:"2026-11-16", cat:"Things", title:"The Best Lesson World of Warcraft Ever Taught Hunt",
+    { id:"panopticon", edited:"2026-11-16", cat:"Things", title:"Know Your Panopticon",
       quote:["Being watched is the cheapest teacher there is. Being unwatched is the most expensive."],
       text:[
         `<div class="short">This one's for ScubaSteve. I miss you and wish you didn't live in America.</div>`,
