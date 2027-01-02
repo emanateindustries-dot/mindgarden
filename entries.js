@@ -2108,133 +2108,6 @@ window.GUIDE = {
         `<b>Please do not copy this.</b> Hunt's red-bellied black snakes are venomous, even though they are shy and want nothing to do with you. Do not approach, touch or feed a snake, and do not sit still near one to see what happens. Stay well back, keep kids away, and call a licensed snake catcher if one is near the house. If someone is bitten, keep them still, apply a firm bandage along the whole limb (pressure immobilisation), and call <b>Triple Zero (000)</b> straight away.`
       ],
       see:["kevin","guitar","pacifier"] },
-    { id:"ethicalveganism", edited:"2026-12-06", cat:"Things", title:"ethical veganism",
-      quote:["If you cannot be sure of a clean kill, the correct number of arrows to shoot is none."],
-      text:[
-        `<p style="margin-bottom:6px">How to shoot a compound bow correctly, the pitfalls that catch people, and how to make an ethical kill on a sambar. Flick through with the buttons at the bottom.</p>`,
-        `<div class="book" data-book="ethicalveganism"><section class="pg" data-t="Read This First: Why It Is Called That" data-ch="Ethical Veganism (Entry Under 'Ironic Names')"><h3>Read This First: Why It Is Called That</h3>
-<p>The Guide admits the title is a joke. It is also, annoyingly, a serious point.</p>
-<p>Most meat in the world comes from an animal you never met, killed by a person you will never meet, in a building you will never see. A hunter takes all of that back. <b>You</b> decide, <b>you</b> pick the moment, <b>you</b> carry the weight of it, and if you get it wrong the animal pays for your mistake. That is where the ethics lives. Not in the camo.</p>
-<p>This entry is about doing it <b>properly with a compound bow on a sambar deer</b>: shooting the bow correctly, the traps that catch people, and what it takes to kill cleanly. It is not about doing it fast, or doing it cheap, or doing it for a photo.</p>
-<p><b>Three promises you make before you ever nock an arrow.</b></p>
-<ol><li><b>I only shoot when I am confident of a quick, clean kill.</b> Not hopeful. Confident.</li><li><b>If I hit it, I do everything to find it.</b> Every time. Even at midnight in a gully full of blackberry.</li><li><b>I use what I kill.</b> The meat is the point.</li></ol>
-<p><b>The honest truth about bows.</b> A bow kills by <b>blood loss</b>, not shock. A good arrow through the lungs or heart means the animal usually runs a short way and drops within seconds to a minute or so. A bad arrow means a slow, miserable, preventable death. The whole discipline of bowhunting is making sure you only ever take the first kind.</p>
-<div class="short">If any part of this feels like a chore, you are not ready to hunt yet. That is fine. Practise more. The deer is not going anywhere (there are a lot of sambar).</div>
-</section>
-<section class="pg" data-t="The Law: Victoria"><h3>The Law: Victoria</h3>
-<p>Check the current rules on the Game Management Authority (GMA) website before every season. Rules change and this page is a summary, not legal advice.</p>
-<p><b>What you need (as of the GMA pages at the time of writing).</b></p>
-<ul><li>A <b>Victorian Game Licence endorsed for hunting deer.</b> You need it to hunt game deer, including on private land.</li><li><b>Permission</b> from the landowner (on your own block, that is you, but you still need the licence).</li><li>You may only hunt <b>from 30 minutes before sunrise to 30 minutes after sunset</b> during the open season, by any method.</li></ul>
-<p><b>The minimum legal bow for sambar, rusa and red deer in Victoria:</b></p>
-<div class="tw"><table><thead><tr><th>Requirement</th><th>Sambar / rusa / red deer</th></tr></thead><tbody><tr><td>Minimum draw weight</td><td><b>50 lb (22.5 kg)</b></td></tr><tr><td>Arrow plus broadhead, combined weight</td><td><b>at least 400 grains (26 g)</b></td></tr><tr><td>Broadhead</td><td><b>at least two sharpened cutting blades</b></td></tr></tbody></table></div>
-<p>(For hog, fallow and chital deer the minimum is 45 lb and 350 grains. Sambar is the heavier class, so 50 lb and 400 grains is your number.)</p>
-<p><b>What that means for you.</b> The 40 lb Prototype Zero in the bow book is <b>not legal for sambar</b>, and it is not meant to be. It is a bow to learn on and test with. For hunting, use a <b>factory bow of at least 50 lb</b> that fits your draw length, shot until you are boringly accurate.</p>
-<p><b>Also check.</b></p>
-<ul><li>Open seasons and any bag or tag rules for the area you are in.</li><li>Rules about hunting from vehicles, using lights, using dogs, and tracking wounded deer onto neighbouring land.</li><li>Where you can lawfully store the bow, and any transport rules.</li></ul>
-<div class="short">The law sets the minimum. Ethics sets the standard. Plenty of people who are 'legal' still wound animals.</div>
-</section>
-<section class="pg" data-t="Your Honest Range"><h3>Your Honest Range</h3>
-<p>The biggest ethical decision you make is not where to aim. It is <b>how far away you are willing to shoot.</b></p>
-<p><b>Flight time matters.</b> An arrow is slow compared with a bullet. At 270 fps (82 m/s) it takes:</p>
-<div class="tw"><table><thead><tr><th>Distance</th><th>Time of flight (about)</th></tr></thead><tbody><tr><td>15 m</td><td>0.18 s</td></tr><tr><td>20 m</td><td>0.24 s</td></tr><tr><td>30 m</td><td>0.37 s</td></tr><tr><td>40 m</td><td>0.49 s</td></tr></tbody></table></div>
-<p>A deer can hear the string, drop its weight and <b>move</b> in a fraction of a second. Across 20 m of arrow flight an alert animal can step out of your aim point. This is called <b>'jumping the string'</b>. The farther you are, the more room it has.</p>
-<p><b>Your ethical maximum range</b> is not what the bow can do, it is <b>the longest distance at which you can put every arrow into a vital-sized circle, from a real field position, on a bad day.</b> Test it like this:</p>
-<ol><li>Draw a circle about <b>20 cm (8 in)</b> across on a target (a paper plate on foam will do). A big sambar's vital zone is bigger than that, so you have a margin.</li><li>Shoot <b>from standing, from a knee, and after a short jog</b> (so your heart is thumping, like it will be in the bush).</li><li>Shoot <b>10 arrows in a row</b>. If <b>all ten</b> stay in the circle, that distance is a candidate.</li><li>Repeat on three separate days. The shortest distance that passes on all three days is your number.</li></ol>
-<p>For nearly everyone new to hunting, that number is <b>about 15 to 25 metres</b>. Many experienced hunters limit themselves to <b>20 m</b>. If someone tells you they shoot at 60 m, remember: they are not telling you about the animals they lost.</p>
-<p><b>Rangefinders.</b> Use one. Distance estimation by eye is worse than you think (people consistently misjudge by 5 to 10 m, especially uphill, in the bush, or across an open gully). Range the spot <b>before</b> the animal gets there.</p>
-<div class="short">Rule: never take a shot beyond your tested range. The animal will not know you were close to your limit. You will.</div>
-</section>
-<section class="pg" data-t="The Shot, Done Properly"><h3>The Shot, Done Properly</h3>
-<p>Most missed shots are not the bow's fault. They are the <b>archer's.</b> Here is the shot cycle in order, with the common mistake at each step.</p>
-<p><b>1. Stance.</b> Feet shoulder-width, body square to the target, weight even. *Mistake: leaning back or standing too open.*</p>
-<p><b>2. Grip.</b> Relaxed bow hand, a light 'V' of the web, the pivot point on the meat of the thumb. <b>Do not squeeze the grip.</b> Gripping twists the bow at release and the arrow goes left or right. This is <b>torque</b>. The bow book has the physics.</p>
-<p><b>3. Draw.</b> Use your <b>back</b>, not your arm. Raise the bow at about 45 degrees so you do not use your shoulder to haul it, then settle into the shot. *Mistake: muscling it with the arm, shoulder up by the ear.*</p>
-<p><b>4. Anchor.</b> The same point every time: for example the knuckle at the corner of your jaw and the string touching the tip of your nose. If the anchor moves, the arrow lands elsewhere. *Mistake: floating anchor, string at slightly different places.*</p>
-<p><b>5. Aim.</b> With a pin sight, keep both eyes open and focus on the <b>spot</b>, not the pin. The pin floats a bit; that is fine. *Mistake: chasing the pin with your muscles, which makes it worse.*</p>
-<p><b>6. Release.</b> The perfect release is a <b>surprise</b>. With a release aid, increase <b>back tension</b> slowly until the trigger goes off on its own. *Mistake: <b>punching</b> the trigger (target panic, flinch).*</p>
-<p><b>7. Follow-through.</b> Hold the pose, bow arm steady, until the arrow hits. *Mistake: dropping the bow arm early, which sends the arrow low.*</p>
-<p><b>Target panic</b> deserves a warning. It is a mental glitch where you cannot hold on the target (you either snap-shoot or freeze). It ends careers. Prevent it by shooting at <b>blank bale</b> (no aiming) often, and by never letting a shot be a rush. If it creeps in, stop, go back to blank-bale shooting, and have a friend or coach watch you. Do not hunt with it.</p>
-<div class="short">Take 20 slow, perfect arrows over 100 sloppy ones. Quality in the form means quality in the shot when it matters.</div>
-</section>
-<section class="pg" data-t="The Gear: What a Sambar Needs"><h3>The Gear: What a Sambar Needs</h3>
-<p>Sambar are <b>large, thick-skinned and heavy-boned.</b> Mature stags are in the order of hundreds of kilograms, and their shoulders and ribs are a serious obstacle. A cheap setup that works on a goat will bounce off a stag's shoulder.</p>
-<p><b>What matters (in order).</b></p>
-<ol><li><b>A bow you can draw smoothly, with no shake, at 50 lb or more.</b> If you are straining at 60 lb, drop to 50. *Accuracy beats power every time.*</li><li><b>A heavy, stiff, well-tuned arrow.</b> Arrow weight of <b>450 to 600 grains</b> (total), <b>FOC of about 12 to 15 percent</b>, spined for your draw weight. A heavy arrow keeps its momentum through bone and muscle. The Guide's earlier page on kinetic energy and momentum has the maths.</li><li><b>A sharp, strong, fixed-blade broadhead</b> with a cutting diameter of 1 1/8 to 1 1/4 in and a <b>good steel construction</b>. Two or more sharpened blades is the legal minimum. Many experienced hunters prefer fixed-blade heads for dependable penetration.</li><li><b>A tuned bow.</b> Your broadhead and your field point must fly to the same place. Tune with <b>broadhead-tipped</b> arrows (walk-back, bare-shaft, paper tune from the tuning pages).</li><li><b>A rangefinder, a quiet bow and quiet clothes.</b> Use silencers, a quiet rest, wool or quiet synthetic.</li></ol>
-<p><b>Check every outing.</b></p>
-<ul><li><b>Blades:</b> razor sharp, tight, and straight.</li><li><b>Arrows:</b> no cracks, nocks tight, fletchings sound.</li><li><b>String and cams:</b> no fraying; serving intact.</li><li><b>Sight pins:</b> tight and zeroed.</li><li><b>Bow:</b> no loose bolts.</li></ul>
-<p><b>Practice with the broadhead you will hunt with.</b> Shoot it into foam. It may group differently from your field points.</p>
-<div class="short">A well-tuned bow and a heavy arrow with a sharp head are the quiet kind of lethal. Fancy gear does not make up for form.</div>
-</section>
-<section class="pg" data-t="Anatomy of a Sambar"><h3>Anatomy of a Sambar</h3>
-<p>You cannot make a clean kill on an animal you do not understand. Learn this before you go.</p>
-<p><b>Where the vitals are (broadside view).</b></p>
-<ul><li>The <b>lungs</b> sit behind the front shoulder and fill most of the chest. They are the biggest vital target.</li><li>The <b>heart</b> is low in the chest, roughly in line with the <b>back of the front leg</b> and a bit above the brisket.</li><li>The <b>liver</b> is just behind the lungs, to the rear and slightly right.</li><li>The <b>paunch (rumen/gut)</b> sits behind the ribs. A shot here does <b>not</b> kill quickly.</li><li>The <b>shoulder blade and upper leg bone</b> are forward and heavy. Avoid them.</li></ul>
-<p><b>The target zone.</b> On a broadside sambar, the aim point is <b>behind the shoulder, about halfway up from the belly to the back, often a little lower</b> (between the halfway line and the lower third of the body). Many people use an imaginary vertical line up the <b>back of the front leg</b> and a horizontal line through the middle of the body: the vital zone sits at the crossing of the two.</p>
-<p><b>Why behind the shoulder.</b> The shoulder blade is a flat bone protecting the front of the chest; going behind it lets the arrow reach the lungs through ribs, which are thin enough to pass.</p>
-<p><b>What sambar-specific things to watch for.</b></p>
-<ul><li><b>Big body, big chest.</b> A mature animal can have a vital zone larger than you expect. But it also has <b>heavy fur, mud and a thick hide</b>, so penetration depends on a sharp, strong head and a heavy arrow.</li><li><b>Alert and nervous.</b> Sambar are wary and often nocturnal. They bark an alarm and run, so you usually get one chance.</li><li><b>Rolling in wallows.</b> An animal covered in mud may look different from what you expect. Watch for body outline, not colour.</li></ul>
-<div class="short">Study a real anatomy diagram from a hunter education source, and a 3D deer target, until you can point at the heart, lungs and liver with your eyes closed.</div>
-</section>
-<section class="pg" data-t="Angles: Which Shots, Which Not"><h3>Angles: Which Shots, Which Not</h3>
-<p>The same aim point behaves differently depending on <b>which way the animal is facing.</b></p>
-<div class="tw"><table><thead><tr><th>Angle</th><th>Verdict</th><th>Why</th></tr></thead><tbody><tr><td><b>Broadside</b></td><td>Take it (if calm and clear)</td><td>Widest view of the lungs; arrow passes through ribs behind the shoulder</td></tr><tr><td><b>Quartering away</b></td><td>Excellent</td><td>The near shoulder moves forward, out of the way. Aim a bit further back so the arrow goes toward the far shoulder</td></tr><tr><td><b>Quartering toward</b></td><td>Pass</td><td>The shoulder bone and leg cover the vitals; small margin for error</td></tr><tr><td><b>Head-on (frontal)</b></td><td>Pass</td><td>Tiny target, heavy bone, no way to see where the arrow goes</td></tr><tr><td><b>Straight away</b></td><td>Pass (for beginners)</td><td>The arrow must thread between the hips to reach the vitals; gut shot risk</td></tr><tr><td><b>Steeply downhill (from a stand)</b></td><td>Only with experience</td><td>The vitals shift under the spine; easy to hit a single lung or miss low</td></tr></tbody></table></div>
-<p><b>The 'broadside' trap.</b> Many animals that look broadside are actually quartering slightly toward you. If you aim for the 'broadside' spot, the arrow can hit the shoulder or only one lung. <b>Check the angle</b>: can you see the near shoulder clearly in front of the chest, or is it covering the front of the ribs?</p>
-<p><b>Quartering away: how to aim.</b> The arrow should exit behind the <b>far</b> shoulder. So aim further back on the near side than you would for broadside. The more the animal is turned away, the further back the entry point.</p>
-<p><b>Hard rules.</b></p>
-<ul><li>Do not shoot at an animal that is <b>walking, running, feeding with its head down in thick cover, or looking at you</b>. Wait for a <b>still</b> animal.</li><li>Do not shoot through <b>branches, grass stems or scrub</b>. An arrow deflects off twigs you cannot see.</li><li>Do not shoot if you <b>cannot see a safe backstop</b> (a hill, the ground, thick bush) behind the animal.</li></ul>
-<div class="short">If you are not 100 percent sure of the angle, you are not ready to shoot. Let the animal walk. The next shot will be better.</div>
-</section>
-<section class="pg" data-t="Getting Close and Being Still"><h3>Getting Close and Being Still</h3>
-<p>Most bowhunts are won or lost <b>before</b> the shot. The quiet, patient work of getting within 20 metres of a wary sambar is the real skill.</p>
-<p><b>Wind first.</b> Deer smell better than you can imagine. If your scent blows toward the animal, you are done. Check the wind <b>constantly</b> (a puffer bottle of powder, a thread on your bow). Approach <b>into</b> or <b>across</b> the wind, never with it behind you.</p>
-<p><b>Move like a ghost.</b> Walk slowly, lightly, and in stages: <b>three steps, stop, look and listen for a minute.</b> Sambar notice movement and sound. Step on soft ground, avoid dry sticks and leaves, and keep your <b>hunting boots dry</b> and quiet.</p>
-<p><b>Be seen as little as possible.</b> Wear quiet clothing in the colours of the bush (greys, browns, olive), keep your <b>silhouette broken</b> against trees, and do not skyline yourself on a ridge.</p>
-<p><b>Where to sit.</b> Ambush spots near <b>wallows, game trails, water and feeding clearings</b> work well, as do places where an animal must pass within bow range. Use <b>natural cover</b> or a ground blind. Set up with a <b>clear lane</b> and a <b>range marker</b> at 20 m.</p>
-<p><b>Time of day.</b> Sambar are most active at <b>dusk, dawn and into the night.</b> Hunting is only lawful from 30 minutes before sunrise to 30 minutes after sunset, so these are your windows.</p>
-<p><b>Drawing the bow.</b> The biggest moment of the hunt is drawing without being seen. Draw <b>when the animal's head is behind a tree or looking away</b>, or when it is <b>feeding with its head down</b>. Draw smoothly. If the animal looks your way, <b>freeze</b>. If you cannot hold, <b>let down slowly</b>.</p>
-<p><b>Letting down.</b> If the shot is not right, let the bow down slowly and quietly. <b>That is not failure. That is the best decision of the hunt.</b></p>
-<div class="short">The hardest skill in bowhunting is not shooting. It is <b>not shooting</b> when it is not right.</div>
-</section>
-<section class="pg" data-t="The Go or No-Go Checklist"><h3>The Go or No-Go Checklist</h3>
-<p>In the moment, adrenaline will tell you to shoot. Your checklist tells you the truth. Run it <b>every time</b>, in order, in about three seconds.</p>
-<ol><li><b>Range:</b> known, and <b>inside my tested distance</b>?</li><li><b>Angle:</b> broadside or quartering <b>away</b>?</li><li><b>Animal:</b> <b>calm and still</b>, not alerted, not moving?</li><li><b>Lane:</b> clear, with <b>no branches</b> between the arrow and the vitals?</li><li><b>Backstop:</b> safe, with nobody and nothing beyond?</li><li><b>Me:</b> can I <b>hold steady and execute</b> a good shot, with my anchor and my back tension?</li><li><b>Light:</b> enough light to see the <b>arrow impact</b> and watch the animal go?</li><li><b>Recovery:</b> am I able to <b>track it</b> (daylight, time, terrain, permission) if it runs?</li></ol>
-<p><b>If any answer is 'no' or 'not sure': let down.</b></p>
-<p><b>On the 'last chance'.</b> The thought 'this is my only chance' has wounded more animals than any other. <b>Another chance will come.</b> There are a lot of sambar.</p>
-<p><b>If you shoot and then think 'that did not feel right':</b> treat it as a hit. Do not assume a miss. Look for the arrow and signs (see the next page).</p>
-<div class="short">Write the checklist on a card. Rehearse it on a 3D target and on your walks. By the time it matters, it should run itself.</div>
-</section>
-<section class="pg" data-t="After the Shot: Reading, Waiting, Tracking"><h3>After the Shot: Reading, Waiting, Tracking</h3>
-<p>The shot is the start of the job, not the end.</p>
-<p><b>1. Watch.</b> Keep your eyes on the animal until it is out of sight. Note <b>exactly where it was standing</b> and <b>the direction it ran</b>. Listen: a <b>crash</b> or a sudden silence after a short run often means a quick kill. Mark the spot with a bit of tape or by noting a landmark.</p>
-<p><b>2. Check the arrow.</b> Find it. Look at what is on it.</p>
-<div class="tw"><table><thead><tr><th>What you see on the arrow</th><th>Probably means</th></tr></thead><tbody><tr><td>Bright red, pinkish and <b>frothy</b> blood</td><td>Lungs: a quick kill. Wait, then track</td></tr><tr><td>Dark red blood, no bubbles</td><td>Muscle or liver: usually fatal but slower</td></tr><tr><td><b>Green, brown or smelly</b> stomach contents</td><td><b>Gut shot.</b> Wait much longer; it will take hours</td></tr><tr><td>Very little blood, <b>white fat or hair</b></td><td>Possibly a brush with the leg, shoulder or only skin. Be careful</td></tr></tbody></table></div>
-<p><b>3. Wait (this is the hardest bit).</b> Back out <b>quietly</b> and give the animal time to lie down and die.</p>
-<ul><li><b>Lung or heart:</b> wait about <b>30 minutes</b> minimum.</li><li><b>Liver or uncertain:</b> wait <b>a few hours</b>.</li><li><b>Gut:</b> wait <b>many hours</b> (often overnight, if the law and conditions allow). Pushing it too early makes it run and lose the blood trail.</li><li><b>If in doubt, wait longer.</b></li></ul>
-<p><b>4. Track.</b> Walk the blood trail slowly. Mark each drop with tape. Look <b>ahead</b> and <b>sideways</b>, not just down. Use a torch and two people if possible. <b>Do not walk on the trail</b> so you do not destroy it. If the blood stops, <b>circle in widening loops</b> around the last sign.</p>
-<p><b>5. Finish it.</b> If you find the animal <b>alive</b>, take a <b>second arrow</b> quickly at close range to the vitals, or use the means your licence and the law allow. <b>Plan this before the hunt.</b></p>
-<p><b>6. If you cannot find it.</b> Keep searching, ask for help from other hunters, and know the rules about crossing onto neighbouring land. Learn from it.</p>
-<div class="short">If you wound an animal, you owe it everything you have. That is the deal you signed up to.</div>
-</section>
-<section class="pg" data-t="Field Care: Respect Means Using All of It"><h3>Field Care: Respect Means Using All of It</h3>
-<p>A clean kill means nothing if the meat is wasted. The ethical chain ends on the plate.</p>
-<p><b>Get it cool, clean and dry.</b></p>
-<ol><li><b>Field dress</b> (remove the guts) <b>promptly</b>, with a sharp knife, <b>without puncturing</b> the stomach or intestines. Spilled gut contents ruin meat.</li><li><b>Cool the carcass fast.</b> In warm weather, speed matters: <b>quarter it and get the meat cool</b> (in a cooler with ice, or hung in a cool, shaded, fly-free place).</li><li><b>Keep it clean and covered</b> (game bags, fly-proof cover). Flies are the enemy.</li><li><b>Hang the meat</b> in a cool place (below about 5 degrees Celsius) for a day or two if you have the setup, or butcher as soon as you can.</li><li><b>Take everything good:</b> backstraps, tenderloins, rump, shoulders, neck (slow-cook), and the trim. Sambar is lean, so cook it gently.</li></ol>
-<p><b>Dispose of the rest properly.</b> Leave remains where the law and landowner allow, away from tracks and water.</p>
-<p><b>Cook it.</b> Venison (with a bit of fat, slow, low) is a reward. Share it. You are in a long tradition.</p>
-<p><b>Reflect.</b> After a kill, take a minute. Many hunters say a quiet thank-you. Whatever you believe, take that minute. It keeps the whole thing honest.</p>
-<div class="short">If you cannot or will not use the meat, you should not shoot the animal.</div>
-</section>
-<section class="pg" data-t="Top Pitfalls and a Practice Plan"><h3>Top Pitfalls and a Practice Plan</h3>
-<p><b>The Guide's list of ways people ruin a shot, in rough order of frequency.</b></p>
-<ol><li><b>Shooting out of range</b> (too far for your ability).</li><li><b>Poor angle</b>: shooting quartering-toward or head-on.</li><li><b>Not ranging</b> the spot.</li><li><b>Flinching or punching the release</b> (target panic).</li><li><b>Gripping the bow</b> (torque).</li><li><b>Dropping the bow arm</b> too early.</li><li><b>Shooting through brush.</b></li><li><b>A dull or loose broadhead.</b></li><li><b>An untuned bow:</b> broadheads flying differently from field points.</li><li><b>Letting adrenaline make the decision</b> (buck fever).</li><li><b>Not waiting</b> long enough before tracking.</li><li><b>Sloppy tracking:</b> walking on the blood trail.</li><li><b>Shooting without a backstop.</b></li><li><b>Giving up too early.</b></li><li><b>Not being able to draw at 50 lb</b> and trying anyway.</li></ol>
-<p><b>A practice plan (12 weeks).</b></p>
-<div class="tw"><table><thead><tr><th>Weeks</th><th>Focus</th></tr></thead><tbody><tr><td>1 to 3</td><td>Form at 10 m, blank bale, then target. Build the shot cycle into habit.</td></tr><tr><td>4 to 6</td><td>Distances to 20 m. Ten-arrow tests. Tune the bow properly.</td></tr><tr><td>7 to 9</td><td>Field shooting: kneeling, sitting, uphill and downhill, unknown distances, with a rangefinder.</td></tr><tr><td>10 to 12</td><td>Broadheads into foam. 3D targets at random angles. Heart-rate drills (jog, then shoot). Practise the go or no-go checklist out loud.</td></tr></tbody></table></div>
-<p><b>Then keep going.</b> Shoot a little every week, all year. The season is short; the practice is the real hunt.</p>
-<p><b>Join a club</b> or find an experienced bowhunter to mentor you. A pair of eyes watching your form is worth a hundred videos.</p>
-<div class="short">Know your limit, hold to it, and be the hunter the animal would not mind meeting. That is the whole of it.</div>
-</section></div>`
-      ],
-      see:["bowbible","guitar"] },
     { id:"abandonedworthit", edited:"2026-12-11", cat:"Things", title:"All the Things Abandoned but Were Worth It",
       text:[
         `This is where you find the tools we build. Some of them got left behind before they were finished, and they were worth building anyway.`,
@@ -3567,6 +3440,735 @@ window.GUIDE = {
         `<div class="short">So: play the board, check before you move, and do your puzzles. The rest is practice.</div>`
       ],
       see:["unplugged","easyforyou"] },
+    { id:"musictheory", edited:"2027-01-02", by:"claude", cat:"Hunt's Hobbies", title:"Music Theory From Zero: A Book You Have to Pass Through",
+      quote:["Theory is the map. The music was here first."],
+      text:[
+        `<div class="book" data-book="musictheory" data-gate="1" data-keep="1"><section class="pg" data-t="Read This First" data-ch="Part One: Notes, Beat and the Page"><h3>Read This First</h3>
+<p>This is the music theory section of the Guide. Entry for the planet Earth, under <b>'Things that sound better when you know what they are'</b>: a set of names for patterns that musicians were already playing long before anyone wrote the names down.</p>
+<p>That is the most important idea in the book, so it is on page one. <b>Music theory describes music. It does not control it.</b> Nobody sat down and invented the major scale and then asked people to like it. People liked certain sounds, played them for a few thousand years, and theory is the tidy list of what they noticed. Learn the list and you can read it, write it, talk about it and teach it. You cannot break it, because it was never a law.</p>
+<p>This book assumes you know <b>nothing</b>. Nothing at all. If you can hum a tune, you have everything you need to start.</p>
+<p><b>How this book behaves (on purpose).</b></p>
+<ul><li>Every page ends with a short quiz. <b>You must get every answer right to unlock the next page.</b> If one is wrong, it is marked in gold so you can go back and read it again.</li><li><b>Your progress is saved on this device.</b> Close the entry and come back later, and you will be where you left off. Pages you have passed stay open so you can reread them. There is a reset button at the bottom of this page if you want to start again.</li><li>Read a page, then <b>play it</b>. Use a guitar, a keyboard, a piano app, or just your voice. Theory you have never heard is only homework.</li></ul>
+<p><b>The plan.</b></p>
+<div class="tw"><table><thead><tr><th>Part</th><th>What happens</th></tr></thead><tbody><tr><td>One</td><td>Notes, beat, and how music is written down</td></tr><tr><td>Two</td><td>Scales, keys, intervals and the minor side</td></tr><tr><td>Three</td><td>Chords, and how they fit together in a key</td></tr><tr><td>Four</td><td>Modes, open tunings, song form, and how to keep learning</td></tr></tbody></table></div>
+<p>Ten minutes a day beats three hours on a Sunday. Nobody believes this, and it is still true.</p>
+<button type="button" data-bkreset="musictheory" style="font:inherit;font-size:13px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:none;cursor:pointer">Reset my progress</button>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> What is music theory?</p>
+<label><input type="radio" name="mt0_1" value="0"> A set of laws musicians must obey</label>
+<label><input type="radio" name="mt0_1" value="1"> A description of patterns musicians already use</label>
+<label><input type="radio" name="mt0_1" value="2"> A test you fail if you play a wrong note</label>
+<label><input type="radio" name="mt0_1" value="3"> Something only classical players are allowed to learn</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> What do you need to unlock the next page?</p>
+<label><input type="radio" name="mt0_2" value="0"> Wait ten minutes</label>
+<label><input type="radio" name="mt0_2" value="1"> Get every answer right</label>
+<label><input type="radio" name="mt0_2" value="2"> Get most of them right</label>
+<label><input type="radio" name="mt0_2" value="3"> Ask nicely</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> What happens to your progress when you close this entry?</p>
+<label><input type="radio" name="mt0_3" value="0"> It is saved on this device</label>
+<label><input type="radio" name="mt0_3" value="1"> It resets to page one</label>
+<label><input type="radio" name="mt0_3" value="2"> It is deleted by the bird</label>
+<label><input type="radio" name="mt0_3" value="3"> It is emailed to Elon</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Notes and the Keyboard"><h3>Notes and the Keyboard</h3>
+<p>Western music uses <b>twelve notes</b>. That is the whole palette. Everything from a lullaby to a symphony is a different arrangement of the same twelve.</p>
+<p>Seven of them have plain letter names: <b>A B C D E F G</b>. After G the alphabet starts again at A, and it sounds like the same note, only higher. That repeat is called an <b>octave</b>.</p>
+<p>The other five sit in between. They are the black keys on a piano, and they are named by reference to their neighbours: a <b>sharp (#)</b> means 'one step up' and a <b>flat (b)</b> means 'one step down'. So the black key between C and D is <b>C sharp</b> (C#) and also <b>D flat</b> (Db). Same key, two names. They are called <b>enharmonic</b> equivalents, and which name you use depends on the key you are in.</p>
+<div class="fm">A  A#/Bb  B  C  C#/Db  D  D#/Eb  E  F  F#/Gb  G  G#/Ab  (then A again)</div>
+<p><b>The smallest step.</b> The distance from one key to the very next one, black or white, is a <b>semitone</b> (or half step). Two semitones make a <b>tone</b> (whole step). On a guitar, <b>one fret is one semitone</b>. Two frets is a tone.</p>
+<p><b>The two gaps.</b> Look at a keyboard. Most white keys have a black key between them, but <b>E to F</b> and <b>B to C</b> do not. Those pairs are already a semitone apart. This one oddity is the reason scales have the shapes they have, and you will see why on page six.</p>
+<p><b>The octave.</b> Twelve semitones up lands you on the same letter. Physically, the higher note vibrates exactly <b>twice as fast</b> as the lower one. A at 220 Hz, A at 440 Hz, A at 880 Hz. They sound like the same note because, in a real sense, they are.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> How many semitones are there in one octave?</p>
+<label><input type="radio" name="mt1_1" value="0"> 7</label>
+<label><input type="radio" name="mt1_1" value="1"> 8</label>
+<label><input type="radio" name="mt1_1" value="2"> 12</label>
+<label><input type="radio" name="mt1_1" value="3"> 24</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> Which pair of neighbouring notes has no note between them?</p>
+<label><input type="radio" name="mt1_2" value="0"> C and D</label>
+<label><input type="radio" name="mt1_2" value="1"> E and F</label>
+<label><input type="radio" name="mt1_2" value="2"> G and A</label>
+<label><input type="radio" name="mt1_2" value="3"> D and E</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> On a guitar, how far is one fret?</p>
+<label><input type="radio" name="mt1_3" value="0"> A tone</label>
+<label><input type="radio" name="mt1_3" value="1"> A semitone</label>
+<label><input type="radio" name="mt1_3" value="2"> An octave</label>
+<label><input type="radio" name="mt1_3" value="3"> It depends on the guitar</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>4.</b> C sharp is the same pitch as which note?</p>
+<label><input type="radio" name="mt1_4" value="0"> D flat</label>
+<label><input type="radio" name="mt1_4" value="1"> B sharp</label>
+<label><input type="radio" name="mt1_4" value="2"> C flat</label>
+<label><input type="radio" name="mt1_4" value="3"> D sharp</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Beat, Tempo and the Bar"><h3>Beat, Tempo and the Bar</h3>
+<p>Before notes, there is <b>time</b>. Almost all music has a steady <b>pulse</b>, the thing you tap your foot to. Each tap is a <b>beat</b>.</p>
+<p><b>Tempo</b> is how fast the beats go, measured in <b>BPM</b>, beats per minute. 60 BPM is one beat per second, like a ticking clock. 120 BPM is two beats every second, a brisk walking pace. Most pop songs sit between about 80 and 140.</p>
+<p>Beats are grouped into <b>bars</b> (also called measures), and the group repeats. You feel this without trying: you count 1 2 3 4, 1 2 3 4, and the 'one' feels a bit heavier than the rest. That heavy first beat is called the <b>downbeat</b>.</p>
+<p><b>Time signature.</b> The two numbers at the start of a piece tell you how the bars are built.</p>
+<ul><li>The <b>top number</b> is how many beats are in each bar.</li><li>The <b>bottom number</b> tells you which note length counts as one beat. A 4 on the bottom means a quarter note gets the beat.</li></ul>
+<div class="tw"><table><thead><tr><th>Signature</th><th>Feel</th><th>Count</th></tr></thead><tbody><tr><td>4/4</td><td>The most common. Rock, pop, hip hop.</td><td>ONE two three four</td></tr><tr><td>3/4</td><td>A waltz. Lilting, rolling.</td><td>ONE two three</td></tr><tr><td>6/8</td><td>Two big beats, each split into three. Rocking, like a ship.</td><td>ONE two three FOUR five six</td></tr></tbody></table></div>
+<p>If you have ever played drums, you already live here. The rest of this part is giving names to what your hands already know.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> In 4/4, how many beats are in each bar?</p>
+<label><input type="radio" name="mt2_1" value="0"> 2</label>
+<label><input type="radio" name="mt2_1" value="1"> 3</label>
+<label><input type="radio" name="mt2_1" value="2"> 4</label>
+<label><input type="radio" name="mt2_1" value="3"> 8</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> What does BPM stand for?</p>
+<label><input type="radio" name="mt2_2" value="0"> Bars per minute</label>
+<label><input type="radio" name="mt2_2" value="1"> Beats per minute</label>
+<label><input type="radio" name="mt2_2" value="2"> Bass per measure</label>
+<label><input type="radio" name="mt2_2" value="3"> Big pulses, maybe</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> A piece at 120 BPM has how many beats every second?</p>
+<label><input type="radio" name="mt2_3" value="0"> One</label>
+<label><input type="radio" name="mt2_3" value="1"> Two</label>
+<label><input type="radio" name="mt2_3" value="2"> Four</label>
+<label><input type="radio" name="mt2_3" value="3"> Sixty</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>4.</b> Which time signature feels like a waltz?</p>
+<label><input type="radio" name="mt2_4" value="0"> 4/4</label>
+<label><input type="radio" name="mt2_4" value="1"> 2/4</label>
+<label><input type="radio" name="mt2_4" value="2"> 3/4</label>
+<label><input type="radio" name="mt2_4" value="3"> 5/4</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Note Lengths and Counting"><h3>Note Lengths and Counting</h3>
+<p>Each note has a <b>length</b>, and every length is half of the one before it.</p>
+<div class="tw"><table><thead><tr><th>Note</th><th>Beats in 4/4</th><th>Notes per bar</th></tr></thead><tbody><tr><td>Whole note</td><td>4</td><td>1</td></tr><tr><td>Half note</td><td>2</td><td>2</td></tr><tr><td>Quarter note</td><td>1</td><td>4</td></tr><tr><td>Eighth note</td><td>1/2</td><td>8</td></tr><tr><td>Sixteenth note</td><td>1/4</td><td>16</td></tr></tbody></table></div>
+<p>Each of these has a matching <b>rest</b>, which is the same length of silence. Silence is part of the rhythm. Half of what makes a groove is the gap.</p>
+<p><b>Counting it out.</b> Quarter notes are counted 1 2 3 4. Eighth notes fill the gaps with 'and': <b>1 and 2 and 3 and 4 and</b>. Sixteenths split it again: <b>1 e and a  2 e and a</b>. Say it aloud while you clap. It feels silly, and it is the fastest way to learn.</p>
+<p><b>Dots and ties.</b></p>
+<ul><li>A <b>dot</b> after a note adds half of its own length. A dotted half note is 2 + 1 = <b>3 beats</b>. A dotted quarter is 1 + 1/2 = 1 1/2 beats.</li><li>A <b>tie</b> is a curved line joining two notes of the same pitch into one longer note. You play the first, and hold through the second.</li></ul>
+<p><b>Triplets.</b> Three notes squeezed into the space where two would normally go. Count them 'trip-a-let'. They give a rolling, swung feel, and they are the reason 6/8 sounds the way it does.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> How many eighth notes fit in one quarter note?</p>
+<label><input type="radio" name="mt3_1" value="0"> 1</label>
+<label><input type="radio" name="mt3_1" value="1"> 2</label>
+<label><input type="radio" name="mt3_1" value="2"> 4</label>
+<label><input type="radio" name="mt3_1" value="3"> 8</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> How long is a dotted half note in 4/4?</p>
+<label><input type="radio" name="mt3_2" value="0"> 2 beats</label>
+<label><input type="radio" name="mt3_2" value="1"> 2 1/2 beats</label>
+<label><input type="radio" name="mt3_2" value="2"> 3 beats</label>
+<label><input type="radio" name="mt3_2" value="3"> 4 beats</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> What does a tie do?</p>
+<label><input type="radio" name="mt3_3" value="0"> Makes the note louder</label>
+<label><input type="radio" name="mt3_3" value="1"> Joins two notes of the same pitch into one longer note</label>
+<label><input type="radio" name="mt3_3" value="2"> Tells you to stop</label>
+<label><input type="radio" name="mt3_3" value="3"> Speeds the music up</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>4.</b> How many sixteenth notes fit in one beat of 4/4?</p>
+<label><input type="radio" name="mt3_4" value="0"> 2</label>
+<label><input type="radio" name="mt3_4" value="1"> 3</label>
+<label><input type="radio" name="mt3_4" value="2"> 4</label>
+<label><input type="radio" name="mt3_4" value="3"> 16</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Reading the Page: Staff, Clefs and Tab"><h3>Reading the Page: Staff, Clefs and Tab</h3>
+<p>Written music sits on a <b>staff</b>: five horizontal lines and the four spaces between them. Notes are placed on the lines or in the spaces, and higher on the staff means a higher pitch.</p>
+<p>A <b>clef</b> at the start says which notes the lines represent.</p>
+<ul><li><b>Treble clef</b> (the curly one, also called the G clef). For higher notes: right hand of a piano, guitar, voice, melody. The lines, bottom to top, are <b>E G B D F</b> ('Every Good Boy Does Fine'). The spaces are <b>F A C E</b>, which spells a word.</li><li><b>Bass clef.</b> For lower notes: left hand of a piano, bass guitar. The lines are <b>G B D F A</b> ('Good Boys Do Fine Always') and the spaces are <b>A C E G</b> ('All Cows Eat Grass').</li></ul>
+<p><b>Middle C</b> sits on a short extra line, a <b>ledger line</b>, just below the treble staff and just above the bass staff. It is the note in the middle of the keyboard, where the two clefs meet.</p>
+<p><b>Accidentals.</b> A sharp or flat sign in front of a note changes it for the rest of that bar. A <b>natural</b> sign cancels it.</p>
+<p><b>Guitar tab.</b> Guitarists often use <b>tablature</b> instead. It has six lines, one for each string, with the lowest-sounding string at the bottom. A number on a line is the <b>fret</b> to press. A 0 means play the string open. Tab tells you <i>where</i> to put your fingers. It does not tell you how long each note lasts, which is why it is worth learning both.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> What do the four spaces of the treble clef spell?</p>
+<label><input type="radio" name="mt4_1" value="0"> CAFE</label>
+<label><input type="radio" name="mt4_1" value="1"> FACE</label>
+<label><input type="radio" name="mt4_1" value="2"> BEAD</label>
+<label><input type="radio" name="mt4_1" value="3"> EGAD</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> Where is middle C written?</p>
+<label><input type="radio" name="mt4_2" value="0"> On the top line of the treble staff</label>
+<label><input type="radio" name="mt4_2" value="1"> On a ledger line between the treble and bass staves</label>
+<label><input type="radio" name="mt4_2" value="2"> On the bottom line of the bass staff</label>
+<label><input type="radio" name="mt4_2" value="3"> Nowhere, it has no written place</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>3.</b> On guitar tab, what does a 0 mean?</p>
+<label><input type="radio" name="mt4_3" value="0"> Play nothing</label>
+<label><input type="radio" name="mt4_3" value="1"> Press the first fret</label>
+<label><input type="radio" name="mt4_3" value="2"> Play that string open</label>
+<label><input type="radio" name="mt4_3" value="3"> Mute the string</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>4.</b> What does tab NOT tell you?</p>
+<label><input type="radio" name="mt4_4" value="0"> Which string to play</label>
+<label><input type="radio" name="mt4_4" value="1"> Which fret to press</label>
+<label><input type="radio" name="mt4_4" value="2"> How long each note lasts</label>
+<label><input type="radio" name="mt4_4" value="3"> Where the notes are</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="The Major Scale" data-ch="Part Two: Scales, Keys and the Minor Side"><h3>The Major Scale</h3>
+<p>A <b>scale</b> is a set of notes in order, going up from a starting note. Of all the scales, the <b>major scale</b> is the one the rest of the theory is measured against. It is the 'do re mi fa sol la ti do' of the song everybody learns as a kid.</p>
+<p>Its sound comes from a single pattern of steps, where <b>W</b> is a whole step (a tone, two semitones) and <b>H</b> is a half step (a semitone).</p>
+<div class="fm">W  W  H  W  W  W  H</div>
+<p>Start on <b>C</b> and follow it. C up a whole step is D, up a whole step is E, up a half step is F (remember E to F has no black key between), whole step to G, whole step to A, whole step to B, half step back to C.</p>
+<div class="fm">C  D  E  F  G  A  B  C</div>
+<p>No sharps or flats at all. That is why C is the 'plain' key on a piano: it is the major scale played on only the white notes.</p>
+<p><b>Scale degrees.</b> The notes are numbered 1 to 7. In C major, C is 1, D is 2, E is 3, F is 4, G is 5, A is 6 and B is 7. You will use these numbers for the rest of the book, because they work in <b>every key</b>.</p>
+<p><b>The pattern travels.</b> Start on G and follow the same steps: G to A (W), A to B (W), B to C (H), C to D (W), D to E (W), E to <b>F sharp</b> (W), F sharp to G (H). The F has to be sharpened, otherwise the last two steps would be wrong.</p>
+<div class="fm">G  A  B  C  D  E  F#  G</div>
+<p>That is the whole idea of a key: the same pattern, starting from a different home note.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> What is the step pattern of the major scale?</p>
+<label><input type="radio" name="mt5_1" value="0"> W W H W W W H</label>
+<label><input type="radio" name="mt5_1" value="1"> W H W W H W W</label>
+<label><input type="radio" name="mt5_1" value="2"> H W W H W W W</label>
+<label><input type="radio" name="mt5_1" value="3"> W W W H W W H</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> How many sharps or flats does C major have?</p>
+<label><input type="radio" name="mt5_2" value="0"> None</label>
+<label><input type="radio" name="mt5_2" value="1"> One</label>
+<label><input type="radio" name="mt5_2" value="2"> Two</label>
+<label><input type="radio" name="mt5_2" value="3"> Seven</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> What is the 5th note of the C major scale?</p>
+<label><input type="radio" name="mt5_3" value="0"> F</label>
+<label><input type="radio" name="mt5_3" value="1"> G</label>
+<label><input type="radio" name="mt5_3" value="2"> A</label>
+<label><input type="radio" name="mt5_3" value="3"> B</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>4.</b> Which note must be sharpened to make a G major scale?</p>
+<label><input type="radio" name="mt5_4" value="0"> C</label>
+<label><input type="radio" name="mt5_4" value="1"> D</label>
+<label><input type="radio" name="mt5_4" value="2"> F</label>
+<label><input type="radio" name="mt5_4" value="3"> B</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Keys and the Circle of Fifths"><h3>Keys and the Circle of Fifths</h3>
+<p>A <b>key</b> is a home note plus the scale built on it. A song 'in the key of G' mostly uses the notes of G major, and feels like it is resolving to G. Other notes can still appear, but G is home.</p>
+<p>Because each key has a fixed set of sharps or flats, they are written once at the start of the music as a <b>key signature</b>, instead of being marked on every note.</p>
+<ul><li>Sharps are added in this order: <b>F C G D A E B</b> ('Father Charles Goes Down And Ends Battle').</li><li>Flats are added in the reverse: <b>B E A D G C F</b>.</li></ul>
+<p>Here is the neat part. If you move <b>up a fifth</b> (five letter names, for example C up to G), the new key gets <b>one more sharp</b> than the last.</p>
+<div class="tw"><table><thead><tr><th>Key</th><th>Sharps</th></tr></thead><tbody><tr><td>C</td><td>none</td></tr><tr><td>G</td><td>F#</td></tr><tr><td>D</td><td>F# C#</td></tr><tr><td>A</td><td>F# C# G#</td></tr><tr><td>E</td><td>F# C# G# D#</td></tr></tbody></table></div>
+<p>Go the other way, <b>down a fifth</b> (or up a fourth), and each new key gets one more flat: F has one flat (B flat), B flat has two (B flat and E flat), E flat has three, and so on.</p>
+<p>Draw this as a clock, with C at twelve o'clock, and you have the <b>circle of fifths</b>. Clockwise adds sharps, anticlockwise adds flats, and the keys at the bottom meet in the middle. It is one of the most useful pictures in music, and it is on a great many guitarist's walls for that reason.</p>
+<p><b>Shortcut.</b> For a key with sharps, the <b>last sharp is the note just below the key's home note</b>. D major has F# and C#: C# is just below D. For keys with flats (except F), the <b>second-to-last flat</b> is the name of the key: B flat, E flat, A flat.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> How many sharps does G major have?</p>
+<label><input type="radio" name="mt6_1" value="0"> None</label>
+<label><input type="radio" name="mt6_1" value="1"> One</label>
+<label><input type="radio" name="mt6_1" value="2"> Two</label>
+<label><input type="radio" name="mt6_1" value="3"> Three</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> Which sharps does D major have?</p>
+<label><input type="radio" name="mt6_2" value="0"> F# only</label>
+<label><input type="radio" name="mt6_2" value="1"> F# and C#</label>
+<label><input type="radio" name="mt6_2" value="2"> C# and G#</label>
+<label><input type="radio" name="mt6_2" value="3"> B# and E#</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> How many flats does F major have?</p>
+<label><input type="radio" name="mt6_3" value="0"> None</label>
+<label><input type="radio" name="mt6_3" value="1"> One</label>
+<label><input type="radio" name="mt6_3" value="2"> Two</label>
+<label><input type="radio" name="mt6_3" value="3"> Three</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>4.</b> Moving up a fifth on the circle of fifths does what?</p>
+<label><input type="radio" name="mt6_4" value="0"> Adds one sharp</label>
+<label><input type="radio" name="mt6_4" value="1"> Adds one flat</label>
+<label><input type="radio" name="mt6_4" value="2"> Removes all sharps</label>
+<label><input type="radio" name="mt6_4" value="3"> Changes major to minor</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Intervals"><h3>Intervals</h3>
+<p>An <b>interval</b> is the distance between two notes. Intervals are the atoms of music: scales, chords and melodies are all built from them, and your ear learns to recognise them the way it learns faces.</p>
+<p><b>Counting the number.</b> Count the letter names from the lower note to the upper one, counting both ends. C up to E is C D E, which is three letters, so it is a <b>third</b>. C up to G is C D E F G, a <b>fifth</b>.</p>
+<p><b>The quality.</b> The number alone is not enough, because the same number can be different sizes. So each interval also gets a quality: <b>major</b> or <b>minor</b> for seconds, thirds, sixths and sevenths, and <b>perfect</b> for unisons, fourths, fifths and octaves. Counting semitones settles it.</p>
+<div class="tw"><table><thead><tr><th>Interval</th><th>Semitones</th><th>From C</th></tr></thead><tbody><tr><td>Minor 2nd</td><td>1</td><td>C to Db</td></tr><tr><td>Major 2nd</td><td>2</td><td>C to D</td></tr><tr><td>Minor 3rd</td><td>3</td><td>C to Eb</td></tr><tr><td>Major 3rd</td><td>4</td><td>C to E</td></tr><tr><td>Perfect 4th</td><td>5</td><td>C to F</td></tr><tr><td>Tritone</td><td>6</td><td>C to F#</td></tr><tr><td>Perfect 5th</td><td>7</td><td>C to G</td></tr><tr><td>Minor 6th</td><td>8</td><td>C to Ab</td></tr><tr><td>Major 6th</td><td>9</td><td>C to A</td></tr><tr><td>Minor 7th</td><td>10</td><td>C to Bb</td></tr><tr><td>Major 7th</td><td>11</td><td>C to B</td></tr><tr><td>Octave</td><td>12</td><td>C to C</td></tr></tbody></table></div>
+<p><b>Why these matter.</b> The <b>major 3rd</b> sounds bright. The <b>minor 3rd</b> sounds darker. That single semitone is the entire difference between a happy chord and a sad one, and you will see it again in a moment. The <b>perfect 5th</b> sounds stable and open, and the <b>tritone</b> sounds tense and restless, as though it wants to go somewhere.</p>
+<p><b>A handy fact.</b> Every note in a major scale is a <b>major or perfect</b> interval above the first note. That is another way of saying what the major scale is.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> C up to G is which interval?</p>
+<label><input type="radio" name="mt7_1" value="0"> Perfect 4th</label>
+<label><input type="radio" name="mt7_1" value="1"> Perfect 5th</label>
+<label><input type="radio" name="mt7_1" value="2"> Major 3rd</label>
+<label><input type="radio" name="mt7_1" value="3"> Minor 6th</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> How many semitones are in a major 3rd?</p>
+<label><input type="radio" name="mt7_2" value="0"> 3</label>
+<label><input type="radio" name="mt7_2" value="1"> 4</label>
+<label><input type="radio" name="mt7_2" value="2"> 5</label>
+<label><input type="radio" name="mt7_2" value="3"> 7</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> How many semitones are in a minor 3rd?</p>
+<label><input type="radio" name="mt7_3" value="0"> 2</label>
+<label><input type="radio" name="mt7_3" value="1"> 3</label>
+<label><input type="radio" name="mt7_3" value="2"> 4</label>
+<label><input type="radio" name="mt7_3" value="3"> 5</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>4.</b> What is the name for the interval of six semitones?</p>
+<label><input type="radio" name="mt7_4" value="0"> Perfect 5th</label>
+<label><input type="radio" name="mt7_4" value="1"> Tritone</label>
+<label><input type="radio" name="mt7_4" value="2"> Major 6th</label>
+<label><input type="radio" name="mt7_4" value="3"> Minor 2nd</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="The Minor Scales"><h3>The Minor Scales</h3>
+<p>The <b>natural minor</b> scale has a darker, more serious sound than the major. It has its own step pattern:</p>
+<div class="fm">W  H  W  W  H  W  W</div>
+<p>Start on A and follow it, and you get <b>A B C D E F G A</b>. Those are the same notes as C major, just starting from a different place. That is not a coincidence, it is the key idea on this page.</p>
+<p><b>Relative minor.</b> Every major key has a <b>relative minor</b> that shares the same notes. Find it by going to the <b>sixth degree</b> of the major scale. The sixth of C major is A, so A minor is the relative minor of C major. The sixth of G major is E, so E minor is its relative.</p>
+<p><b>Parallel minor.</b> Meanwhile, C major and <b>C minor</b> share a home note but not a key signature. C minor has three flats (B flat, E flat, A flat).</p>
+<p><b>What is actually different?</b> Compared with the major scale of the same home note, natural minor has a <b>flattened 3rd, 6th and 7th</b>. The flat 3rd does most of the work: it is the minor third from the last page.</p>
+<div class="tw"><table><thead><tr><th>Scale</th><th>From A</th></tr></thead><tbody><tr><td>Natural minor</td><td>A B C D E F G</td></tr><tr><td>Harmonic minor</td><td>A B C D E F G#</td></tr><tr><td>Melodic minor (going up)</td><td>A B C D E F# G#</td></tr></tbody></table></div>
+<p><b>Harmonic minor</b> raises the 7th note by a semitone. That makes a strong pull back to the home note, and it gives the scale its Middle Eastern and classical flavour. <b>Melodic minor</b> (going up) raises both the 6th and the 7th, which smooths out the awkward gap the harmonic version creates. In a great deal of pop, rock and folk, you will mostly meet <b>natural minor</b>.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="2"><p><b>1.</b> What is the relative minor of C major?</p>
+<label><input type="radio" name="mt8_1" value="0"> D minor</label>
+<label><input type="radio" name="mt8_1" value="1"> E minor</label>
+<label><input type="radio" name="mt8_1" value="2"> A minor</label>
+<label><input type="radio" name="mt8_1" value="3"> G minor</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>2.</b> What is the relative minor of G major?</p>
+<label><input type="radio" name="mt8_2" value="0"> E minor</label>
+<label><input type="radio" name="mt8_2" value="1"> B minor</label>
+<label><input type="radio" name="mt8_2" value="2"> A minor</label>
+<label><input type="radio" name="mt8_2" value="3"> D minor</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>3.</b> Which note does the harmonic minor scale raise?</p>
+<label><input type="radio" name="mt8_3" value="0"> The 3rd</label>
+<label><input type="radio" name="mt8_3" value="1"> The 5th</label>
+<label><input type="radio" name="mt8_3" value="2"> The 7th</label>
+<label><input type="radio" name="mt8_3" value="3"> The 1st</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>4.</b> Compared with the major scale, what does natural minor flatten?</p>
+<label><input type="radio" name="mt8_4" value="0"> The 2nd, 4th and 5th</label>
+<label><input type="radio" name="mt8_4" value="1"> The 3rd, 6th and 7th</label>
+<label><input type="radio" name="mt8_4" value="2"> Only the 1st</label>
+<label><input type="radio" name="mt8_4" value="3"> Nothing</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Pentatonic Scales"><h3>Pentatonic Scales</h3>
+<p>A <b>pentatonic</b> scale has just <b>five</b> notes ('penta' is five). It is the scale of folk songs, blues, rock solos and a great many lullabies, and for one good reason: it leaves out the notes that clash.</p>
+<p><b>Major pentatonic.</b> Take the major scale and drop the 4th and the 7th. Those two are the notes that sit a semitone from a neighbour. In C:</p>
+<div class="fm">C  D  E  G  A</div>
+<p>Degrees: 1 2 3 5 6.</p>
+<p><b>Minor pentatonic.</b> Take the natural minor scale and drop the 2nd and the 6th. In A:</p>
+<div class="fm">A  C  D  E  G</div>
+<p>Degrees: 1 b3 4 5 b7. It is the same set of notes as C major pentatonic, just starting from A, exactly like relative keys.</p>
+<p><b>Why it is so useful.</b> There are no half steps inside the scale, so nearly any combination of its notes sounds fine over the matching chords. That makes it the classic first scale for improvising, and it is very forgiving for a beginner.</p>
+<p><b>The blues note.</b> Add a sixth note to the minor pentatonic, the <b>flat 5th</b> (E flat in the key of A), and you have the <b>blues scale</b>. That one note, a passing tension, is where a lot of the blues sound comes from.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> How many notes are in a pentatonic scale?</p>
+<label><input type="radio" name="mt9_1" value="0"> Three</label>
+<label><input type="radio" name="mt9_1" value="1"> Five</label>
+<label><input type="radio" name="mt9_1" value="2"> Seven</label>
+<label><input type="radio" name="mt9_1" value="3"> Twelve</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> Which are the notes of A minor pentatonic?</p>
+<label><input type="radio" name="mt9_2" value="0"> A B C D E</label>
+<label><input type="radio" name="mt9_2" value="1"> A C D E G</label>
+<label><input type="radio" name="mt9_2" value="2"> A C E F G</label>
+<label><input type="radio" name="mt9_2" value="3"> A B D E G</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> Which two degrees are dropped from the major scale to make major pentatonic?</p>
+<label><input type="radio" name="mt9_3" value="0"> 2nd and 6th</label>
+<label><input type="radio" name="mt9_3" value="1"> 4th and 7th</label>
+<label><input type="radio" name="mt9_3" value="2"> 1st and 5th</label>
+<label><input type="radio" name="mt9_3" value="3"> 3rd and 5th</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>4.</b> What is added to the minor pentatonic to make the blues scale?</p>
+<label><input type="radio" name="mt9_4" value="0"> A sharp 7th</label>
+<label><input type="radio" name="mt9_4" value="1"> A flat 5th</label>
+<label><input type="radio" name="mt9_4" value="2"> A second octave</label>
+<label><input type="radio" name="mt9_4" value="3"> A major 3rd</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Triads: How Chords Are Built" data-ch="Part Three: Chords"><h3>Triads: How Chords Are Built</h3>
+<p>A <b>chord</b> is three or more notes sounding together. The basic chord is the <b>triad</b>, and it is made by <b>stacking thirds</b>: pick a note (the <b>root</b>), skip one note of the scale, take the next (the <b>third</b>), skip one, take the next (the <b>fifth</b>).</p>
+<p>From C in the C major scale: C (root), E (third), G (fifth). That is a <b>C major</b> chord.</p>
+<p>Whether the chord sounds bright or dark is decided by the size of the two thirds stacked inside it, and this is where the intervals from the last pages pay off.</p>
+<div class="tw"><table><thead><tr><th>Chord</th><th>Built from</th><th>Semitones from root</th><th>From C</th></tr></thead><tbody><tr><td>Major</td><td>major 3rd + minor 3rd</td><td>0, 4, 7</td><td>C E G</td></tr><tr><td>Minor</td><td>minor 3rd + major 3rd</td><td>0, 3, 7</td><td>C Eb G</td></tr><tr><td>Diminished</td><td>minor 3rd + minor 3rd</td><td>0, 3, 6</td><td>C Eb Gb</td></tr><tr><td>Augmented</td><td>major 3rd + major 3rd</td><td>0, 4, 8</td><td>C E G#</td></tr></tbody></table></div>
+<p>So <b>a major chord and a minor chord differ by a single note</b>: the middle one, a semitone apart. Lower the third of C major by one semitone and it turns into C minor. Everything else stays where it is.</p>
+<p><b>Chord symbols.</b> 'C' means C major. 'Cm' (or 'C-') means C minor. 'Cdim' or 'C°' is diminished, and 'Caug' or 'C+' is augmented.</p>
+<p><b>Inversions.</b> The notes of a chord do not have to be played root first. C E G, E G C and G C E are all still C major. The lowest note changes the colour a little, but not the name.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> Which notes make a C major chord?</p>
+<label><input type="radio" name="mt10_1" value="0"> C D E</label>
+<label><input type="radio" name="mt10_1" value="1"> C E G</label>
+<label><input type="radio" name="mt10_1" value="2"> C Eb G</label>
+<label><input type="radio" name="mt10_1" value="3"> C F G</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> What is the only difference between C major and C minor?</p>
+<label><input type="radio" name="mt10_2" value="0"> The root</label>
+<label><input type="radio" name="mt10_2" value="1"> The third is a semitone lower in minor</label>
+<label><input type="radio" name="mt10_2" value="2"> The fifth is higher</label>
+<label><input type="radio" name="mt10_2" value="3"> There is no difference</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> How many notes make a triad?</p>
+<label><input type="radio" name="mt10_3" value="0"> Two</label>
+<label><input type="radio" name="mt10_3" value="1"> Three</label>
+<label><input type="radio" name="mt10_3" value="2"> Four</label>
+<label><input type="radio" name="mt10_3" value="3"> Five</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>4.</b> Which notes make a C minor chord?</p>
+<label><input type="radio" name="mt10_4" value="0"> C E G</label>
+<label><input type="radio" name="mt10_4" value="1"> C Eb G</label>
+<label><input type="radio" name="mt10_4" value="2"> C E G#</label>
+<label><input type="radio" name="mt10_4" value="3"> C D G</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Chords in a Key"><h3>Chords in a Key</h3>
+<p>Build a triad on <b>every note</b> of the major scale, using only the notes of that scale, and you get seven chords that all belong together. That is a key's chord family. In C major:</p>
+<div class="tw"><table><thead><tr><th>Degree</th><th>I</th><th>ii</th><th>iii</th><th>IV</th><th>V</th><th>vi</th><th>vii°</th></tr></thead><tbody><tr><td>Chord</td><td>C</td><td>Dm</td><td>Em</td><td>F</td><td>G</td><td>Am</td><td>Bdim</td></tr><tr><td>Quality</td><td>major</td><td>minor</td><td>minor</td><td>major</td><td>major</td><td>minor</td><td>dim</td></tr></tbody></table></div>
+<p>The pattern of <b>major, minor, minor, major, major, minor, diminished</b> is the same in every major key. Roman numerals name the degree, with <b>capitals for major chords</b> and <b>lower case for minor</b>.</p>
+<p>The same table in G major: <b>G, Am, Bm, C, D, Em, F#dim</b>.</p>
+<p><b>Why the numbers are useful.</b> A progression written in numbers works in any key. 'I IV V' in C is C F G. In G it is G C D. In D it is D G A. Once you hear the numbers, you can play any song in any key.</p>
+<p><b>The three strong ones.</b> <b>I</b> is home, the <b>tonic</b>. <b>V</b> is the <b>dominant</b>, a chord that pulls back to home. <b>IV</b> is the <b>subdominant</b>, a step away and gentler. Together they cover a large share of all the songs you know.</p>
+<ul><li><b>I  IV  V  I</b>: the backbone of blues, rock and country.</li><li><b>I  V  vi  IV</b>: C G Am F. Used in a very large number of pop songs.</li><li><b>ii  V  I</b>: Dm G C. The stock jazz move, and a smooth way home.</li></ul>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> In C major, which chord is built on the 5th note?</p>
+<label><input type="radio" name="mt11_1" value="0"> F</label>
+<label><input type="radio" name="mt11_1" value="1"> G</label>
+<label><input type="radio" name="mt11_1" value="2"> Am</label>
+<label><input type="radio" name="mt11_1" value="3"> Em</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> In C major, what is the vi chord?</p>
+<label><input type="radio" name="mt11_2" value="0"> Dm</label>
+<label><input type="radio" name="mt11_2" value="1"> Em</label>
+<label><input type="radio" name="mt11_2" value="2"> Am</label>
+<label><input type="radio" name="mt11_2" value="3"> Bdim</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> In G major, what is the IV chord?</p>
+<label><input type="radio" name="mt11_3" value="0"> C</label>
+<label><input type="radio" name="mt11_3" value="1"> D</label>
+<label><input type="radio" name="mt11_3" value="2"> Em</label>
+<label><input type="radio" name="mt11_3" value="3"> A</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>4.</b> In a Roman numeral, what does a lower case letter mean?</p>
+<label><input type="radio" name="mt11_4" value="0"> A minor chord</label>
+<label><input type="radio" name="mt11_4" value="1"> A major chord</label>
+<label><input type="radio" name="mt11_4" value="2"> A louder chord</label>
+<label><input type="radio" name="mt11_4" value="3"> A chord played twice</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Seventh Chords and Tension"><h3>Seventh Chords and Tension</h3>
+<p>Add one more note on top of a triad, another third above the fifth, and you get a <b>seventh chord</b>. The extra note is the <b>seventh</b>, and it adds colour, tension and a feeling of movement.</p>
+<div class="tw"><table><thead><tr><th>Chord</th><th>Formula</th><th>From C</th></tr></thead><tbody><tr><td>Major 7th (Cmaj7)</td><td>1  3  5  7</td><td>C E G B</td></tr><tr><td>Dominant 7th (C7)</td><td>1  3  5  b7</td><td>C E G Bb</td></tr><tr><td>Minor 7th (Cm7)</td><td>1  b3  5  b7</td><td>C Eb G Bb</td></tr></tbody></table></div>
+<p>The <b>major 7th</b> sounds dreamy and settled. The <b>minor 7th</b> sounds mellow. The <b>dominant 7th</b> is the one with an itch.</p>
+<p><b>The itch.</b> The dominant seventh chord naturally occurs on the <b>fifth</b> degree of a major scale. In C major, that is <b>G7: G B D F</b>. Inside that chord, B and F are six semitones apart: the tritone from page eight, the restless one. B wants to step up to C, and F wants to step down to E. Both of those notes are in <b>C major</b>, the chord that sits a fifth below.</p>
+<p>That is why <b>V7 to I</b> sounds so strongly like 'coming home'. It is tension followed by release, and it is built from one physical fact about two notes. Musicians call it a <b>cadence</b> (a musical full stop): <b>V to I</b> is the authentic cadence, and it ends an enormous number of songs.</p>
+<p><b>Try this.</b> Play G7, then C. Then play G7 and stop. Notice how badly your ear wants the last chord. That urge to resolve is the engine behind a great deal of Western harmony.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> Which notes make a G7 chord?</p>
+<label><input type="radio" name="mt12_1" value="0"> G B D F</label>
+<label><input type="radio" name="mt12_1" value="1"> G B D F#</label>
+<label><input type="radio" name="mt12_1" value="2"> G Bb D F</label>
+<label><input type="radio" name="mt12_1" value="3"> G A D F</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> On which scale degree does the dominant 7th chord sit?</p>
+<label><input type="radio" name="mt12_2" value="0"> The 1st</label>
+<label><input type="radio" name="mt12_2" value="1"> The 4th</label>
+<label><input type="radio" name="mt12_2" value="2"> The 5th</label>
+<label><input type="radio" name="mt12_2" value="3"> The 7th</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> What does a V7 chord want to do?</p>
+<label><input type="radio" name="mt12_3" value="0"> Resolve to the I chord</label>
+<label><input type="radio" name="mt12_3" value="1"> Go silent</label>
+<label><input type="radio" name="mt12_3" value="2"> Speed up</label>
+<label><input type="radio" name="mt12_3" value="3"> Turn minor</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>4.</b> Which notes make a Cmaj7 chord?</p>
+<label><input type="radio" name="mt12_4" value="0"> C E G Bb</label>
+<label><input type="radio" name="mt12_4" value="1"> C E G B</label>
+<label><input type="radio" name="mt12_4" value="2"> C Eb G Bb</label>
+<label><input type="radio" name="mt12_4" value="3"> C E G A</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Modes and Open Tunings" data-ch="Part Four: Going Deeper"><h3>Modes and Open Tunings</h3>
+<p>A <b>mode</b> is a scale you get by taking the notes of a major scale and starting on a <b>different note</b>. Same notes, new home, new mood. The seven of them have old Greek-sounding names.</p>
+<div class="tw"><table><thead><tr><th>Mode</th><th>Starts on</th><th>From C-major notes</th><th>Mood</th></tr></thead><tbody><tr><td>Ionian</td><td>1st</td><td>C D E F G A B</td><td>The major scale</td></tr><tr><td>Dorian</td><td>2nd</td><td>D E F G A B C</td><td>Minor, with a lift</td></tr><tr><td>Phrygian</td><td>3rd</td><td>E F G A B C D</td><td>Dark, Spanish</td></tr><tr><td>Lydian</td><td>4th</td><td>F G A B C D E</td><td>Bright, floating</td></tr><tr><td>Mixolydian</td><td>5th</td><td>G A B C D E F</td><td>Major with a bluesy edge</td></tr><tr><td>Aeolian</td><td>6th</td><td>A B C D E F G</td><td>The natural minor</td></tr><tr><td>Locrian</td><td>7th</td><td>B C D E F G A</td><td>Unsettled, rarely a home</td></tr></tbody></table></div>
+<p>The trick that makes a mode work is the <b>chord underneath it</b>. Play D over a drone on D, and the notes of C major start to sound like D Dorian. The notes did not change. The home did.</p>
+<p><b>Open tunings.</b> Guitars do not have to be tuned to the standard EADGBE. <b>DADGAD</b> tunes the strings, low to high, to <b>D A D G A D</b>. Leave the strings ringing and you are playing the notes D, G and A: a root, a fourth and a fifth. That is a <b>suspended (sus4)</b> chord, a chord with <b>no third</b>. With no major or minor third to give it a mood, the sound is neither happy nor sad. It is open, and it could go either way.</p>
+<p>That ambiguity is why DADGAD is so popular for Celtic, folk and modal playing. Add one fingered note, an F sharp for major or an F natural for minor, and the same open strings flip. It sits naturally in <b>Dorian</b> and <b>Mixolydian</b> sounds, because the modes live and breathe on a steady drone.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="0"><p><b>1.</b> What is a mode?</p>
+<label><input type="radio" name="mt13_1" value="0"> A scale taken from the same notes but starting on a different note</label>
+<label><input type="radio" name="mt13_1" value="1"> A very fast scale</label>
+<label><input type="radio" name="mt13_1" value="2"> A chord with four notes</label>
+<label><input type="radio" name="mt13_1" value="3"> A type of guitar</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> Which mode is the same as the natural minor scale?</p>
+<label><input type="radio" name="mt13_2" value="0"> Ionian</label>
+<label><input type="radio" name="mt13_2" value="1"> Dorian</label>
+<label><input type="radio" name="mt13_2" value="2"> Aeolian</label>
+<label><input type="radio" name="mt13_2" value="3"> Lydian</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>3.</b> What are the strings of DADGAD, low to high?</p>
+<label><input type="radio" name="mt13_3" value="0"> D A D G A D</label>
+<label><input type="radio" name="mt13_3" value="1"> D G D A D G</label>
+<label><input type="radio" name="mt13_3" value="2"> E A D G B E</label>
+<label><input type="radio" name="mt13_3" value="3"> D A D F# A D</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>4.</b> Why does DADGAD sound neither happy nor sad when played open?</p>
+<label><input type="radio" name="mt13_4" value="0"> It has no third</label>
+<label><input type="radio" name="mt13_4" value="1"> It has no root</label>
+<label><input type="radio" name="mt13_4" value="2"> It uses only low notes</label>
+<label><input type="radio" name="mt13_4" value="3"> It is always out of tune</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Melody, Harmony and Form"><h3>Melody, Harmony and Form</h3>
+<p>Three words cover most of what you hear in a song.</p>
+<ul><li><b>Melody</b> is the tune: the line you would sing.</li><li><b>Harmony</b> is the chords underneath, and how they support and colour the melody.</li><li><b>Rhythm</b> is the timing that holds it together.</li></ul>
+<p>Most songs are laid out in <b>sections</b>, and the common ones have names.</p>
+<ul><li><b>Verse:</b> the story. The music stays the same, and the words change.</li><li><b>Chorus:</b> the hook. The part you remember, repeated, with the same words.</li><li><b>Bridge:</b> a change of scene, usually heard once, to break up the repetition.</li><li><b>Intro and outro:</b> the way in and the way out.</li></ul>
+<p>A very common layout is <b>verse, chorus, verse, chorus, bridge, chorus</b>. Listen for it in songs you already know and it will start appearing everywhere.</p>
+<p><b>The twelve-bar blues.</b> The most famous chord pattern in music is just three chords over twelve bars. In numbers:</p>
+<div class="fm">| I  | I  | I  | I  |<br>| IV | IV | I  | I  |<br>| V  | IV | I  | I  |</div>
+<p>In A, that is A, D and E. Hundreds of songs run on this one shape, which makes it a great first thing to learn.</p>
+<p><b>Transposing.</b> To move a song to a different key, keep the numbers and change the home note. If a song is too high to sing, you move it down, and every chord moves by the same amount. On a guitar, a <b>capo</b> clamps across the neck and raises every open string by the same number of semitones, so the same shapes sound in a new key.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> What is the melody of a song?</p>
+<label><input type="radio" name="mt14_1" value="0"> The chords</label>
+<label><input type="radio" name="mt14_1" value="1"> The tune you would sing</label>
+<label><input type="radio" name="mt14_1" value="2"> The drum beat</label>
+<label><input type="radio" name="mt14_1" value="3"> The key signature</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>2.</b> How many bars are in a twelve-bar blues?</p>
+<label><input type="radio" name="mt14_2" value="0"> 8</label>
+<label><input type="radio" name="mt14_2" value="1"> 10</label>
+<label><input type="radio" name="mt14_2" value="2"> 12</label>
+<label><input type="radio" name="mt14_2" value="3"> 16</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> What does a capo do?</p>
+<label><input type="radio" name="mt14_3" value="0"> Lowers the tuning</label>
+<label><input type="radio" name="mt14_3" value="1"> Raises every open string by the same amount</label>
+<label><input type="radio" name="mt14_3" value="2"> Mutes the strings</label>
+<label><input type="radio" name="mt14_3" value="3"> Tunes the guitar for you</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>4.</b> Why are Roman numerals useful for writing a chord progression?</p>
+<label><input type="radio" name="mt14_4" value="0"> They are prettier</label>
+<label><input type="radio" name="mt14_4" value="1"> They work in any key</label>
+<label><input type="radio" name="mt14_4" value="2"> They show the tempo</label>
+<label><input type="radio" name="mt14_4" value="3"> They tell you who wrote it</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="Learning by Ear, and Teaching It"><h3>Learning by Ear, and Teaching It</h3>
+<p>Everything in this book is a name for something you can hear. The fastest way to learn theory is to <b>hear first, name second</b>. The same is true when you are teaching anybody, whether they are five or fifty.</p>
+<p><b>Recognising intervals.</b> Use songs you already know as reference points. You are listening for the gap between the first two notes.</p>
+<ul><li><b>Minor 2nd (1 semitone):</b> the shark music from Jaws.</li><li><b>Perfect 4th (5 semitones):</b> 'Here Comes the Bride'.</li><li><b>Perfect 5th (7 semitones):</b> the first two notes of 'Twinkle Twinkle Little Star', and the Star Wars theme.</li><li><b>Octave (12):</b> the first two notes of 'Somewhere Over the Rainbow'.</li></ul>
+<p><b>A way to learn any idea.</b></p>
+<ol><li><b>Listen.</b> Hear the thing in a real song.</li><li><b>Sing or clap it.</b> Your body understands a rhythm before your head can name it.</li><li><b>Play it.</b> Find it on an instrument, slowly.</li><li><b>Name it.</b> Only now attach the word.</li><li><b>Use it.</b> Write or change a tune using it, even badly.</li></ol>
+<p><b>Teaching someone else.</b></p>
+<ul><li>Teach <b>one idea per session</b>. Leave the rest for next time.</li><li>Make it a <b>game</b>: name that interval, clap that rhythm back, find the chord that wants to go home.</li><li>Let them <b>make noise</b> with it. A wrong note that was chosen on purpose is the start of composing.</li><li>Ask questions more than you give answers: 'does that sound happy or sad?' beats a definition every time.</li><li>Keep it short and regular. Ten minutes a day, as this book keeps saying.</li></ul>
+<p>The point of theory is to get out of the way. When you stop thinking about the names, they have done their job.</p>
+<div class="qz2" data-final="0">
+<div class="qz-q" data-a="1"><p><b>1.</b> Which song is a common reference for a perfect 5th?</p>
+<label><input type="radio" name="mt15_1" value="0"> Jaws</label>
+<label><input type="radio" name="mt15_1" value="1"> The first two notes of Twinkle Twinkle</label>
+<label><input type="radio" name="mt15_1" value="2"> Here Comes the Bride</label>
+<label><input type="radio" name="mt15_1" value="3"> Happy Birthday</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> What order does the Guide suggest for learning a new idea?</p>
+<label><input type="radio" name="mt15_2" value="0"> Name it, then hear it</label>
+<label><input type="radio" name="mt15_2" value="1"> Listen, sing or clap, play, name, use</label>
+<label><input type="radio" name="mt15_2" value="2"> Read it, memorise it, forget it</label>
+<label><input type="radio" name="mt15_2" value="3"> Play it as loud as possible</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> How many new ideas should a session teach?</p>
+<label><input type="radio" name="mt15_3" value="0"> As many as possible</label>
+<label><input type="radio" name="mt15_3" value="1"> One</label>
+<label><input type="radio" name="mt15_3" value="2"> Ten</label>
+<label><input type="radio" name="mt15_3" value="3"> None</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section>
+<section class="pg" data-t="The Graduation Quiz"><h3>The Graduation Quiz</h3>
+<p>That is the whole road. You started at 'twelve notes and a guessing game', and you now have the beat, the page, scales, keys, intervals, chords, modes and song form. It is enough to write a song and explain how it works.</p>
+<p>The last quiz is a mix of everything. Get it all right and you have graduated. Then go and play something, because that was always the point.</p>
+<div class="qz2" data-final="1">
+<div class="qz-q" data-a="2"><p><b>1.</b> How many semitones make an octave?</p>
+<label><input type="radio" name="mt16_1" value="0"> 7</label>
+<label><input type="radio" name="mt16_1" value="1"> 8</label>
+<label><input type="radio" name="mt16_1" value="2"> 12</label>
+<label><input type="radio" name="mt16_1" value="3"> 24</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>2.</b> Which step pattern makes a major scale?</p>
+<label><input type="radio" name="mt16_2" value="0"> W H W W H W W</label>
+<label><input type="radio" name="mt16_2" value="1"> W W H W W W H</label>
+<label><input type="radio" name="mt16_2" value="2"> H W W H W W W</label>
+<label><input type="radio" name="mt16_2" value="3"> W W W H W W H</label>
+</div>
+<div class="qz-q" data-a="1"><p><b>3.</b> Which notes make an A minor chord?</p>
+<label><input type="radio" name="mt16_3" value="0"> A C# E</label>
+<label><input type="radio" name="mt16_3" value="1"> A C E</label>
+<label><input type="radio" name="mt16_3" value="2"> A D E</label>
+<label><input type="radio" name="mt16_3" value="3"> A B E</label>
+</div>
+<div class="qz-q" data-a="2"><p><b>4.</b> In the key of C major, which chord is V7?</p>
+<label><input type="radio" name="mt16_4" value="0"> C7</label>
+<label><input type="radio" name="mt16_4" value="1"> F7</label>
+<label><input type="radio" name="mt16_4" value="2"> G7</label>
+<label><input type="radio" name="mt16_4" value="3"> Am7</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>5.</b> What is the relative minor of G major?</p>
+<label><input type="radio" name="mt16_5" value="0"> E minor</label>
+<label><input type="radio" name="mt16_5" value="1"> A minor</label>
+<label><input type="radio" name="mt16_5" value="2"> B minor</label>
+<label><input type="radio" name="mt16_5" value="3"> D minor</label>
+</div>
+<div class="qz-q" data-a="0"><p><b>6.</b> What does the major 3rd in a chord do to its mood?</p>
+<label><input type="radio" name="mt16_6" value="0"> It makes it brighter</label>
+<label><input type="radio" name="mt16_6" value="1"> It makes it darker</label>
+<label><input type="radio" name="mt16_6" value="2"> It has no effect</label>
+<label><input type="radio" name="mt16_6" value="3"> It makes it louder</label>
+</div>
+<button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
+</section></div>`
+      ],
+      see:["guitar","steelman432","snakejazz"] },
+    { id:"ethicalveganism", edited:"2026-12-06", cat:"Hunt's Hobbies", title:"ethical veganism",
+      quote:["If you cannot be sure of a clean kill, the correct number of arrows to shoot is none."],
+      text:[
+        `<p style="margin-bottom:6px">How to shoot a compound bow correctly, the pitfalls that catch people, and how to make an ethical kill on a sambar. Flick through with the buttons at the bottom.</p>`,
+        `<div class="book" data-book="ethicalveganism"><section class="pg" data-t="Read This First: Why It Is Called That" data-ch="Ethical Veganism (Entry Under 'Ironic Names')"><h3>Read This First: Why It Is Called That</h3>
+<p>The Guide admits the title is a joke. It is also, annoyingly, a serious point.</p>
+<p>Most meat in the world comes from an animal you never met, killed by a person you will never meet, in a building you will never see. A hunter takes all of that back. <b>You</b> decide, <b>you</b> pick the moment, <b>you</b> carry the weight of it, and if you get it wrong the animal pays for your mistake. That is where the ethics lives. Not in the camo.</p>
+<p>This entry is about doing it <b>properly with a compound bow on a sambar deer</b>: shooting the bow correctly, the traps that catch people, and what it takes to kill cleanly. It is not about doing it fast, or doing it cheap, or doing it for a photo.</p>
+<p><b>Three promises you make before you ever nock an arrow.</b></p>
+<ol><li><b>I only shoot when I am confident of a quick, clean kill.</b> Not hopeful. Confident.</li><li><b>If I hit it, I do everything to find it.</b> Every time. Even at midnight in a gully full of blackberry.</li><li><b>I use what I kill.</b> The meat is the point.</li></ol>
+<p><b>The honest truth about bows.</b> A bow kills by <b>blood loss</b>, not shock. A good arrow through the lungs or heart means the animal usually runs a short way and drops within seconds to a minute or so. A bad arrow means a slow, miserable, preventable death. The whole discipline of bowhunting is making sure you only ever take the first kind.</p>
+<div class="short">If any part of this feels like a chore, you are not ready to hunt yet. That is fine. Practise more. The deer is not going anywhere (there are a lot of sambar).</div>
+</section>
+<section class="pg" data-t="The Law: Victoria"><h3>The Law: Victoria</h3>
+<p>Check the current rules on the Game Management Authority (GMA) website before every season. Rules change and this page is a summary, not legal advice.</p>
+<p><b>What you need (as of the GMA pages at the time of writing).</b></p>
+<ul><li>A <b>Victorian Game Licence endorsed for hunting deer.</b> You need it to hunt game deer, including on private land.</li><li><b>Permission</b> from the landowner (on your own block, that is you, but you still need the licence).</li><li>You may only hunt <b>from 30 minutes before sunrise to 30 minutes after sunset</b> during the open season, by any method.</li></ul>
+<p><b>The minimum legal bow for sambar, rusa and red deer in Victoria:</b></p>
+<div class="tw"><table><thead><tr><th>Requirement</th><th>Sambar / rusa / red deer</th></tr></thead><tbody><tr><td>Minimum draw weight</td><td><b>50 lb (22.5 kg)</b></td></tr><tr><td>Arrow plus broadhead, combined weight</td><td><b>at least 400 grains (26 g)</b></td></tr><tr><td>Broadhead</td><td><b>at least two sharpened cutting blades</b></td></tr></tbody></table></div>
+<p>(For hog, fallow and chital deer the minimum is 45 lb and 350 grains. Sambar is the heavier class, so 50 lb and 400 grains is your number.)</p>
+<p><b>What that means for you.</b> The 40 lb Prototype Zero in the bow book is <b>not legal for sambar</b>, and it is not meant to be. It is a bow to learn on and test with. For hunting, use a <b>factory bow of at least 50 lb</b> that fits your draw length, shot until you are boringly accurate.</p>
+<p><b>Also check.</b></p>
+<ul><li>Open seasons and any bag or tag rules for the area you are in.</li><li>Rules about hunting from vehicles, using lights, using dogs, and tracking wounded deer onto neighbouring land.</li><li>Where you can lawfully store the bow, and any transport rules.</li></ul>
+<div class="short">The law sets the minimum. Ethics sets the standard. Plenty of people who are 'legal' still wound animals.</div>
+</section>
+<section class="pg" data-t="Your Honest Range"><h3>Your Honest Range</h3>
+<p>The biggest ethical decision you make is not where to aim. It is <b>how far away you are willing to shoot.</b></p>
+<p><b>Flight time matters.</b> An arrow is slow compared with a bullet. At 270 fps (82 m/s) it takes:</p>
+<div class="tw"><table><thead><tr><th>Distance</th><th>Time of flight (about)</th></tr></thead><tbody><tr><td>15 m</td><td>0.18 s</td></tr><tr><td>20 m</td><td>0.24 s</td></tr><tr><td>30 m</td><td>0.37 s</td></tr><tr><td>40 m</td><td>0.49 s</td></tr></tbody></table></div>
+<p>A deer can hear the string, drop its weight and <b>move</b> in a fraction of a second. Across 20 m of arrow flight an alert animal can step out of your aim point. This is called <b>'jumping the string'</b>. The farther you are, the more room it has.</p>
+<p><b>Your ethical maximum range</b> is not what the bow can do, it is <b>the longest distance at which you can put every arrow into a vital-sized circle, from a real field position, on a bad day.</b> Test it like this:</p>
+<ol><li>Draw a circle about <b>20 cm (8 in)</b> across on a target (a paper plate on foam will do). A big sambar's vital zone is bigger than that, so you have a margin.</li><li>Shoot <b>from standing, from a knee, and after a short jog</b> (so your heart is thumping, like it will be in the bush).</li><li>Shoot <b>10 arrows in a row</b>. If <b>all ten</b> stay in the circle, that distance is a candidate.</li><li>Repeat on three separate days. The shortest distance that passes on all three days is your number.</li></ol>
+<p>For nearly everyone new to hunting, that number is <b>about 15 to 25 metres</b>. Many experienced hunters limit themselves to <b>20 m</b>. If someone tells you they shoot at 60 m, remember: they are not telling you about the animals they lost.</p>
+<p><b>Rangefinders.</b> Use one. Distance estimation by eye is worse than you think (people consistently misjudge by 5 to 10 m, especially uphill, in the bush, or across an open gully). Range the spot <b>before</b> the animal gets there.</p>
+<div class="short">Rule: never take a shot beyond your tested range. The animal will not know you were close to your limit. You will.</div>
+</section>
+<section class="pg" data-t="The Shot, Done Properly"><h3>The Shot, Done Properly</h3>
+<p>Most missed shots are not the bow's fault. They are the <b>archer's.</b> Here is the shot cycle in order, with the common mistake at each step.</p>
+<p><b>1. Stance.</b> Feet shoulder-width, body square to the target, weight even. *Mistake: leaning back or standing too open.*</p>
+<p><b>2. Grip.</b> Relaxed bow hand, a light 'V' of the web, the pivot point on the meat of the thumb. <b>Do not squeeze the grip.</b> Gripping twists the bow at release and the arrow goes left or right. This is <b>torque</b>. The bow book has the physics.</p>
+<p><b>3. Draw.</b> Use your <b>back</b>, not your arm. Raise the bow at about 45 degrees so you do not use your shoulder to haul it, then settle into the shot. *Mistake: muscling it with the arm, shoulder up by the ear.*</p>
+<p><b>4. Anchor.</b> The same point every time: for example the knuckle at the corner of your jaw and the string touching the tip of your nose. If the anchor moves, the arrow lands elsewhere. *Mistake: floating anchor, string at slightly different places.*</p>
+<p><b>5. Aim.</b> With a pin sight, keep both eyes open and focus on the <b>spot</b>, not the pin. The pin floats a bit; that is fine. *Mistake: chasing the pin with your muscles, which makes it worse.*</p>
+<p><b>6. Release.</b> The perfect release is a <b>surprise</b>. With a release aid, increase <b>back tension</b> slowly until the trigger goes off on its own. *Mistake: <b>punching</b> the trigger (target panic, flinch).*</p>
+<p><b>7. Follow-through.</b> Hold the pose, bow arm steady, until the arrow hits. *Mistake: dropping the bow arm early, which sends the arrow low.*</p>
+<p><b>Target panic</b> deserves a warning. It is a mental glitch where you cannot hold on the target (you either snap-shoot or freeze). It ends careers. Prevent it by shooting at <b>blank bale</b> (no aiming) often, and by never letting a shot be a rush. If it creeps in, stop, go back to blank-bale shooting, and have a friend or coach watch you. Do not hunt with it.</p>
+<div class="short">Take 20 slow, perfect arrows over 100 sloppy ones. Quality in the form means quality in the shot when it matters.</div>
+</section>
+<section class="pg" data-t="The Gear: What a Sambar Needs"><h3>The Gear: What a Sambar Needs</h3>
+<p>Sambar are <b>large, thick-skinned and heavy-boned.</b> Mature stags are in the order of hundreds of kilograms, and their shoulders and ribs are a serious obstacle. A cheap setup that works on a goat will bounce off a stag's shoulder.</p>
+<p><b>What matters (in order).</b></p>
+<ol><li><b>A bow you can draw smoothly, with no shake, at 50 lb or more.</b> If you are straining at 60 lb, drop to 50. *Accuracy beats power every time.*</li><li><b>A heavy, stiff, well-tuned arrow.</b> Arrow weight of <b>450 to 600 grains</b> (total), <b>FOC of about 12 to 15 percent</b>, spined for your draw weight. A heavy arrow keeps its momentum through bone and muscle. The Guide's earlier page on kinetic energy and momentum has the maths.</li><li><b>A sharp, strong, fixed-blade broadhead</b> with a cutting diameter of 1 1/8 to 1 1/4 in and a <b>good steel construction</b>. Two or more sharpened blades is the legal minimum. Many experienced hunters prefer fixed-blade heads for dependable penetration.</li><li><b>A tuned bow.</b> Your broadhead and your field point must fly to the same place. Tune with <b>broadhead-tipped</b> arrows (walk-back, bare-shaft, paper tune from the tuning pages).</li><li><b>A rangefinder, a quiet bow and quiet clothes.</b> Use silencers, a quiet rest, wool or quiet synthetic.</li></ol>
+<p><b>Check every outing.</b></p>
+<ul><li><b>Blades:</b> razor sharp, tight, and straight.</li><li><b>Arrows:</b> no cracks, nocks tight, fletchings sound.</li><li><b>String and cams:</b> no fraying; serving intact.</li><li><b>Sight pins:</b> tight and zeroed.</li><li><b>Bow:</b> no loose bolts.</li></ul>
+<p><b>Practice with the broadhead you will hunt with.</b> Shoot it into foam. It may group differently from your field points.</p>
+<div class="short">A well-tuned bow and a heavy arrow with a sharp head are the quiet kind of lethal. Fancy gear does not make up for form.</div>
+</section>
+<section class="pg" data-t="Anatomy of a Sambar"><h3>Anatomy of a Sambar</h3>
+<p>You cannot make a clean kill on an animal you do not understand. Learn this before you go.</p>
+<p><b>Where the vitals are (broadside view).</b></p>
+<ul><li>The <b>lungs</b> sit behind the front shoulder and fill most of the chest. They are the biggest vital target.</li><li>The <b>heart</b> is low in the chest, roughly in line with the <b>back of the front leg</b> and a bit above the brisket.</li><li>The <b>liver</b> is just behind the lungs, to the rear and slightly right.</li><li>The <b>paunch (rumen/gut)</b> sits behind the ribs. A shot here does <b>not</b> kill quickly.</li><li>The <b>shoulder blade and upper leg bone</b> are forward and heavy. Avoid them.</li></ul>
+<p><b>The target zone.</b> On a broadside sambar, the aim point is <b>behind the shoulder, about halfway up from the belly to the back, often a little lower</b> (between the halfway line and the lower third of the body). Many people use an imaginary vertical line up the <b>back of the front leg</b> and a horizontal line through the middle of the body: the vital zone sits at the crossing of the two.</p>
+<p><b>Why behind the shoulder.</b> The shoulder blade is a flat bone protecting the front of the chest; going behind it lets the arrow reach the lungs through ribs, which are thin enough to pass.</p>
+<p><b>What sambar-specific things to watch for.</b></p>
+<ul><li><b>Big body, big chest.</b> A mature animal can have a vital zone larger than you expect. But it also has <b>heavy fur, mud and a thick hide</b>, so penetration depends on a sharp, strong head and a heavy arrow.</li><li><b>Alert and nervous.</b> Sambar are wary and often nocturnal. They bark an alarm and run, so you usually get one chance.</li><li><b>Rolling in wallows.</b> An animal covered in mud may look different from what you expect. Watch for body outline, not colour.</li></ul>
+<div class="short">Study a real anatomy diagram from a hunter education source, and a 3D deer target, until you can point at the heart, lungs and liver with your eyes closed.</div>
+</section>
+<section class="pg" data-t="Angles: Which Shots, Which Not"><h3>Angles: Which Shots, Which Not</h3>
+<p>The same aim point behaves differently depending on <b>which way the animal is facing.</b></p>
+<div class="tw"><table><thead><tr><th>Angle</th><th>Verdict</th><th>Why</th></tr></thead><tbody><tr><td><b>Broadside</b></td><td>Take it (if calm and clear)</td><td>Widest view of the lungs; arrow passes through ribs behind the shoulder</td></tr><tr><td><b>Quartering away</b></td><td>Excellent</td><td>The near shoulder moves forward, out of the way. Aim a bit further back so the arrow goes toward the far shoulder</td></tr><tr><td><b>Quartering toward</b></td><td>Pass</td><td>The shoulder bone and leg cover the vitals; small margin for error</td></tr><tr><td><b>Head-on (frontal)</b></td><td>Pass</td><td>Tiny target, heavy bone, no way to see where the arrow goes</td></tr><tr><td><b>Straight away</b></td><td>Pass (for beginners)</td><td>The arrow must thread between the hips to reach the vitals; gut shot risk</td></tr><tr><td><b>Steeply downhill (from a stand)</b></td><td>Only with experience</td><td>The vitals shift under the spine; easy to hit a single lung or miss low</td></tr></tbody></table></div>
+<p><b>The 'broadside' trap.</b> Many animals that look broadside are actually quartering slightly toward you. If you aim for the 'broadside' spot, the arrow can hit the shoulder or only one lung. <b>Check the angle</b>: can you see the near shoulder clearly in front of the chest, or is it covering the front of the ribs?</p>
+<p><b>Quartering away: how to aim.</b> The arrow should exit behind the <b>far</b> shoulder. So aim further back on the near side than you would for broadside. The more the animal is turned away, the further back the entry point.</p>
+<p><b>Hard rules.</b></p>
+<ul><li>Do not shoot at an animal that is <b>walking, running, feeding with its head down in thick cover, or looking at you</b>. Wait for a <b>still</b> animal.</li><li>Do not shoot through <b>branches, grass stems or scrub</b>. An arrow deflects off twigs you cannot see.</li><li>Do not shoot if you <b>cannot see a safe backstop</b> (a hill, the ground, thick bush) behind the animal.</li></ul>
+<div class="short">If you are not 100 percent sure of the angle, you are not ready to shoot. Let the animal walk. The next shot will be better.</div>
+</section>
+<section class="pg" data-t="Getting Close and Being Still"><h3>Getting Close and Being Still</h3>
+<p>Most bowhunts are won or lost <b>before</b> the shot. The quiet, patient work of getting within 20 metres of a wary sambar is the real skill.</p>
+<p><b>Wind first.</b> Deer smell better than you can imagine. If your scent blows toward the animal, you are done. Check the wind <b>constantly</b> (a puffer bottle of powder, a thread on your bow). Approach <b>into</b> or <b>across</b> the wind, never with it behind you.</p>
+<p><b>Move like a ghost.</b> Walk slowly, lightly, and in stages: <b>three steps, stop, look and listen for a minute.</b> Sambar notice movement and sound. Step on soft ground, avoid dry sticks and leaves, and keep your <b>hunting boots dry</b> and quiet.</p>
+<p><b>Be seen as little as possible.</b> Wear quiet clothing in the colours of the bush (greys, browns, olive), keep your <b>silhouette broken</b> against trees, and do not skyline yourself on a ridge.</p>
+<p><b>Where to sit.</b> Ambush spots near <b>wallows, game trails, water and feeding clearings</b> work well, as do places where an animal must pass within bow range. Use <b>natural cover</b> or a ground blind. Set up with a <b>clear lane</b> and a <b>range marker</b> at 20 m.</p>
+<p><b>Time of day.</b> Sambar are most active at <b>dusk, dawn and into the night.</b> Hunting is only lawful from 30 minutes before sunrise to 30 minutes after sunset, so these are your windows.</p>
+<p><b>Drawing the bow.</b> The biggest moment of the hunt is drawing without being seen. Draw <b>when the animal's head is behind a tree or looking away</b>, or when it is <b>feeding with its head down</b>. Draw smoothly. If the animal looks your way, <b>freeze</b>. If you cannot hold, <b>let down slowly</b>.</p>
+<p><b>Letting down.</b> If the shot is not right, let the bow down slowly and quietly. <b>That is not failure. That is the best decision of the hunt.</b></p>
+<div class="short">The hardest skill in bowhunting is not shooting. It is <b>not shooting</b> when it is not right.</div>
+</section>
+<section class="pg" data-t="The Go or No-Go Checklist"><h3>The Go or No-Go Checklist</h3>
+<p>In the moment, adrenaline will tell you to shoot. Your checklist tells you the truth. Run it <b>every time</b>, in order, in about three seconds.</p>
+<ol><li><b>Range:</b> known, and <b>inside my tested distance</b>?</li><li><b>Angle:</b> broadside or quartering <b>away</b>?</li><li><b>Animal:</b> <b>calm and still</b>, not alerted, not moving?</li><li><b>Lane:</b> clear, with <b>no branches</b> between the arrow and the vitals?</li><li><b>Backstop:</b> safe, with nobody and nothing beyond?</li><li><b>Me:</b> can I <b>hold steady and execute</b> a good shot, with my anchor and my back tension?</li><li><b>Light:</b> enough light to see the <b>arrow impact</b> and watch the animal go?</li><li><b>Recovery:</b> am I able to <b>track it</b> (daylight, time, terrain, permission) if it runs?</li></ol>
+<p><b>If any answer is 'no' or 'not sure': let down.</b></p>
+<p><b>On the 'last chance'.</b> The thought 'this is my only chance' has wounded more animals than any other. <b>Another chance will come.</b> There are a lot of sambar.</p>
+<p><b>If you shoot and then think 'that did not feel right':</b> treat it as a hit. Do not assume a miss. Look for the arrow and signs (see the next page).</p>
+<div class="short">Write the checklist on a card. Rehearse it on a 3D target and on your walks. By the time it matters, it should run itself.</div>
+</section>
+<section class="pg" data-t="After the Shot: Reading, Waiting, Tracking"><h3>After the Shot: Reading, Waiting, Tracking</h3>
+<p>The shot is the start of the job, not the end.</p>
+<p><b>1. Watch.</b> Keep your eyes on the animal until it is out of sight. Note <b>exactly where it was standing</b> and <b>the direction it ran</b>. Listen: a <b>crash</b> or a sudden silence after a short run often means a quick kill. Mark the spot with a bit of tape or by noting a landmark.</p>
+<p><b>2. Check the arrow.</b> Find it. Look at what is on it.</p>
+<div class="tw"><table><thead><tr><th>What you see on the arrow</th><th>Probably means</th></tr></thead><tbody><tr><td>Bright red, pinkish and <b>frothy</b> blood</td><td>Lungs: a quick kill. Wait, then track</td></tr><tr><td>Dark red blood, no bubbles</td><td>Muscle or liver: usually fatal but slower</td></tr><tr><td><b>Green, brown or smelly</b> stomach contents</td><td><b>Gut shot.</b> Wait much longer; it will take hours</td></tr><tr><td>Very little blood, <b>white fat or hair</b></td><td>Possibly a brush with the leg, shoulder or only skin. Be careful</td></tr></tbody></table></div>
+<p><b>3. Wait (this is the hardest bit).</b> Back out <b>quietly</b> and give the animal time to lie down and die.</p>
+<ul><li><b>Lung or heart:</b> wait about <b>30 minutes</b> minimum.</li><li><b>Liver or uncertain:</b> wait <b>a few hours</b>.</li><li><b>Gut:</b> wait <b>many hours</b> (often overnight, if the law and conditions allow). Pushing it too early makes it run and lose the blood trail.</li><li><b>If in doubt, wait longer.</b></li></ul>
+<p><b>4. Track.</b> Walk the blood trail slowly. Mark each drop with tape. Look <b>ahead</b> and <b>sideways</b>, not just down. Use a torch and two people if possible. <b>Do not walk on the trail</b> so you do not destroy it. If the blood stops, <b>circle in widening loops</b> around the last sign.</p>
+<p><b>5. Finish it.</b> If you find the animal <b>alive</b>, take a <b>second arrow</b> quickly at close range to the vitals, or use the means your licence and the law allow. <b>Plan this before the hunt.</b></p>
+<p><b>6. If you cannot find it.</b> Keep searching, ask for help from other hunters, and know the rules about crossing onto neighbouring land. Learn from it.</p>
+<div class="short">If you wound an animal, you owe it everything you have. That is the deal you signed up to.</div>
+</section>
+<section class="pg" data-t="Field Care: Respect Means Using All of It"><h3>Field Care: Respect Means Using All of It</h3>
+<p>A clean kill means nothing if the meat is wasted. The ethical chain ends on the plate.</p>
+<p><b>Get it cool, clean and dry.</b></p>
+<ol><li><b>Field dress</b> (remove the guts) <b>promptly</b>, with a sharp knife, <b>without puncturing</b> the stomach or intestines. Spilled gut contents ruin meat.</li><li><b>Cool the carcass fast.</b> In warm weather, speed matters: <b>quarter it and get the meat cool</b> (in a cooler with ice, or hung in a cool, shaded, fly-free place).</li><li><b>Keep it clean and covered</b> (game bags, fly-proof cover). Flies are the enemy.</li><li><b>Hang the meat</b> in a cool place (below about 5 degrees Celsius) for a day or two if you have the setup, or butcher as soon as you can.</li><li><b>Take everything good:</b> backstraps, tenderloins, rump, shoulders, neck (slow-cook), and the trim. Sambar is lean, so cook it gently.</li></ol>
+<p><b>Dispose of the rest properly.</b> Leave remains where the law and landowner allow, away from tracks and water.</p>
+<p><b>Cook it.</b> Venison (with a bit of fat, slow, low) is a reward. Share it. You are in a long tradition.</p>
+<p><b>Reflect.</b> After a kill, take a minute. Many hunters say a quiet thank-you. Whatever you believe, take that minute. It keeps the whole thing honest.</p>
+<div class="short">If you cannot or will not use the meat, you should not shoot the animal.</div>
+</section>
+<section class="pg" data-t="Top Pitfalls and a Practice Plan"><h3>Top Pitfalls and a Practice Plan</h3>
+<p><b>The Guide's list of ways people ruin a shot, in rough order of frequency.</b></p>
+<ol><li><b>Shooting out of range</b> (too far for your ability).</li><li><b>Poor angle</b>: shooting quartering-toward or head-on.</li><li><b>Not ranging</b> the spot.</li><li><b>Flinching or punching the release</b> (target panic).</li><li><b>Gripping the bow</b> (torque).</li><li><b>Dropping the bow arm</b> too early.</li><li><b>Shooting through brush.</b></li><li><b>A dull or loose broadhead.</b></li><li><b>An untuned bow:</b> broadheads flying differently from field points.</li><li><b>Letting adrenaline make the decision</b> (buck fever).</li><li><b>Not waiting</b> long enough before tracking.</li><li><b>Sloppy tracking:</b> walking on the blood trail.</li><li><b>Shooting without a backstop.</b></li><li><b>Giving up too early.</b></li><li><b>Not being able to draw at 50 lb</b> and trying anyway.</li></ol>
+<p><b>A practice plan (12 weeks).</b></p>
+<div class="tw"><table><thead><tr><th>Weeks</th><th>Focus</th></tr></thead><tbody><tr><td>1 to 3</td><td>Form at 10 m, blank bale, then target. Build the shot cycle into habit.</td></tr><tr><td>4 to 6</td><td>Distances to 20 m. Ten-arrow tests. Tune the bow properly.</td></tr><tr><td>7 to 9</td><td>Field shooting: kneeling, sitting, uphill and downhill, unknown distances, with a rangefinder.</td></tr><tr><td>10 to 12</td><td>Broadheads into foam. 3D targets at random angles. Heart-rate drills (jog, then shoot). Practise the go or no-go checklist out loud.</td></tr></tbody></table></div>
+<p><b>Then keep going.</b> Shoot a little every week, all year. The season is short; the practice is the real hunt.</p>
+<p><b>Join a club</b> or find an experienced bowhunter to mentor you. A pair of eyes watching your form is worth a hundred videos.</p>
+<div class="short">Know your limit, hold to it, and be the hunter the animal would not mind meeting. That is the whole of it.</div>
+</section></div>`
+      ],
+      see:["bowbible","guitar"] },
     { id:"guitar", edited:"2026-12-05", cat:"Hunt's Hobbies", title:"Your Guitar Is a Tuned Weapon: DADGAD, Harmonics and the Maths of a Shaking String",
       quote:["Every note you have ever loved is somebody multiplying by a small number."],
       text:[

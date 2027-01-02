@@ -599,7 +599,7 @@ function initBooks(){
   const sh=$('#sheet'); sh.classList.toggle('bookmode',!!sh.querySelector('.book'));
   sh.querySelectorAll('.book').forEach(bk=>{
     const un=isUnlocked('bowprize'); const pg=[...bk.querySelectorAll('.pg')].filter(p=>!p.dataset.lock||un), n=pg.length, key='mgbk-'+(bk.dataset.book||'x');
-    const gate=bk.dataset.gate==='1'; let cur=0, mx=0; if(!gate){try{cur=Math.min(n-1,Math.max(0,parseInt(localStorage.getItem(key),10)||0))}catch(e){}}
+    const gate=bk.dataset.gate==='1'; if(gate&&bk.dataset.keep==='1'){try{const kp=JSON.parse(localStorage.getItem('mgok-'+(bk.dataset.book||'x'))||'[]');pg.forEach(p=>{if(kp.includes(p.dataset.t))p.dataset.ok='1'})}catch(e){}} let cur=0, mx=0; if(!gate){try{cur=Math.min(n-1,Math.max(0,parseInt(localStorage.getItem(key),10)||0))}catch(e){}}
     const bar=document.createElement('div'); bar.className='bk-bar';
     bar.innerHTML='<div class="bk-prog"><i></i></div><div class="bk-row"><button data-bk="prev">&lsaquo; Prev</button><button data-bk="toc" class="bk-mid"><b></b><span></span></button><button data-bk="next">Next &rsaquo;</button></div><div class="bk-toc" hidden></div>';
     bk.appendChild(bar);
@@ -688,12 +688,14 @@ document.addEventListener('click',e=>{
   if(blank){res.textContent='Answer every question first ('+blank+' left, marked in gold).';return}
   if(bad){res.textContent=bad+' wrong (marked in gold). Go back over the page and try again.';return}
   sec.dataset.ok='1';
+  if(bk.dataset.keep==='1'){try{const k='mgok-'+(bk.dataset.book||'x'),kp=JSON.parse(localStorage.getItem(k)||'[]'); if(!kp.includes(sec.dataset.t)){kp.push(sec.dataset.t);localStorage.setItem(k,JSON.stringify(kp))}}catch(e){}}
   const fin=z.dataset.final==='1';
-  res.textContent=fin?'All correct. You have graduated. Close this entry and open it again to go round once more, because repetition is the point.':(bk.dataset.gate==='1'?'All correct. The next page is unlocked.':'All correct. Well read.');
+  res.textContent=fin?(bk.dataset.keep==='1'?'All correct. You have graduated. Go and play something.':'All correct. You have graduated. Close this entry and open it again to go round once more, because repetition is the point.'):(bk.dataset.gate==='1'?'All correct. The next page is unlocked.':'All correct. Well read.');
   if(bk.dataset.progress) bk.dispatchEvent(new CustomEvent('mgpass',{detail:{i:[...bk.querySelectorAll('.pg')].indexOf(sec),res:res}}));
   if(bk._go) bk._go(bk._cur(),false);
 });
 document.addEventListener('click',e=>{
+  const r=e.target.closest('[data-bkreset]'); if(r){e.preventDefault(); const k=r.dataset.bkreset; try{localStorage.removeItem('mgok-'+k);localStorage.removeItem('mgbk-'+k)}catch(x){} openEntry('musictheory'); return}
   const b=e.target.closest('[data-bk],[data-bkgo]'); if(!b) return;
   const bk=b.closest('.book'); if(!bk||!bk._go) return;
   e.preventDefault();
