@@ -208,6 +208,40 @@ window.GUIDE = {
         "Camp anywhere on the block except <b>the main drive</b> and <b>the road down to Recovery Lane.</b> The house septic can't handle a campsite, so take your waste with you. Bring a portable toilet, or a bucket and bags."
       ],
       see:["trench","recovery"] },
+    { id:"kevin", edited:"2026-11-25", cat:"Rules", title:"What to Do If You Find Yourself Running Into Kevin", pins:[[43.3,33.6],[43.4,52.8]],
+      quote:["Kevin sighted."],
+      text:[
+        `<b>Kevin</b> is a red-bellied black snake: glossy black on top, a flash of red down the sides and belly, and a general air of having somewhere better to be. He lives near the Mind Garden gully, has done so for far longer than any of us have been coming here, and holds no opinion whatsoever about your plans for the day. The Guide has found no record of Kevin ever paying rent. This has never come up.`,
+        `The most important thing to understand about Kevin is that he does not want to meet you either. Of all the things on the property capable of ruining your afternoon, Kevin is the one most determined not to. His entire strategy is to leave. The only thing that turns this into a problem is you, standing in the way of it.`,
+        `<div style="margin:18px 0 6px"><img src="photos/snake.jpg" alt="" style="width:100%;border-radius:12px;display:block"><div style="font-size:12px;color:var(--mute);line-height:1.45;margin:6px 4px 0"><b>Kevin, in the wild.</b> A real sighting on the block, and the best camouflage in the Guide. Look left of the rock, among the sticks: he is the dark, glossy shape about halfway down. He is not hiding from you. He is simply better at this than you are at noticing.</div></div>`,
+        `<div style="margin:18px 0 6px"><img src="photos/kevin-zoom.jpg" alt="" style="width:100%;border-radius:12px;display:block"><div style="font-size:12px;color:var(--mute);line-height:1.45;margin:6px 4px 0"><b>Kevin, zoomed in.</b> Glossy, calm, and entirely uninterested in the camera.</div></div>`,
+        `<div class="sec">Hunt's Spirit Animal</div>`,
+        `The Guide has reviewed the evidence and hereby declares that Kevin is Hunt's spirit animal. This was not Hunt's idea. It is the Guide's finding, and it is final. The Guide has applied the same rigour here as Hunt applies to the grading of termite mounds, where he is the foremost expert in the known universe and holds the highest accreditation of The Official Termite Mound Ranking Society of the World. A man who can look at a mound for a very long time and produce a correct number can also look at a snake for a very long time and recognise a kindred spirit. For the method, see <a href="#" data-open="termites">The Definitive Guide to Ranking Termite Mounds</a>. Both are at their best in the gully. Both go quiet when anyone gets too close, and both can be deadly. Both have been on this block longer than any visitor, and both are entirely sure of the way out, of which you are, centrally, not.`,
+        `<b>If you see Kevin:</b>`,
+        `<ol>
+          <li><b>Stop.</b> Don't leap backwards, don't lunge forwards, don't attempt an interpretive dance.</li>
+          <li>Find where his whole body is, then check where everyone else's feet are.</li>
+          <li>Give him room: a few metres is the polite minimum. He'll go the moment you give him somewhere to go.</li>
+          <li>Back away slowly, or take the long way round. The gully isn't going anywhere. Kevin might be.</li>
+          <li>Tell the others, calmly. Not &ldquo;SNAKE&rdquo;. More &ldquo;Kevin's over there&rdquo;.</li>
+        </ol>`,
+        `<b>Things not to do:</b> pat him, pick him up, throw things at him, creep in for a closer photo, or try to kill him (snakes are protected in Victoria, and Kevin was here first).`,
+        `The Guide understands that, depending on the hour, Kevin may appear to be a message from the universe, a shimmering ribbon of ancient wisdom, or the most beautiful thing you have ever seen. He may well be all three. He is also a snake. Appreciate him from a distance that would be considered excessive at a dinner party.`,
+        `<b>If Kevin has bitten someone</b> (extremely unlikely, and entirely avoidable by not standing on him), treat it as an emergency no matter how fine they feel:`,
+        `<ol>
+          <li>Keep the person calm and <b>completely still</b>. Movement spreads venom.</li>
+          <li>Call <b>000</b>. No signal? Send one person up to the Door to get it, and everyone else stays put.</li>
+          <li>Apply a <b>pressure immobilisation bandage</b>: firm, over the bite and then up the whole limb, as snug as you'd do for a sprained ankle, then splint the limb. Don't wash the bite and don't take clothes off.</li>
+          <li>Keep them still until the ambulance arrives. No cutting, no sucking, no tourniquet.</li>
+        </ol>`,
+        `Symptoms can be hard to tell apart from the dose, which is exactly why you don't wait around to find out. Poisons Information is <b>13 11 26</b>.`,
+        `<div class="sec">Super Cool Facts About Kevin</div>`,
+        `<ol><li><b>He has a Latin name.</b> <i>Pseudechis porphyriacus</i>. The second word has to do with the colour purple, which is a bold choice for a snake that is black and red.</li><li><b>He swims.</b> Red-bellied blacks love the water's edge, swim well, and will happily hunt in and around creeks. This is why you should look before you step near the river.</li><li><b>He eats frogs, lizards and other snakes.</b> He will eat other snakes, which is a good reason to be pleased he is on the property. He also has some resistance to cane toad toxin, which is more than most can say.</li><li><b>He is mostly bluff.</b> A cornered Kevin will flatten his neck, hiss and make mock strikes, often with his mouth closed. He is announcing a position, not issuing a threat.</li><li><b>He gives birth to live young.</b> Kevin's relatives do not lay eggs. A mother has a dozen or so babies, fully formed, and they are on their own from the first day.</li><li><b>He is shy, even among his own.</b> Males wrestle each other upright in what is called a combat dance. It looks like a slow, glossy tango. It is not romantic.</li><li><b>He is seasonal.</b> Kevin is slow in the cold and far more active when the days warm up. The summer solstice is peak Kevin. The winter solstice is probably a long nap.</li><li><b>His venom is real, his reputation is mostly not.</b> Bites are rare and almost always happen when someone steps on him, picks him up or tries to kill him. They are still a medical emergency, which is why the steps below matter.</li></ol>`,
+        `<i>Kevin is a protected native animal. He has outlived everyone's opinion of him. Be worthy of him.</i>`,
+        `<div class="short"><b>The short version:</b> See Kevin. Stop. Leave him alone. Let him leave. Tell the others. Carry on. Note that Kevin has never lost Mind Garden, as he lives there. The Guide considers this deeply unfair.</div>`,
+        `<i>Kevin has been sighted at two spots on the map. Kevin does not read maps and moves about, so treat the dots as suggestions.</i>`
+      ],
+      see:["gully","easy","termites"] },
     { id:"substances", edited:"2026-12-11", cat:"Rules", title:"Drugs: What's Banned",
       text:[
         `<div class="sec">This Is Not the Place for a Mega Dose</div>`,
@@ -866,40 +900,6 @@ window.GUIDE = {
         `<div class="short">Somewhere in the Americas a butterfly is sitting on a leaf with 89 on its back and no idea. This is as close as the Guide can get to a religion.</div>`
       ],
       see:["rubenqubit","synchronicities"] },
-    { id:"kevin", edited:"2026-11-25", cat:"Things", title:"What to Do If You Find Yourself Running Into Kevin", pins:[[43.3,33.6],[43.4,52.8]],
-      quote:["Kevin sighted."],
-      text:[
-        `<b>Kevin</b> is a red-bellied black snake: glossy black on top, a flash of red down the sides and belly, and a general air of having somewhere better to be. He lives near the Mind Garden gully, has done so for far longer than any of us have been coming here, and holds no opinion whatsoever about your plans for the day. The Guide has found no record of Kevin ever paying rent. This has never come up.`,
-        `The most important thing to understand about Kevin is that he does not want to meet you either. Of all the things on the property capable of ruining your afternoon, Kevin is the one most determined not to. His entire strategy is to leave. The only thing that turns this into a problem is you, standing in the way of it.`,
-        `<div style="margin:18px 0 6px"><img src="photos/snake.jpg" alt="" style="width:100%;border-radius:12px;display:block"><div style="font-size:12px;color:var(--mute);line-height:1.45;margin:6px 4px 0"><b>Kevin, in the wild.</b> A real sighting on the block, and the best camouflage in the Guide. Look left of the rock, among the sticks: he is the dark, glossy shape about halfway down. He is not hiding from you. He is simply better at this than you are at noticing.</div></div>`,
-        `<div style="margin:18px 0 6px"><img src="photos/kevin-zoom.jpg" alt="" style="width:100%;border-radius:12px;display:block"><div style="font-size:12px;color:var(--mute);line-height:1.45;margin:6px 4px 0"><b>Kevin, zoomed in.</b> Glossy, calm, and entirely uninterested in the camera.</div></div>`,
-        `<div class="sec">Hunt's Spirit Animal</div>`,
-        `The Guide has reviewed the evidence and hereby declares that Kevin is Hunt's spirit animal. This was not Hunt's idea. It is the Guide's finding, and it is final. The Guide has applied the same rigour here as Hunt applies to the grading of termite mounds, where he is the foremost expert in the known universe and holds the highest accreditation of The Official Termite Mound Ranking Society of the World. A man who can look at a mound for a very long time and produce a correct number can also look at a snake for a very long time and recognise a kindred spirit. For the method, see <a href="#" data-open="termites">The Definitive Guide to Ranking Termite Mounds</a>. Both are at their best in the gully. Both go quiet when anyone gets too close, and both can be deadly. Both have been on this block longer than any visitor, and both are entirely sure of the way out, of which you are, centrally, not.`,
-        `<b>If you see Kevin:</b>`,
-        `<ol>
-          <li><b>Stop.</b> Don't leap backwards, don't lunge forwards, don't attempt an interpretive dance.</li>
-          <li>Find where his whole body is, then check where everyone else's feet are.</li>
-          <li>Give him room: a few metres is the polite minimum. He'll go the moment you give him somewhere to go.</li>
-          <li>Back away slowly, or take the long way round. The gully isn't going anywhere. Kevin might be.</li>
-          <li>Tell the others, calmly. Not &ldquo;SNAKE&rdquo;. More &ldquo;Kevin's over there&rdquo;.</li>
-        </ol>`,
-        `<b>Things not to do:</b> pat him, pick him up, throw things at him, creep in for a closer photo, or try to kill him (snakes are protected in Victoria, and Kevin was here first).`,
-        `The Guide understands that, depending on the hour, Kevin may appear to be a message from the universe, a shimmering ribbon of ancient wisdom, or the most beautiful thing you have ever seen. He may well be all three. He is also a snake. Appreciate him from a distance that would be considered excessive at a dinner party.`,
-        `<b>If Kevin has bitten someone</b> (extremely unlikely, and entirely avoidable by not standing on him), treat it as an emergency no matter how fine they feel:`,
-        `<ol>
-          <li>Keep the person calm and <b>completely still</b>. Movement spreads venom.</li>
-          <li>Call <b>000</b>. No signal? Send one person up to the Door to get it, and everyone else stays put.</li>
-          <li>Apply a <b>pressure immobilisation bandage</b>: firm, over the bite and then up the whole limb, as snug as you'd do for a sprained ankle, then splint the limb. Don't wash the bite and don't take clothes off.</li>
-          <li>Keep them still until the ambulance arrives. No cutting, no sucking, no tourniquet.</li>
-        </ol>`,
-        `Symptoms can be hard to tell apart from the dose, which is exactly why you don't wait around to find out. Poisons Information is <b>13 11 26</b>.`,
-        `<div class="sec">Super Cool Facts About Kevin</div>`,
-        `<ol><li><b>He has a Latin name.</b> <i>Pseudechis porphyriacus</i>. The second word has to do with the colour purple, which is a bold choice for a snake that is black and red.</li><li><b>He swims.</b> Red-bellied blacks love the water's edge, swim well, and will happily hunt in and around creeks. This is why you should look before you step near the river.</li><li><b>He eats frogs, lizards and other snakes.</b> He will eat other snakes, which is a good reason to be pleased he is on the property. He also has some resistance to cane toad toxin, which is more than most can say.</li><li><b>He is mostly bluff.</b> A cornered Kevin will flatten his neck, hiss and make mock strikes, often with his mouth closed. He is announcing a position, not issuing a threat.</li><li><b>He gives birth to live young.</b> Kevin's relatives do not lay eggs. A mother has a dozen or so babies, fully formed, and they are on their own from the first day.</li><li><b>He is shy, even among his own.</b> Males wrestle each other upright in what is called a combat dance. It looks like a slow, glossy tango. It is not romantic.</li><li><b>He is seasonal.</b> Kevin is slow in the cold and far more active when the days warm up. The summer solstice is peak Kevin. The winter solstice is probably a long nap.</li><li><b>His venom is real, his reputation is mostly not.</b> Bites are rare and almost always happen when someone steps on him, picks him up or tries to kill him. They are still a medical emergency, which is why the steps below matter.</li></ol>`,
-        `<i>Kevin is a protected native animal. He has outlived everyone's opinion of him. Be worthy of him.</i>`,
-        `<div class="short"><b>The short version:</b> See Kevin. Stop. Leave him alone. Let him leave. Tell the others. Carry on. Note that Kevin has never lost Mind Garden, as he lives there. The Guide considers this deeply unfair.</div>`,
-        `<i>Kevin has been sighted at two spots on the map. Kevin does not read maps and moves about, so treat the dots as suggestions.</i>`
-      ],
-      see:["gully","easy","termites"] },
     { id:"neil", edited:"2026-12-05", cat:"Things", title:"Neil, Spiritually", pins:[[49.9,77.3]],
       quote:["Hanging out with Neil, he's spiritually advanced, you won't get it."],
       text:[
