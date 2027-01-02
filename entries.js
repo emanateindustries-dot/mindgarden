@@ -3460,7 +3460,7 @@ window.GUIDE = {
         `<i>Hunt</i>`
       ],
       see:["panic"] },
-    { id:"lyrebirds", edited:"2027-01-02", by:"claude", cat:"Hunt's Hobbies", title:"The Lyrebird Keeps the Tune",
+    { id:"lyrebirds", edited:"2027-01-02", by:"claude", cat:"Hunt's Hobbies", title:"Free Airtime on Nature's Dime: Teaching the Lyrebirds to Play My Songs",
       quote:["A song lasts as long as somebody keeps singing it."],
       text:[
         `Buried in a list called <a href="#" data-open="easyforyou">Not Done Yet</a> is a line the Guide has not been able to put down. Hunt wants to build the YouTube channel, and part of it is <i>teaching the lyrebirds his own music, so that some of him can live on through the birds on the property.</i> The list goes straight on to the next item. The Guide has decided to stop there and take a closer look.`,
@@ -3482,6 +3482,7 @@ window.GUIDE = {
         `<div class="sec">Why It Would Work, and Why It Might Not</div>`,
         `A recording keeps a moment. A lyrebird keeps the tune going, changes it slightly, hands it on, and does it without anyone's permission, which is the only way music has ever lasted. Whoever made it does not get the final say. That is the price, and the Guide suspects it is the price Hunt has already accepted.`,
         `It also fits the man. Hunt takes the long view on life and is a strategist by habit, and a plan that only pays off after he is gone is exactly the kind of plan he would make. Most people plant for next season. He is planting for the next generation of birds.`,
+        `And it is, underneath, an exploit, which is the thing Hunt loves most. Nature has already built a broadcast network. It has no licence fees, no servers, no schedule and no off switch, and it runs every winter on a loyal audience of birds that repeat what they hear for twenty years. Hunt is not paying for any of it. He is walking in, plugging in a guitar that is not plugged in, and getting free airtime on nature's dime. It is the same instinct that found <a href="#" data-open="sockpuppets">the back of the universe</a>: find the system, find the gap, and use it.`,
         `The honest odds are not good. A lyrebird learns from what it hears near its territory, in its own season, and it takes what it likes. It may copy the guitar on day one, or never. It may pick up the kookaburra, the phone notification and the sound of a gate, and skip the phrase altogether. Nobody can promise it. But the unplugged channel is already the right experiment: no amp, no speech, nothing between the guitar and the place. The birds will be hearing the real thing, the same way, many times over.`,
         `<div class="sec">What It Is Worth to the Channel</div>`,
         `Everything the channel was going to do gets a second purpose. Each clip is a performance, and it is also a lesson delivered to an audience that happens to have perfect pitch and a long memory. A viewer could watch a single phrase get played across a season, and then, one winter, hear it come back from the trees. The Guide does not know another channel with an ending like that.`,
