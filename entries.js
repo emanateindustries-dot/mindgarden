@@ -2798,7 +2798,7 @@ window.GUIDE = {
 <p>Go and look at the gully at dawn.</p>
 </section></div>`
       ],
-      see:["spiders","huntpacks"] },
+      see:["spiders"] },
     { id:"whynot", edited:"2026-12-06", cat:"Things", title:"Why Deep Thought Was Wrong",
       quote:["The question is still missing. The answer is at the bottom, and you will have to read all of this to get there."],
       text:[
@@ -3075,27 +3075,6 @@ window.GUIDE = {
         `<div class="short">Not everything you see is as it seems. If you took more than half of the bold headlines at face value, you are normal. If you took all of them, you will be a wonderful dinner guest and the Guide would like to sit next to you.</div>`
       ],
       see:["rabbitholes","sandtalks"] },
-    { id:"huntpacks", edited:"2026-11-23", cat:"Things", title:"What Hunt Actually Packs",
-      text:[
-        `This is what Hunt really puts in the bag.`,
-        `<ul>
-          <li><b>First aid kit.</b> Always. See <a href="#" data-open="savealife">How to Save a Life</a>.</li>
-          <li><b>Snake bite kit.</b> It is the bush, and <a href="#" data-open="kevin">Kevin</a> lives here. Hunt hopes never to use it, and carries it anyway.</li>
-          <li><b>Three litres of iced water in a yellow Yeti.</b> The ice is the point. Water that is still cold at 2 pm is a small miracle on a hot day.</li>
-          <li><b>Coconut water.</b> For the electrolytes, and because it tastes like a holiday.</li>
-          <li><b>Lots of fruit, and especially mandarins.</b> A lot of them. They are the easiest thing in the world to eat on a climb, and they come in their own wrapping, which goes back in the zip lock bag.</li>
-          <li><b>Good headphones that can let the bush in.</b> The kind with a transparency mode that feeds the outside sound through with the music. It is literally bird country out here, and the bird calls become part of the music, so Hunt wants to hear both. There are also a lot of mounds.</li>
-          <li><b>A small speaker, if he is with a duo or a trio.</b> A small one, shared out among the group, and not turned up.</li>
-          <li><b>A small hammock.</b> For resting, or dancing, at Mind Garden.</li>
-          <li><b>Good hiking shoes, not boots.</b> A personal choice, and Hunt will defend it. The Guide notes only that a shoe that is comfortable at kilometre one is still comfortable at kilometre ten.</li>
-          <li><b>Some lollies.</b> For morale. A small sugar hit at the right moment on a climb is worth more than a motivational speech.</li>
-          <li><b>His trail slice.</b> Packed with good intentions. In practice, he usually tries to grab the Mind Garden slice from Leatherman instead, which is the better slice, and which he has to ask for like everybody else.</li>
-          <li><b>Donkey piss.</b> See <a href="#" data-open="donkeypiss">donkey piss</a>.</li>
-          <li><b>Sambar slice.</b> Hunt makes it himself. He is not sure on the ingredients yet, so the Guide will not guess.</li>
-          <li><b>Venison jerky.</b> Salty, chewy and made to last in a bag all day.</li>
-        </ul>`
-      ],
-      see:["leave","savealife","kevin","donkeypiss"] },
     { id:"hiredmower", edited:"2026-11-18", cat:"Things", title:"So I've Hired Hunt's Mower. What Next?",
       text:[
         `Don't panic. And, before anything else, <b>well done</b>.`,
