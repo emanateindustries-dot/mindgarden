@@ -7053,8 +7053,8 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `<i>The Guide is not a counsellor. If you or someone you know needs help right now, ring Lifeline on 13 11 14, or 000 in an emergency.</i>`
       ],
       see:["rules"] },
-    { id:"secret", edited:"2026-12-06", cat:"Things", title:"The Secret to Life",
-      text:[`<div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;margin:0 -22px 10px;padding:10px 22px;background:var(--paper);border-bottom:1px solid var(--line);font:700 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)"><span>Easy way out</span><button onclick="closeSheet()" aria-label="Close" style="width:32px;height:32px;border-radius:50%;border:0;background:#e9e7df;font-size:20px;line-height:1;color:var(--ink)">&times;</button></div>`,`It begins with being able to <a href="mower.html">hire Hunt's mower</a>. The Guide can only report that Hunt lets absolutely anyone use his mower, that it is a totally free service, and that he takes a keen interest in who does. It is all booked through the app, because it is such a good community service. And the final answer is at the footnote of this page.`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`,`<div class="loop" aria-hidden="true" style="height:6000px"></div>`],
+    { id:"secret", edited:"2027-01-02", cat:"Things", title:"The Secret to Life",
+      text:[`<p style="font-size:1.25em;margin:28px 0 6px"><i>&ldquo;There is no secret ingredient.&rdquo;</i></p>`,`<p><i>Kung Fu Panda</i></p>`],
       see:[] }
   ]
 };
