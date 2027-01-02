@@ -2108,24 +2108,6 @@ window.GUIDE = {
         `<b>Please do not copy this.</b> Hunt's red-bellied black snakes are venomous, even though they are shy and want nothing to do with you. Do not approach, touch or feed a snake, and do not sit still near one to see what happens. Stay well back, keep kids away, and call a licensed snake catcher if one is near the house. If someone is bitten, keep them still, apply a firm bandage along the whole limb (pressure immobilisation), and call <b>Triple Zero (000)</b> straight away.`
       ],
       see:["kevin","guitar","pacifier"] },
-    { id:"abandonedworthit", edited:"2026-12-11", cat:"Things", title:"All the Things Abandoned but Were Worth It",
-      text:[
-        `This is where you find the tools we build. Some of them got left behind before they were finished, and they were worth building anyway.`,
-        `<div class="sec">The 3D Cymatic Tool</div>`,
-        `This is the <b>earlier version</b> of Hunt's 3D cymatic tool. It has all the tools, and it came before the dance version, the one that could import tracks as well. It is black and white. <a href="https://claude.ai/artifact/8PoNButpDp1c3YngV5RveC" target="_blank" rel="noopener">Open the 3D cymatic tool.</a>`,
-        `<div class="sec">Hire Hunt's Mower</div>`,
-        `A <b>totally free service</b>. <a href="mower.html">Hire Hunt's mower.</a> See also <a href="#" data-open="hiredmower">So I've Hired Hunt's Mower. What Next?</a>`,
-        `<div class="sec">Touch Typing Trainer</div>`,
-        `A touch typing trainer. <a href="https://claude.ai/artifact/WUGcsaFd3aR8b5eyWBGee6" target="_blank" rel="noopener">Open the Touch Typing Trainer.</a>`,
-        `<div class="sec">Cymatic VJ</div>`,
-        `Another cymatics tool. <a href="https://claude.ai/artifact/PkxfjVnkf59CT36JxmWjWp" target="_blank" rel="noopener">Open Cymatic VJ.</a>`,
-        `<div class="sec">Guitar Chord Chart</div>`,
-        `The 56 standard chords, extra chord types, and moveable shapes for sharps and flats. <a href="https://claude.ai/artifact/3C4UsDrp52cBN319tRugui" target="_blank" rel="noopener">Open the Guitar Chord Chart.</a>`,
-        `<div class="sec">Daily Guitar Practice Sheet</div>`,
-        `A one-page sheet for the day's guitar practice. <a href="https://claude.ai/artifact/Lcasd9F6iXwwbENef4smSm" target="_blank" rel="noopener">Open the Daily Guitar Practice Sheet.</a>`,
-        `<div class="short">Every new tool gets added to this page as it is built.</div>`
-      ],
-      see:["hiredmower"] },
     { id:"marketgarden", edited:"2026-12-06", cat:"Things", title:"Breastfeeding for Your Home",
       quote:["Cold air runs downhill like water. Find out where it sleeps."],
       text:[
