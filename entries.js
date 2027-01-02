@@ -3883,40 +3883,51 @@ window.GUIDE = {
     { id:"ethicalveganism", edited:"2026-12-06", cat:"Hunt's Hobbies", title:"ethical veganism",
       quote:["If you cannot be sure of a clean kill, the correct number of arrows to shoot is none."],
       text:[
-        `<p style="margin-bottom:6px">How to shoot a compound bow correctly, the pitfalls that catch people, and how to make an ethical kill on a sambar. Flick through with the buttons at the bottom.</p>`,
-        `<div class="book" data-book="ethicalveganism"><section class="pg" data-t="Read This First: Why It Is Called That" data-ch="Ethical Veganism (Entry Under 'Ironic Names')"><h3>Read This First: Why It Is Called That</h3>
+        `<p style="margin-bottom:6px">How to set a compound bow up, tune it, and become a better shot, for when you are well enough to start again. The hunting comes after, at the back. Flick through with the buttons at the bottom.</p>`,
+        `<div class="book" data-book="ethicalveganism"><section class="pg" data-t="Read This First: Why It Is Called That" data-ch="Part One: Set the Bow Up"><h3>Read This First: Why It Is Called That</h3>
 <p>The Guide admits the title is a joke. It is also, annoyingly, a serious point.</p>
 <p>Most meat in the world comes from an animal you never met, killed by a person you will never meet, in a building you will never see. A hunter takes all of that back. <b>You</b> decide, <b>you</b> pick the moment, <b>you</b> carry the weight of it, and if you get it wrong the animal pays for your mistake. That is where the ethics lives. Not in the camo.</p>
-<p>This entry is about doing it <b>properly with a compound bow on a sambar deer</b>: shooting the bow correctly, the traps that catch people, and what it takes to kill cleanly. It is not about doing it fast, or doing it cheap, or doing it for a photo.</p>
+<p>So this entry starts where that responsibility starts: <b>with the bow.</b> First a bow that fits you and is set up and tuned properly. Then a shot you can repeat on a bad day. Then a way back to shooting slowly, for when you are well enough to start again. The hunting itself, the law, the animal, the tracking, is at the back, for later, once the shooting is boring.</p>
 <p><b>Three promises you make before you ever nock an arrow.</b></p>
 <ol><li><b>I only shoot when I am confident of a quick, clean kill.</b> Not hopeful. Confident.</li><li><b>If I hit it, I do everything to find it.</b> Every time. Even at midnight in a gully full of blackberry.</li><li><b>I use what I kill.</b> The meat is the point.</li></ol>
-<p><b>The honest truth about bows.</b> A bow kills by <b>blood loss</b>, not shock. A good arrow through the lungs or heart means the animal usually runs a short way and drops within seconds to a minute or so. A bad arrow means a slow, miserable, preventable death. The whole discipline of bowhunting is making sure you only ever take the first kind.</p>
-<div class="short">If any part of this feels like a chore, you are not ready to hunt yet. That is fine. Practise more. The deer is not going anywhere (there are a lot of sambar).</div>
+<p><b>The honest truth about bows.</b> A bow kills by <b>blood loss</b>, not shock. A good arrow through the lungs or heart means the animal usually runs a short way and drops within seconds to a minute or so. A bad arrow means a slow, miserable, preventable death. Almost every bad arrow starts with a bow that was not fitted, not tuned, or not practised with. That is all fixable, and it is what the next pages are for.</p>
+<p><i>If any part of this feels like a chore, you are not ready to hunt yet. That is fine. Practise more. The deer is not going anywhere (there are a lot of sambar).</i></p></section>
+<section class="pg" data-t="Fit the Bow to You"><h3>Fit the Bow to You</h3>
+<p>A bow that does not fit you fights you on every shot. Fit comes before everything else, including tuning.</p>
+<p><b>Draw length.</b> This is how far back your hand sits at full draw, and it sets your anchor, your alignment and how the bow feels. A rough starting guess: stand with your arms straight out to the sides and measure fingertip to fingertip, then <b>divide by 2.5</b>. The answer is your draw length in inches, give or take. It is a starting point only. A good archery shop will measure you properly and set the cam module or draw-length adjustment to match. If the bow is too long for you, you lean back and strain. Too short, and you crowd the string and lose power.</p>
+<p><b>Draw weight.</b> The legal minimum for sambar is <b>50 lb</b>. The right weight for you is the <b>heaviest you can draw smoothly, every time, with no shaking and no shoulder shrugging.</b> Try this test: raise the bow toward the target, draw in one smooth motion using your back, hold for ten seconds, and let down under control. If you cannot do that ten times in a row, the bow is too heavy for you today. Most compounds let you back the limb bolts off a few turns to drop the weight (usually around 10 lb of range, check your manual). Going lighter for a while is not a step backwards. A 50 lb bow you can hold steady will put more arrows where you want them than a 60 lb bow you are fighting.</p>
+<p><b>Let-off and holding weight.</b> A compound has cams that let off most of the draw weight at full draw, often 75 to 90 percent. So a 50 lb bow at 80 percent let-off holds only about 10 lb at full draw. The hard part is getting to the wall. Once you are there, you can aim.</p>
+<p><b>Left or right.</b> Shoot with the bow hand and the <b>dominant eye</b> matched. If your eye and your hand do not agree, a good shop will tell you, and it is much better to find that out before you buy a bow.</p>
+<p><i>Buy the bow that fits. Do not grow into a bow. Grow the arrow into the target.</i></p></section>
+<section class="pg" data-t="Setting Up the Bow"><h3>Setting Up the Bow</h3>
+<p>Here is what goes on a hunting compound, and what each part is for. Have a pro shop do anything that needs a <b>bow press</b> (changing a string, cables, cams, or limbs). That is not a home job. Everything else you can learn to adjust yourself.</p>
+<p><b>The rest.</b> The arrow rest holds the arrow and gets out of its way. Fall-away rests drop out of the flight path and are popular for accuracy. Containment rests hold the arrow more firmly while you move around in the bush. Either works. What matters is that it is <b>solid, quiet, and set so the arrow sits level</b> as your starting point.</p>
+<p><b>Nocking point and D-loop.</b> The D-loop is a small loop on the string that your release clips onto. Tied in the right place, with the arrow nocked <b>level or very slightly nock-high</b>, it gives a clean starting position for tuning. A wrong nocking height makes the arrow porpoise in flight.</p>
+<p><b>The peep sight.</b> A small ring in the string that you look through. It should line up <b>without you tilting your head</b> so you can see the whole sight circle. If you have to crane to find it, it is in the wrong spot. Tilting your head changes your aim.</p>
+<p><b>The sight.</b> Mount it so the pins or slider are in the middle of your view. <b>Level the sight</b> (most have a little bubble) in all three directions, because a sight that is slightly out of level sends arrows off to one side the farther you shoot. Set pins at <b>10, 15, 20 and 25 m</b>, which is your realistic working range. You do not need a 60 m pin.</p>
+<p><b>The release.</b> A release aid clips to the D-loop and fires the string cleanly. Set the trigger so it does <b>not</b> go off by accident, but is light enough to surprise you at the end of your back tension. A trigger that is too sensitive is how flinching starts.</p>
+<p><b>The kisser button or nose touch.</b> A second anchor point. A small button on the string touches the corner of your mouth so that your draw is the same every time. Pick one reference and use it every time.</p>
+<p><b>The stabiliser and silencers.</b> A short front stabiliser balances the bow and calms it at full draw. Silencers on the string and cables and a quiet rest stop the bow telling every deer in the valley that you have arrived.</p>
+<p><b>Never dry fire.</b> Releasing the string without an arrow on it can wreck the bow and injure you. Always have an arrow nocked when you release.</p>
+<p><b>Before every session.</b> Look over the string and cables for fraying, check the serving, put a little wax on the string, check the limb bolts and sight for loose screws, and check your arrows for cracks. Two minutes. Every time.</p></section>
+<section class="pg" data-t="Tuning: Make It Fly Straight"><h3>Tuning: Make It Fly Straight</h3>
+<p>A bow that is set up is not yet a bow that is <b>tuned</b>. Tuning is making the arrow leave the string and fly level, without wobbling, so that the only thing left to fix is you.</p>
+<p><b>Why it matters.</b> An untuned bow makes the arrow wobble or fishtail. Field points can hide that. Broadheads do not. A broadhead has large blades that act like small wings, and it will steer a badly tuned arrow off target. The bow that puts three field points in a tight group and then sends the broadhead arrow 20 cm left is an untuned bow.</p>
+<p><b>The three common tuning methods.</b></p>
+<ol><li><b>Paper tuning.</b> Stand about two metres from a frame of paper and shoot an arrow through it. Read the tear. A clean bullet hole means the arrow left straight. A tear means the tail of the arrow is high, low, left or right when it crosses the paper, and the direction tells you which way to move the rest or nocking point. Change <b>one thing at a time</b>, by a small amount, and shoot again.</li><li><b>Bare-shaft tuning.</b> Shoot an arrow with no fletching alongside fletched ones at about 10 to 15 m. If the bare shaft lands in the same group, the bow is well tuned. If it lands to one side or high or low, the rest or the arrow spine needs adjusting.</li><li><b>Walk-back tuning.</b> Shoot at a vertical line on a target from increasing distances with the same pin. If the arrows drift off the line as you back up, the rest is not centre-shot.</li></ol>
+<p>Do not try to learn all three at once. Start with paper tuning, and find a mentor or pro shop that can stand beside you and read the tears with you the first time. Once you have seen it done, it takes a few minutes.</p>
+<p><b>Broadhead tuning, the only test that counts.</b> Shoot a field-point arrow and a broadhead arrow at the same distance. <b>They should hit the same place.</b> If they do not, do not move the sight to make up for it. Go back to the tune and fix the cause, then test again.</p>
+<p><i>A tuned bow forgives small mistakes. An untuned bow turns small mistakes into wounded animals.</i></p></section>
+<section class="pg" data-t="Arrows and Broadheads: What a Sambar Needs"><h3>The Gear: What a Sambar Needs</h3>
+<p>Sambar are <b>large, thick-skinned and heavy-boned.</b> Mature stags are in the order of hundreds of kilograms, and their shoulders and ribs are a serious obstacle. A cheap setup that works on a goat will bounce off a stag's shoulder.</p>
+<p><b>What matters (in order).</b></p>
+<ol><li><b>A bow you can draw smoothly, with no shake, at 50 lb or more.</b> If you are straining at 60 lb, drop to 50. *Accuracy beats power every time.*</li><li><b>A heavy, stiff, well-tuned arrow.</b> Arrow weight of <b>450 to 600 grains</b> (total), <b>FOC of about 12 to 15 percent</b>, spined for your draw weight. A heavy arrow keeps its momentum through bone and muscle. The Guide's earlier page on kinetic energy and momentum has the maths.</li><li><b>A sharp, strong, fixed-blade broadhead</b> with a cutting diameter of 1 1/8 to 1 1/4 in and a <b>good steel construction</b>. Two or more sharpened blades is the legal minimum. Many experienced hunters prefer fixed-blade heads for dependable penetration.</li><li><b>A tuned bow.</b> Your broadhead and your field point must fly to the same place. Tune with <b>broadhead-tipped</b> arrows (walk-back, bare-shaft, paper tune from the tuning pages).</li><li><b>A rangefinder, a quiet bow and quiet clothes.</b> Use silencers, a quiet rest, wool or quiet synthetic.</li></ol>
+<p><b>Check every outing.</b></p>
+<ul><li><b>Blades:</b> razor sharp, tight, and straight.</li><li><b>Arrows:</b> no cracks, nocks tight, fletchings sound.</li><li><b>String and cams:</b> no fraying; serving intact.</li><li><b>Sight pins:</b> tight and zeroed.</li><li><b>Bow:</b> no loose bolts.</li></ul>
+<p><b>Practice with the broadhead you will hunt with.</b> Shoot it into foam. It may group differently from your field points.</p>
+<p><i>A well-tuned bow and a heavy arrow with a sharp head are the quiet kind of lethal. Fancy gear does not make up for form.</i></p>
 </section>
-<section class="pg" data-t="The Law: Victoria"><h3>The Law: Victoria</h3>
-<p>Check the current rules on the Game Management Authority (GMA) website before every season. Rules change and this page is a summary, not legal advice.</p>
-<p><b>What you need (as of the GMA pages at the time of writing).</b></p>
-<ul><li>A <b>Victorian Game Licence endorsed for hunting deer.</b> You need it to hunt game deer, including on private land.</li><li><b>Permission</b> from the landowner (on your own block, that is you, but you still need the licence).</li><li>You may only hunt <b>from 30 minutes before sunrise to 30 minutes after sunset</b> during the open season, by any method.</li></ul>
-<p><b>The minimum legal bow for sambar, rusa and red deer in Victoria:</b></p>
-<div class="tw"><table><thead><tr><th>Requirement</th><th>Sambar / rusa / red deer</th></tr></thead><tbody><tr><td>Minimum draw weight</td><td><b>50 lb (22.5 kg)</b></td></tr><tr><td>Arrow plus broadhead, combined weight</td><td><b>at least 400 grains (26 g)</b></td></tr><tr><td>Broadhead</td><td><b>at least two sharpened cutting blades</b></td></tr></tbody></table></div>
-<p>(For hog, fallow and chital deer the minimum is 45 lb and 350 grains. Sambar is the heavier class, so 50 lb and 400 grains is your number.)</p>
-<p><b>What that means for you.</b> The 40 lb Prototype Zero in the bow book is <b>not legal for sambar</b>, and it is not meant to be. It is a bow to learn on and test with. For hunting, use a <b>factory bow of at least 50 lb</b> that fits your draw length, shot until you are boringly accurate.</p>
-<p><b>Also check.</b></p>
-<ul><li>Open seasons and any bag or tag rules for the area you are in.</li><li>Rules about hunting from vehicles, using lights, using dogs, and tracking wounded deer onto neighbouring land.</li><li>Where you can lawfully store the bow, and any transport rules.</li></ul>
-<div class="short">The law sets the minimum. Ethics sets the standard. Plenty of people who are 'legal' still wound animals.</div>
-</section>
-<section class="pg" data-t="Your Honest Range"><h3>Your Honest Range</h3>
-<p>The biggest ethical decision you make is not where to aim. It is <b>how far away you are willing to shoot.</b></p>
-<p><b>Flight time matters.</b> An arrow is slow compared with a bullet. At 270 fps (82 m/s) it takes:</p>
-<div class="tw"><table><thead><tr><th>Distance</th><th>Time of flight (about)</th></tr></thead><tbody><tr><td>15 m</td><td>0.18 s</td></tr><tr><td>20 m</td><td>0.24 s</td></tr><tr><td>30 m</td><td>0.37 s</td></tr><tr><td>40 m</td><td>0.49 s</td></tr></tbody></table></div>
-<p>A deer can hear the string, drop its weight and <b>move</b> in a fraction of a second. Across 20 m of arrow flight an alert animal can step out of your aim point. This is called <b>'jumping the string'</b>. The farther you are, the more room it has.</p>
-<p><b>Your ethical maximum range</b> is not what the bow can do, it is <b>the longest distance at which you can put every arrow into a vital-sized circle, from a real field position, on a bad day.</b> Test it like this:</p>
-<ol><li>Draw a circle about <b>20 cm (8 in)</b> across on a target (a paper plate on foam will do). A big sambar's vital zone is bigger than that, so you have a margin.</li><li>Shoot <b>from standing, from a knee, and after a short jog</b> (so your heart is thumping, like it will be in the bush).</li><li>Shoot <b>10 arrows in a row</b>. If <b>all ten</b> stay in the circle, that distance is a candidate.</li><li>Repeat on three separate days. The shortest distance that passes on all three days is your number.</li></ol>
-<p>For nearly everyone new to hunting, that number is <b>about 15 to 25 metres</b>. Many experienced hunters limit themselves to <b>20 m</b>. If someone tells you they shoot at 60 m, remember: they are not telling you about the animals they lost.</p>
-<p><b>Rangefinders.</b> Use one. Distance estimation by eye is worse than you think (people consistently misjudge by 5 to 10 m, especially uphill, in the bush, or across an open gully). Range the spot <b>before</b> the animal gets there.</p>
-<div class="short">Rule: never take a shot beyond your tested range. The animal will not know you were close to your limit. You will.</div>
-</section>
-<section class="pg" data-t="The Shot, Done Properly"><h3>The Shot, Done Properly</h3>
+<section class="pg" data-t="The Shot, Done Properly" data-ch="Part Two: Shoot Better"><h3>The Shot, Done Properly</h3>
 <p>Most missed shots are not the bow's fault. They are the <b>archer's.</b> Here is the shot cycle in order, with the common mistake at each step.</p>
 <p><b>1. Stance.</b> Feet shoulder-width, body square to the target, weight even. *Mistake: leaning back or standing too open.*</p>
 <p><b>2. Grip.</b> Relaxed bow hand, a light 'V' of the web, the pivot point on the meat of the thumb. <b>Do not squeeze the grip.</b> Gripping twists the bow at release and the arrow goes left or right. This is <b>torque</b>. The bow book has the physics.</p>
@@ -3926,16 +3937,49 @@ window.GUIDE = {
 <p><b>6. Release.</b> The perfect release is a <b>surprise</b>. With a release aid, increase <b>back tension</b> slowly until the trigger goes off on its own. *Mistake: <b>punching</b> the trigger (target panic, flinch).*</p>
 <p><b>7. Follow-through.</b> Hold the pose, bow arm steady, until the arrow hits. *Mistake: dropping the bow arm early, which sends the arrow low.*</p>
 <p><b>Target panic</b> deserves a warning. It is a mental glitch where you cannot hold on the target (you either snap-shoot or freeze). It ends careers. Prevent it by shooting at <b>blank bale</b> (no aiming) often, and by never letting a shot be a rush. If it creeps in, stop, go back to blank-bale shooting, and have a friend or coach watch you. Do not hunt with it.</p>
-<div class="short">Take 20 slow, perfect arrows over 100 sloppy ones. Quality in the form means quality in the shot when it matters.</div>
+<p><i>Take 20 slow, perfect arrows over 100 sloppy ones. Quality in the form means quality in the shot when it matters.</i></p>
 </section>
-<section class="pg" data-t="The Gear: What a Sambar Needs"><h3>The Gear: What a Sambar Needs</h3>
-<p>Sambar are <b>large, thick-skinned and heavy-boned.</b> Mature stags are in the order of hundreds of kilograms, and their shoulders and ribs are a serious obstacle. A cheap setup that works on a goat will bounce off a stag's shoulder.</p>
-<p><b>What matters (in order).</b></p>
-<ol><li><b>A bow you can draw smoothly, with no shake, at 50 lb or more.</b> If you are straining at 60 lb, drop to 50. *Accuracy beats power every time.*</li><li><b>A heavy, stiff, well-tuned arrow.</b> Arrow weight of <b>450 to 600 grains</b> (total), <b>FOC of about 12 to 15 percent</b>, spined for your draw weight. A heavy arrow keeps its momentum through bone and muscle. The Guide's earlier page on kinetic energy and momentum has the maths.</li><li><b>A sharp, strong, fixed-blade broadhead</b> with a cutting diameter of 1 1/8 to 1 1/4 in and a <b>good steel construction</b>. Two or more sharpened blades is the legal minimum. Many experienced hunters prefer fixed-blade heads for dependable penetration.</li><li><b>A tuned bow.</b> Your broadhead and your field point must fly to the same place. Tune with <b>broadhead-tipped</b> arrows (walk-back, bare-shaft, paper tune from the tuning pages).</li><li><b>A rangefinder, a quiet bow and quiet clothes.</b> Use silencers, a quiet rest, wool or quiet synthetic.</li></ol>
-<p><b>Check every outing.</b></p>
-<ul><li><b>Blades:</b> razor sharp, tight, and straight.</li><li><b>Arrows:</b> no cracks, nocks tight, fletchings sound.</li><li><b>String and cams:</b> no fraying; serving intact.</li><li><b>Sight pins:</b> tight and zeroed.</li><li><b>Bow:</b> no loose bolts.</li></ul>
-<p><b>Practice with the broadhead you will hunt with.</b> Shoot it into foam. It may group differently from your field points.</p>
-<div class="short">A well-tuned bow and a heavy arrow with a sharp head are the quiet kind of lethal. Fancy gear does not make up for form.</div>
+<section class="pg" data-t="Why You Miss, and the Fix"><h3>Why You Miss, and the Fix</h3>
+<p>Before you fix anything, read the group. The pattern of the holes tells you where the problem is.</p>
+<p><b>Tight group, but in the wrong place.</b> The archer is consistent and the <b>sight or tune</b> is off. Adjust the sight, or retune. Do not change your form.</p>
+<p><b>Scattered arrows, no pattern.</b> The <b>shot process</b> is not repeating. Something in your stance, grip, anchor, release or follow-through is moving from shot to shot. Go back to the shot cycle on the last page, one step at a time.</p>
+<p><b>Common causes to check, one at a time.</b></p>
+<ul><li><b>Arrows left or right.</b> Gripping the bow, so it twists at the shot. Relax the hand so the bow sits in the web of your thumb. Also check your sight is level, and your head has not tilted behind the peep.</li><li><b>Arrows low.</b> Dropping the bow arm early, before the arrow lands. Hold the pose until the arrow hits.</li><li><b>Arrows high.</b> Often a loose anchor, a hand creeping forward, or a head lifting up to watch the arrow go.</li><li><b>Random and low, with a jump at the shot.</b> Punching the trigger or flinching. Shoot at a blank bale (no aiming) until you can let the release fire as a surprise.</li><li><b>Good until you get tired.</b> That is normal. Stop the session. A tired archer is practising bad form.</li></ul>
+<p><b>Film yourself.</b> A phone on a tripod behind you and one to the side shows what you cannot feel: a dropping elbow, a lifting head, a flying bow arm. Ten seconds of video is worth an hour of guessing.</p>
+<p><b>Change one thing at a time.</b> If you change your grip, your anchor and your sight all in one session, you will not know which one worked.</p></section>
+<section class="pg" data-t="Your Honest Range"><h3>Your Honest Range</h3>
+<p>The biggest ethical decision you make is not where to aim. It is <b>how far away you are willing to shoot.</b></p>
+<p><b>Flight time matters.</b> An arrow is slow compared with a bullet. At 270 fps (82 m/s) it takes:</p>
+<div class="tw"><table><thead><tr><th>Distance</th><th>Time of flight (about)</th></tr></thead><tbody><tr><td>15 m</td><td>0.18 s</td></tr><tr><td>20 m</td><td>0.24 s</td></tr><tr><td>30 m</td><td>0.37 s</td></tr><tr><td>40 m</td><td>0.49 s</td></tr></tbody></table></div>
+<p>A deer can hear the string, drop its weight and <b>move</b> in a fraction of a second. Across 20 m of arrow flight an alert animal can step out of your aim point. This is called <b>'jumping the string'</b>. The farther you are, the more room it has.</p>
+<p><b>Your ethical maximum range</b> is not what the bow can do, it is <b>the longest distance at which you can put every arrow into a vital-sized circle, from a real field position, on a bad day.</b> Test it like this:</p>
+<ol><li>Draw a circle about <b>20 cm (8 in)</b> across on a target (a paper plate on foam will do). A big sambar's vital zone is bigger than that, so you have a margin.</li><li>Shoot <b>from standing, from a knee, and after a short jog</b> (so your heart is thumping, like it will be in the bush).</li><li>Shoot <b>10 arrows in a row</b>. If <b>all ten</b> stay in the circle, that distance is a candidate.</li><li>Repeat on three separate days. The shortest distance that passes on all three days is your number.</li></ol>
+<p>For nearly everyone new to hunting, that number is <b>about 15 to 25 metres</b>. Many experienced hunters limit themselves to <b>20 m</b>. If someone tells you they shoot at 60 m, remember: they are not telling you about the animals they lost.</p>
+<p><b>Rangefinders.</b> Use one. Distance estimation by eye is worse than you think (people consistently misjudge by 5 to 10 m, especially uphill, in the bush, or across an open gully). Range the spot <b>before</b> the animal gets there.</p>
+<p><i>Rule: never take a shot beyond your tested range. The animal will not know you were close to your limit. You will.</i></p>
+</section>
+<section class="pg" data-t="Coming Back After Time Off"><h3>Coming Back After Time Off</h3>
+<p>This page is for the day you are well enough to pick the bow up again. There is no hurry. The bow will still be there.</p>
+<p><b>Assume you have lost some strength and feel, and start smaller than you think you need to.</b></p>
+<ol><li><b>Before you shoot.</b> Give the bow a full check (see Setting Up the Bow). Strings and cables that have sat for a long time may need waxing or replacing. If the bow has sat unused for a long while, have a shop look at it.</li><li><b>Drop the weight.</b> Back the limbs off a few turns, so the draw is easy. You can bring it up again later.</li><li><b>Short distance, few arrows.</b> Start at <b>5 metres</b>, at a big target, with <b>six arrows</b> a session. Stop while it still feels easy.</li><li><b>Blank bale first.</b> Shoot at a big bale with no aim and no target, just to feel the shot cycle and the release going off by surprise.</li><li><b>Stop when form goes.</b> The moment your draw gets ragged, or your arm shakes, or the bow starts to feel heavy, you are done for the day. Quality first.</li><li><b>Add a little each week.</b> A few more arrows, a little more distance, a little more weight. If a week feels like too much, repeat the last one.</li></ol>
+<p>If anything hurts, or you feel wrong, stop and rest. It is a bow, not a test. You are not proving anything to anyone.</p></section>
+<section class="pg" data-t="A Practice Plan"><h3>A Practice Plan</h3>
+<p>Move to the next stage when the last one feels boring, not on a date. A calendar is no use if you have to take time off.</p>
+<div class="tw"><table><thead><tr><th>Stage</th><th>Focus</th></tr></thead><tbody><tr><td>1</td><td>Blank bale at 5 m. Light draw weight. Learn the shot cycle and a surprise release. Six arrows a session.</td></tr><tr><td>2</td><td>Big target at 10 m. Form only, no score. Film yourself. Fix one fault at a time.</td></tr><tr><td>3</td><td>Raise the draw weight toward 50 lb as you can hold it without shaking. Tune the bow properly (paper, then broadhead).</td></tr><tr><td>4</td><td>Distances out to 20 m. Use the ten-arrow test from Your Honest Range. Retest on three separate days.</td></tr><tr><td>5</td><td>Field shooting: kneeling, sitting, uphill and downhill, unknown distances, with a rangefinder.</td></tr><tr><td>6</td><td>Broadheads into foam. 3D targets at random angles. Heart-rate drills (jog, then shoot). Say the go or no-go checklist out loud.</td></tr></tbody></table></div>
+<p><b>Then keep going.</b> Shoot a little every week, all year. The season is short; the practice is the real hunt.</p>
+<p><b>Join a club</b> or find an experienced bowhunter to mentor you. A pair of eyes watching your form is worth a hundred videos.</p>
+<p><i>Take 20 slow, perfect arrows over 100 sloppy ones. Quality in the form means quality in the shot when it matters.</i></p></section>
+<section class="pg" data-t="The Law: Victoria" data-ch="Part Three: The Hunt, for Later"><h3>The Law: Victoria</h3>
+<p>Check the current rules on the Game Management Authority (GMA) website before every season. Rules change and this page is a summary, not legal advice.</p>
+<p><b>What you need (as of the GMA pages at the time of writing).</b></p>
+<ul><li>A <b>Victorian Game Licence endorsed for hunting deer.</b> You need it to hunt game deer, including on private land.</li><li><b>Permission</b> from the landowner (on your own block, that is you, but you still need the licence).</li><li>You may only hunt <b>from 30 minutes before sunrise to 30 minutes after sunset</b> during the open season, by any method.</li></ul>
+<p><b>The minimum legal bow for sambar, rusa and red deer in Victoria:</b></p>
+<div class="tw"><table><thead><tr><th>Requirement</th><th>Sambar / rusa / red deer</th></tr></thead><tbody><tr><td>Minimum draw weight</td><td><b>50 lb (22.5 kg)</b></td></tr><tr><td>Arrow plus broadhead, combined weight</td><td><b>at least 400 grains (26 g)</b></td></tr><tr><td>Broadhead</td><td><b>at least two sharpened cutting blades</b></td></tr></tbody></table></div>
+<p>(For hog, fallow and chital deer the minimum is 45 lb and 350 grains. Sambar is the heavier class, so 50 lb and 400 grains is your number.)</p>
+<p><b>What that means for you.</b> The 40 lb Prototype Zero in the bow book is <b>not legal for sambar</b>, and it is not meant to be. It is a bow to learn on and test with. For hunting, use a <b>factory bow of at least 50 lb</b> that fits your draw length, shot until you are boringly accurate.</p>
+<p><b>Also check.</b></p>
+<ul><li>Open seasons and any bag or tag rules for the area you are in.</li><li>Rules about hunting from vehicles, using lights, using dogs, and tracking wounded deer onto neighbouring land.</li><li>Where you can lawfully store the bow, and any transport rules.</li></ul>
+<p><i>The law sets the minimum. Ethics sets the standard. Plenty of people who are 'legal' still wound animals.</i></p>
 </section>
 <section class="pg" data-t="Anatomy of a Sambar"><h3>Anatomy of a Sambar</h3>
 <p>You cannot make a clean kill on an animal you do not understand. Learn this before you go.</p>
@@ -3945,7 +3989,7 @@ window.GUIDE = {
 <p><b>Why behind the shoulder.</b> The shoulder blade is a flat bone protecting the front of the chest; going behind it lets the arrow reach the lungs through ribs, which are thin enough to pass.</p>
 <p><b>What sambar-specific things to watch for.</b></p>
 <ul><li><b>Big body, big chest.</b> A mature animal can have a vital zone larger than you expect. But it also has <b>heavy fur, mud and a thick hide</b>, so penetration depends on a sharp, strong head and a heavy arrow.</li><li><b>Alert and nervous.</b> Sambar are wary and often nocturnal. They bark an alarm and run, so you usually get one chance.</li><li><b>Rolling in wallows.</b> An animal covered in mud may look different from what you expect. Watch for body outline, not colour.</li></ul>
-<div class="short">Study a real anatomy diagram from a hunter education source, and a 3D deer target, until you can point at the heart, lungs and liver with your eyes closed.</div>
+<p><i>Study a real anatomy diagram from a hunter education source, and a 3D deer target, until you can point at the heart, lungs and liver with your eyes closed.</i></p>
 </section>
 <section class="pg" data-t="Angles: Which Shots, Which Not"><h3>Angles: Which Shots, Which Not</h3>
 <p>The same aim point behaves differently depending on <b>which way the animal is facing.</b></p>
@@ -3954,7 +3998,7 @@ window.GUIDE = {
 <p><b>Quartering away: how to aim.</b> The arrow should exit behind the <b>far</b> shoulder. So aim further back on the near side than you would for broadside. The more the animal is turned away, the further back the entry point.</p>
 <p><b>Hard rules.</b></p>
 <ul><li>Do not shoot at an animal that is <b>walking, running, feeding with its head down in thick cover, or looking at you</b>. Wait for a <b>still</b> animal.</li><li>Do not shoot through <b>branches, grass stems or scrub</b>. An arrow deflects off twigs you cannot see.</li><li>Do not shoot if you <b>cannot see a safe backstop</b> (a hill, the ground, thick bush) behind the animal.</li></ul>
-<div class="short">If you are not 100 percent sure of the angle, you are not ready to shoot. Let the animal walk. The next shot will be better.</div>
+<p><i>If you are not 100 percent sure of the angle, you are not ready to shoot. Let the animal walk. The next shot will be better.</i></p>
 </section>
 <section class="pg" data-t="Getting Close and Being Still"><h3>Getting Close and Being Still</h3>
 <p>Most bowhunts are won or lost <b>before</b> the shot. The quiet, patient work of getting within 20 metres of a wary sambar is the real skill.</p>
@@ -3965,7 +4009,7 @@ window.GUIDE = {
 <p><b>Time of day.</b> Sambar are most active at <b>dusk, dawn and into the night.</b> Hunting is only lawful from 30 minutes before sunrise to 30 minutes after sunset, so these are your windows.</p>
 <p><b>Drawing the bow.</b> The biggest moment of the hunt is drawing without being seen. Draw <b>when the animal's head is behind a tree or looking away</b>, or when it is <b>feeding with its head down</b>. Draw smoothly. If the animal looks your way, <b>freeze</b>. If you cannot hold, <b>let down slowly</b>.</p>
 <p><b>Letting down.</b> If the shot is not right, let the bow down slowly and quietly. <b>That is not failure. That is the best decision of the hunt.</b></p>
-<div class="short">The hardest skill in bowhunting is not shooting. It is <b>not shooting</b> when it is not right.</div>
+<p><i>The hardest skill in bowhunting is not shooting. It is <b>not shooting</b> when it is not right.</i></p>
 </section>
 <section class="pg" data-t="The Go or No-Go Checklist"><h3>The Go or No-Go Checklist</h3>
 <p>In the moment, adrenaline will tell you to shoot. Your checklist tells you the truth. Run it <b>every time</b>, in order, in about three seconds.</p>
@@ -3973,7 +4017,7 @@ window.GUIDE = {
 <p><b>If any answer is 'no' or 'not sure': let down.</b></p>
 <p><b>On the 'last chance'.</b> The thought 'this is my only chance' has wounded more animals than any other. <b>Another chance will come.</b> There are a lot of sambar.</p>
 <p><b>If you shoot and then think 'that did not feel right':</b> treat it as a hit. Do not assume a miss. Look for the arrow and signs (see the next page).</p>
-<div class="short">Write the checklist on a card. Rehearse it on a 3D target and on your walks. By the time it matters, it should run itself.</div>
+<p><i>Write the checklist on a card. Rehearse it on a 3D target and on your walks. By the time it matters, it should run itself.</i></p>
 </section>
 <section class="pg" data-t="After the Shot: Reading, Waiting, Tracking"><h3>After the Shot: Reading, Waiting, Tracking</h3>
 <p>The shot is the start of the job, not the end.</p>
@@ -3985,7 +4029,7 @@ window.GUIDE = {
 <p><b>4. Track.</b> Walk the blood trail slowly. Mark each drop with tape. Look <b>ahead</b> and <b>sideways</b>, not just down. Use a torch and two people if possible. <b>Do not walk on the trail</b> so you do not destroy it. If the blood stops, <b>circle in widening loops</b> around the last sign.</p>
 <p><b>5. Finish it.</b> If you find the animal <b>alive</b>, take a <b>second arrow</b> quickly at close range to the vitals, or use the means your licence and the law allow. <b>Plan this before the hunt.</b></p>
 <p><b>6. If you cannot find it.</b> Keep searching, ask for help from other hunters, and know the rules about crossing onto neighbouring land. Learn from it.</p>
-<div class="short">If you wound an animal, you owe it everything you have. That is the deal you signed up to.</div>
+<p><i>If you wound an animal, you owe it everything you have. That is the deal you signed up to.</i></p>
 </section>
 <section class="pg" data-t="Field Care: Respect Means Using All of It"><h3>Field Care: Respect Means Using All of It</h3>
 <p>A clean kill means nothing if the meat is wasted. The ethical chain ends on the plate.</p>
@@ -3994,17 +4038,12 @@ window.GUIDE = {
 <p><b>Dispose of the rest properly.</b> Leave remains where the law and landowner allow, away from tracks and water.</p>
 <p><b>Cook it.</b> Venison (with a bit of fat, slow, low) is a reward. Share it. You are in a long tradition.</p>
 <p><b>Reflect.</b> After a kill, take a minute. Many hunters say a quiet thank-you. Whatever you believe, take that minute. It keeps the whole thing honest.</p>
-<div class="short">If you cannot or will not use the meat, you should not shoot the animal.</div>
+<p><i>If you cannot or will not use the meat, you should not shoot the animal.</i></p>
 </section>
-<section class="pg" data-t="Top Pitfalls and a Practice Plan"><h3>Top Pitfalls and a Practice Plan</h3>
+<section class="pg" data-t="Top Pitfalls"><h3>Top Pitfalls and a Practice Plan</h3>
 <p><b>The Guide's list of ways people ruin a shot, in rough order of frequency.</b></p>
 <ol><li><b>Shooting out of range</b> (too far for your ability).</li><li><b>Poor angle</b>: shooting quartering-toward or head-on.</li><li><b>Not ranging</b> the spot.</li><li><b>Flinching or punching the release</b> (target panic).</li><li><b>Gripping the bow</b> (torque).</li><li><b>Dropping the bow arm</b> too early.</li><li><b>Shooting through brush.</b></li><li><b>A dull or loose broadhead.</b></li><li><b>An untuned bow:</b> broadheads flying differently from field points.</li><li><b>Letting adrenaline make the decision</b> (buck fever).</li><li><b>Not waiting</b> long enough before tracking.</li><li><b>Sloppy tracking:</b> walking on the blood trail.</li><li><b>Shooting without a backstop.</b></li><li><b>Giving up too early.</b></li><li><b>Not being able to draw at 50 lb</b> and trying anyway.</li></ol>
-<p><b>A practice plan (12 weeks).</b></p>
-<div class="tw"><table><thead><tr><th>Weeks</th><th>Focus</th></tr></thead><tbody><tr><td>1 to 3</td><td>Form at 10 m, blank bale, then target. Build the shot cycle into habit.</td></tr><tr><td>4 to 6</td><td>Distances to 20 m. Ten-arrow tests. Tune the bow properly.</td></tr><tr><td>7 to 9</td><td>Field shooting: kneeling, sitting, uphill and downhill, unknown distances, with a rangefinder.</td></tr><tr><td>10 to 12</td><td>Broadheads into foam. 3D targets at random angles. Heart-rate drills (jog, then shoot). Practise the go or no-go checklist out loud.</td></tr></tbody></table></div>
-<p><b>Then keep going.</b> Shoot a little every week, all year. The season is short; the practice is the real hunt.</p>
-<p><b>Join a club</b> or find an experienced bowhunter to mentor you. A pair of eyes watching your form is worth a hundred videos.</p>
-<div class="short">Know your limit, hold to it, and be the hunter the animal would not mind meeting. That is the whole of it.</div>
-</section></div>`
+<p><i>Know your limit, hold to it, and be the hunter the animal would not mind meeting. That is the whole of it.</i></p></section></div>`
       ],
       see:["bowbible","guitar"] },
     { id:"bowbible", edited:"2026-12-06", cat:"Hunt's Hobbies", title:"Fuck I Accidentally Got Into Bow Hunting and Now I'm a Greenie",
@@ -6554,38 +6593,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
 <button class="qz2-go" type="button">Check answers</button><div class="qz-res" aria-live="polite"></div></div>
 </section></div>`
       ],
-      see:["guitarbuild","makingbow","unplugged"] },
-    { id:"guitarbuild", edited:"2026-12-06", cat:"Hunt's Hobbies", title:"Fuck These Hobbies Are Worse Than Crack Cocaine",
-      quote:["A build guide for a handmade steel-string acoustic guitar, in the spirit of a German master luthier, written by someone who has not built one yet."],
-      text:[
-        `<div class="short">You do not need another hobby. You are going to build a guitar anyway.</div>`,
-        `Somewhere in Germany a master luthier named <b>Andreas Cuntz</b> builds acoustic guitars one at a time in a small workshop. This entry is written in the spirit of that kind of work: slow, careful, hand-built, and not rushed. <b>It is not a copy of his guitars,</b> and the Guide does not have his plans or his measurements. What follows is a general build guide for a <b>dreadnought-style steel-string acoustic,</b> with the usual dimensions for that style. Before you cut any wood, check every number against a proper plan.`,
-        `<div class="sec">What We Are Actually Building</div>`,
-        `At Mind Garden we are going for an <b>Australian-made percussive guitar,</b> built <b>like a book.</b> A percussive guitar is one you play with your hands on the body as much as the strings, so it gets tapped, slapped and drummed as well as strummed. The Guide has not worked out what "built like a book" will mean in wood yet, and will not pretend to. The steps below are the general build for a steel-string acoustic, which is the base the percussive guitar will start from.`,
-        `<div class="sec">The Art Within the Art</div>`,
-        `Here is what makes it ours. We are going to <b>laser-burn fractal geometry into the guitars.</b> That is the art within the art, and it is the sales difference: anyone can sell a guitar, and nobody else is selling a guitar that is also a piece of art. Every one is custom made by Hunt, for each person. The Guide has not yet researched the laser side of it and will not pretend to know the details. For now it is written down here so that Hunt does not forget.`,
-        `<div class="sec">Why This Is Worse Than Crack</div>`,
-        `Because crack is a single, honest problem. A guitar build is <b>forty small problems,</b> and each one needs a tool, and each tool needs a jig, and each jig needs a bigger bench. You will buy a thing called a radius dish. You will own more clamps than you have friends. You will stand in a shed at midnight sanding a piece of spruce the thickness of a biscuit, and you will be happy.`,
-        `<div class="sec">The Schematic</div>`,
-        `<div style="margin:12px 0;text-align:center"><svg viewBox="0 -135 300 535" width="100%" style="max-width:340px" role="img" aria-label="Plan view of a dreadnought-style acoustic guitar body, neck, soundhole and bridge"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="128" y="-125" width="44" height="150" rx="2"/><path d="M150 20 C196 20 251 40 251 110 C251 150 236 160 236 190 C236 230 288 235 288 295 C288 350 220 378 150 378 C80 378 12 350 12 295 C12 235 64 230 64 190 C64 160 49 150 49 110 C49 40 104 20 150 20 Z"/><circle cx="150" cy="130" r="35"/><rect x="118" y="285" width="64" height="12" rx="3"/><line x1="150" y1="-125" x2="150" y2="285" stroke-dasharray="3 4" stroke-width="1"/></g><g font-family="Inter,sans-serif" font-size="9" fill="currentColor"><text x="150" y="-130" text-anchor="middle">headstock</text><text x="178" y="-40">fretboard</text><text x="178" y="20">neck joint</text><text x="150" y="134" text-anchor="middle">soundhole</text><text x="150" y="312" text-anchor="middle">bridge</text><text x="150" y="395" text-anchor="middle">tail block</text><text x="262" y="110">upper bout</text><text x="244" y="196">waist</text><text x="290" y="300">lower bout</text></g></svg><div style="font-size:12px;opacity:.7">Plan view, not to scale. Shape is a general dreadnought outline.</div></div>`,
-        `<div class="sec">The Bracing Inside</div>`,
-        `<div style="margin:12px 0;text-align:center"><svg viewBox="0 0 300 400" width="100%" style="max-width:340px" role="img" aria-label="Inside view of the guitar top showing X bracing and tone bars"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M150 20 C196 20 251 40 251 110 C251 150 236 160 236 190 C236 230 288 235 288 295 C288 350 220 378 150 378 C80 378 12 350 12 295 C12 235 64 230 64 190 C64 160 49 150 49 110 C49 40 104 20 150 20 Z" stroke-width="1"/><circle cx="150" cy="130" r="35" stroke-width="1"/><line x1="82" y1="182" x2="222" y2="330" stroke-width="4"/><line x1="218" y1="182" x2="78" y2="330" stroke-width="4"/><line x1="70" y1="170" x2="230" y2="170" stroke-width="3"/><line x1="100" y1="265" x2="190" y2="345" stroke-width="2.5"/><line x1="200" y1="265" x2="110" y2="345" stroke-width="2.5"/><line x1="80" y1="318" x2="230" y2="318" stroke-width="3"/></g><g font-family="Inter,sans-serif" font-size="9" fill="currentColor"><text x="150" y="196" text-anchor="middle">X brace</text><text x="60" y="165">upper transverse brace</text><text x="150" y="312" text-anchor="middle">bridge plate area</text><text x="150" y="395" text-anchor="middle">finger braces and tone bars vary by builder</text></g></svg><div style="font-size:12px;opacity:.7">Underside of the top. The exact brace pattern is the part every builder argues about.</div></div>`,
-        `<div class="sec">The Numbers (Typical, Not Exact)</div>`,
-        `<ul><li><b>Scale length:</b> about 645 mm (25.4 in), the usual for a steel-string.</li><li><b>Body length:</b> about 510 mm.</li><li><b>Widths:</b> upper bout about 290 mm, waist about 245 mm, lower bout about 395 mm.</li><li><b>Body depth:</b> about 100 mm at the neck end, about 120 mm at the tail.</li><li><b>Soundhole:</b> about 100 mm across.</li><li><b>Nut width:</b> about 43 mm. <b>Frets:</b> 20, joining the body at the 14th.</li><li><b>Top thickness:</b> roughly 2.5 to 3 mm when finished. <b>Back and sides:</b> roughly 2.5 mm.</li></ul>`,
-        `<div class="short">All of these are approximate and come from the general run of dreadnought-style guitars. Check them against a real plan.</div>`,
-        `<div class="sec">The Wood</div>`,
-        `<ul><li><b>Top:</b> spruce is the usual choice. Quarter-sawn, tight even grain, no runout.</li><li><b>Back and sides:</b> mahogany, rosewood, maple or koa. Pick for looks and tone, in that order of how much you will argue about it.</li><li><b>Neck:</b> mahogany or maple, with a steel truss rod running through it.</li><li><b>Fretboard and bridge:</b> ebony or rosewood.</li><li><b>Let it dry.</b> Wood that is not stable will move after you have finished, and nothing is more humbling.</li></ul>`,
-        `<div class="sec">Tools You Will Suddenly Need</div>`,
-        `<ul><li>A flat bench and a straight edge you trust</li><li>Thickness sanding or hand planes, and a lot of patience</li><li>Clamps. Many clamps. More clamps than that.</li><li>A bending iron or heat blanket for the sides</li><li>A fretboard radius block and fret tools</li><li>Chisels, scrapers, rasps, a small saw, and a very good dust mask</li><li>Calipers and a feeler gauge</li></ul>`,
-        `<div class="sec">The Build, Step by Step</div>`,
-        `<ol><li><b>Choose the plan.</b> Print it at full size. Measure the ruler on the printout before trusting it.</li><li><b>Prepare the top and back.</b> Joint the edges, glue the two halves of each, then thickness them to size.</li><li><b>Cut the soundhole</b> and fit the rosette if you want one.</li><li><b>Brace the top.</b> Glue the X brace, the transverse brace, the bridge plate and the finger braces. Carve and shape them. This is where the tone is decided.</li><li><b>Bend the sides.</b> Heat and bend them around a form, then let them cool and set.</li><li><b>Build the body box.</b> Glue the sides to the neck block and tail block, add the linings, then glue on the top and the back.</li><li><b>Bind the edges</b> if you want binding, and clean it up.</li><li><b>Make the neck.</b> Cut the neck and headstock, fit the truss rod, then shape the neck profile.</li><li><b>Fit the neck to the body,</b> checking the angle against the bridge height. Get this right and the guitar plays well. Get it wrong and you will hate every minute.</li><li><b>Fret the fretboard.</b> Press in the frets, trim the ends, level, crown and polish.</li><li><b>Finish the guitar.</b> Seal it, sand it, apply the finish in thin coats, and let it cure properly.</li><li><b>Fit the bridge,</b> tuners and nut. Cut the saddle and compensate it.</li><li><b>String it and set it up.</b> Adjust the truss rod, the action and the intonation. Then play it.</li></ol>`,
-        `<div class="sec">How Long It Takes</div>`,
-        `The Guide will not invent a number. It depends on your tools, your patience and how often you start again. Plan on <b>many evenings and several weekends,</b> and add some more for the finish to cure.`,
-        `<div class="sec">Before You Start</div>`,
-        `Read a proper build book or watch a full build from start to finish, and find a real set of plans. A hobby that eats this much of your life deserves a good teacher.`,
-        `<div class="short">Build the guitar. Bring it to Mind Garden. Play it by the fire.</div>`
-      ],
-      see:[] },
+      see:["makingbow","unplugged"] },
     { id:"unplugged", edited:"2026-12-05", by:"claude", cat:"Hunt's Hobbies", title:"Hunt",
       quote:["No amp. No edits. Argue amongst yourselves."],
       note:`There's a second reason for all of this, and it's a personal one. Hunt needed Vyvanse as a kid, while surviving in a dysfunctional household, and a lot of that time went to getting through it instead of playing. This is him making up for it. Every song is a bit of that time handed back.`,
@@ -6625,7 +6633,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Get a guitar tuner that lets you set the reference pitch. Tune the same song at 440, then at 432. Have someone who is not you pick which one you hear, without telling you, and write down which you prefer. Do it ten times. If you pick the same one every time, you have learned something about your ears. If you do not, you have learned something about the universe, which is that it does not care.`,
         `<i>The Guide is not a doctor. Music is not a treatment, and 432 Hz will not cure anything. If it helps you relax, that is a good enough reason to play it.</i>`
       ],
-      see:["guitar","guitarbuild","makingbow"] },
+      see:["guitar","makingbow"] },
     { id:"easyforyou", edited:"2026-12-05", by:"claude", cat:"Hunt's Hobbies", title:"Well It's Easy for You to Say",
       note:`I don't see your list written down, or even in public, you <a href="#" data-open="substances">Mindblighting</a> POS cunt bag. I'd kill you before you ever... wait. That's the point of it...........<br><br>Yes, I would. In fact, I'd kill you before you even knew. That's the point of mind gardening: there is always a bigger spider with a better web.<br><br>And if you are the lucky one to find this link, please call me right now. You will have my number. Welcome, brother. You can now unlock <a href="#" data-open="levels">There's Levels to This Shit</a>, Part 1. Ring me for the code. If you don't have my number yet, email <a href="mailto:mindgarden1313@gmail.com">mindgarden1313@gmail.com</a> and we'll get you the phone number. It's a phone called Key. I love you.`,
       quote:["Fair call. Here is the list, in public, unfinished."],
@@ -6687,7 +6695,7 @@ print(&quot;strain %&quot;, round(100 * sigma / E, 2))</pre>
         `Before any of this, Hunt is learning to <b>track sambar deer on the block, unarmed,</b> which is the sensible order: learn where the animal is before inventing the tool. The Guide will add the build here as it happens, and not before.`,
         `<i>The Guide is not a hunting instructor, and is not a lawyer. Check the rules for where you are, and have someone who knows teach you.</i>`
       ],
-      see:["guitarbuild","guitar"] },
+      see:["guitar"] },
     { id:"distance", edited:"2026-11-22", cat:"Things", title:"The Difference Is the Distance",
       quote:["The best ingredient in any meal is the one that did not have to go far to get to you."],
       text:[
