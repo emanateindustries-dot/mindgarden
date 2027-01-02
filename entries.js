@@ -3460,7 +3460,7 @@ window.GUIDE = {
         `<i>Hunt</i>`
       ],
       see:["panic"] },
-    { id:"lyrebirds", edited:"2027-01-02", by:"claude", cat:"Hunt's Hobbies", title:"Free Airtime on Nature's Dime: Teaching the Lyrebirds to Play My Songs",
+    { id:"lyrebirds", edited:"2027-01-02", by:"claude", cat:"Hunt's Hobbies", title:"Why Pay for Streaming When a Bird Will Do It for Twenty Years",
       quote:["A song lasts as long as somebody keeps singing it."],
       text:[
         `Buried in a list called <a href="#" data-open="easyforyou">Not Done Yet</a> is a line the Guide has not been able to put down. Hunt wants to build the YouTube channel, and part of it is <i>teaching the lyrebirds his own music, so that some of him can live on through the birds on the property.</i> The list goes straight on to the next item. The Guide has decided to stop there and take a closer look.`,
