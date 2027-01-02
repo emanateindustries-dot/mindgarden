@@ -4366,7 +4366,7 @@ window.GUIDE = {
         `<div class="short">Build the guitar. Bring it to Mind Garden. Play it by the fire.</div>`
       ],
       see:[] },
-    { id:"unplugged", edited:"2026-12-05", by:"claude", cat:"Hunt's Hobbies", title:"Unplugged",
+    { id:"unplugged", edited:"2026-12-05", by:"claude", cat:"Hunt's Hobbies", title:"Hunt",
       quote:["No amp. No edits. Argue amongst yourselves."],
       note:`There's a second reason for all of this, and it's a personal one. Hunt needed Vyvanse as a kid, while surviving in a dysfunctional household, and a lot of that time went to getting through it instead of playing. This is him making up for it. Every song is a bit of that time handed back.`,
       text:[
